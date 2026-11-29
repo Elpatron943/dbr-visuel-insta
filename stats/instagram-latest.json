@@ -1,19 +1,34 @@
 {
- "at": "2026-11-28T14:16:04.115Z",
+ "at": "2026-11-29T14:18:31.950Z",
  "account": {
   "username": "aryanadbr",
   "followers": 555,
-  "following": 1068,
-  "media_count": 20
+  "following": 1069,
+  "media_count": 21
  },
  "last_7_days": {
-  "reach": 17,
-  "views": 45,
+  "reach": 93,
+  "views": 132,
   "accounts_engaged": 2,
   "total_interactions": 5,
   "follows_and_unfollows": null
  },
  "media": [
+  {
+   "permalink": "https://www.instagram.com/reel/DgUVqLMI-Lv/",
+   "type": "REELS",
+   "at": "2026-11-29T07:53:43+0000",
+   "first_line": "Le directeur avait dit oui. Voici où le deal s'est perdu.",
+   "likes": 0,
+   "comments": 0,
+   "reach": 77,
+   "views": 85,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 1459,
+   "ig_reels_video_view_total_time": 113868
+  },
   {
    "permalink": "https://www.instagram.com/p/DgHVLXHiKAn/",
    "type": "FEED",
@@ -21,8 +36,8 @@
    "first_line": "Le directeur avait dit oui. Le budget dépendait d'un autre.",
    "likes": 0,
    "comments": 0,
-   "reach": 9,
-   "views": 17,
+   "reach": 10,
+   "views": 22,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0
@@ -34,13 +49,13 @@
    "first_line": "Tu vas voir celui qui paie trop tard.",
    "likes": 1,
    "comments": 0,
-   "reach": 18,
-   "views": 19,
+   "reach": 19,
+   "views": 20,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 3608,
-   "ig_reels_video_view_total_time": 61349
+   "ig_reels_avg_watch_time": 3513,
+   "ig_reels_video_view_total_time": 63235
   },
   {
    "permalink": "https://www.instagram.com/reel/DfuGrKDxwaV/",
