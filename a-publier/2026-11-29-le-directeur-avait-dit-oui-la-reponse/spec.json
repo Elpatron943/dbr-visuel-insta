@@ -1,0 +1,26 @@
+{
+ "format": "portrait",
+ "kicker": "S1 · ÉP. 5 · JOUR 7",
+ "slides": [
+  {"layout": "cover", "title": "Le directeur avait dit oui. Voici où le deal s'est *perdu*.", "subtitle": "La réponse à l'énigme de la semaine. Deal fictif."},
+  {"layout": "quote", "kicker": "RAPPEL", "title": "« Le directeur métier avait dit oui. Le budget dépendait d'un directeur jamais *rencontré*. »", "subtitle": "Quatre réponses possibles : dès le premier rendez-vous, juste après la démonstration, avec la proposition, ou jamais."},
+  {"layout": "quote", "kicker": "LA RÉPONSE", "title": "La 2 : juste après la *démonstration*", "subtitle": "Quand le directeur métier est convaincu, et avant que la proposition parte. La question « qui signe ? », elle, se pose dès le premier rendez-vous."},
+  {"layout": "list", "kicker": "ET LES AUTRES ?", "title": "Pourquoi pas les trois *autres*", "items": [
+    {"title": "Réponse 1 : dès le premier rendez-vous", "text": "Tu cherches son nom. Mais tu n'as encore rien à lui montrer."},
+    {"title": "Réponse 3 : avec la proposition", "text": "Il ne peut plus rien changer, sauf refuser."},
+    {"title": "Réponse 4 : jamais", "text": "Ton contact présente seul. Tu n'es pas dans la pièce où ça se décide."}
+  ]},
+  {"layout": "list", "title": "Trois questions pour le *trouver*", "items": [
+    {"title": "« Qui a validé le dernier projet de ce montant ? »", "text": "Le nom qui revient, c'est ta première piste."},
+    {"title": "« Hors budget de l'année, qui peut le financer ? »", "text": "Celui qui finance une dépense non prévue."},
+    {"title": "« À partir de quel montant ça remonte ? »", "text": "Tu sais à quel niveau la décision se prend."}
+  ]},
+  {"layout": "list", "title": "Passe par ton *sponsor*", "items": [
+    {"title": "Donne-lui une raison de te présenter", "text": "Une page avec lui : problème, coût, impact, calendrier."},
+    {"title": "Demande la rencontre comme un service", "text": "« Que voudra voir votre directeur financier avant de valider ? »"},
+    {"title": "Prépare vingt minutes de questions", "text": "« Qu'est-ce qui pourrait vous faire dire non ? »"}
+  ]},
+  {"layout": "quote", "kicker": "S1 · ÉP. 6 · LA PROCHAINE ÉNIGME", "title": "Tout le monde disait oui en réunion. Le comité a dit *non*.", "subtitle": "Quel risque personne n'avait inscrit ? Deal fictif. Réponse dimanche 6 décembre."},
+  {"layout": "cta", "title": "Ton *hypothèse* en commentaire", "subtitle": "Toute la semaine : dérisquer un deal. En attendant, mesure ton niveau sur daily-business-review.com.", "button": "Faire le test commercial"}
+ ]
+}
