@@ -1,0 +1,29 @@
+{
+ "format": "portrait",
+ "kicker": "S1 · ÉP. 6 · JOUR 1",
+ "slides": [
+  {"layout": "cover", "title": "Tout le monde disait oui. Le comité a dit *non*.", "subtitle": "L'énigme de la semaine. Un deal fictif. Réponse dimanche."},
+  {"layout": "list", "title": "Le deal, en quatre *étapes*", "subtitle": "Deal fictif, sans nom ni chiffre.", "items": [
+    {"title": "Les réunions", "text": "Le métier, la DSI et les achats disent oui, chacun à son tour."},
+    {"title": "La proposition", "text": "Relue et approuvée par le sponsor, qui la porte en interne."},
+    {"title": "Le comité", "text": "Le sponsor présente seul. Le commercial attend la réponse."},
+    {"title": "Le verdict", "text": "Non. Et une seule phrase pour l'expliquer."}
+  ]},
+  {"layout": "quote", "title": "« Le comité juge le projet trop *risqué* pour cette année. »", "subtitle": "Le message arrive le lendemain. En réunion, personne n'avait parlé de risque."},
+  {"layout": "compare", "title": "Ce qu'il a vérifié, ce qu'il n'a jamais *posé*",
+   "a": {"tag": "Vérifié", "title": "L'adhésion", "items": ["Le besoin de chaque service", "Le oui de chacun en réunion", "Un budget disponible"]},
+   "b": {"tag": "Jamais posé", "title": "Le risque", "items": ["Ce qui peut mal tourner pour eux", "Qui en répond devant le comité", "Ce qui le réduirait"]}},
+  {"layout": "list", "title": "Trois *indices* à relire", "subtitle": "Ils étaient là avant le comité.", "items": [
+    {"title": "« On est tous d'accord »", "text": "Personne n'a dit ce qui pourrait échouer."},
+    {"title": "Aucune question sur l'après-signature", "text": "Ni sur le déploiement, ni sur qui s'en charge."},
+    {"title": "Un comité sans le commercial", "text": "Les doutes ont été dits dans une pièce où il n'était pas."}
+  ]},
+  {"layout": "list", "title": "Quel risque personne n'avait *inscrit* ?", "subtitle": "Réponds 1, 2, 3 ou 4 en commentaire.", "items": [
+    {"title": "Le risque technique", "text": "La solution ne marche pas comme prévu chez eux."},
+    {"title": "Le risque de mise en œuvre", "text": "Les équipes n'ont pas le temps de la déployer."},
+    {"title": "Le risque personnel", "text": "Celui qui défend le projet joue sa crédibilité."},
+    {"title": "Le risque budgétaire", "text": "La dépense est contestée en cours d'année."}
+  ]},
+  {"layout": "cta", "title": "La réponse *dimanche*", "subtitle": "Toute la semaine : dérisquer un deal avant le comité. En attendant, mesure ton niveau sur daily-business-review.com.", "button": "Faire le test commercial"}
+ ]
+}
