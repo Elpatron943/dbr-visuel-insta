@@ -35,6 +35,8 @@ Alors, quel risque personne n'avait inscrit ?
 3. Le risque personnel de celui qui défend le projet
 4. Le risque budgétaire
 
+Un oui en réunion engage peu. Un oui en comité engage celui qui le porte, devant sa direction. C'est souvent là que le deal se joue.
+
 Ta réponse en commentaire. La mienne dimanche.
 
 #venteb2b #grandscomptes
