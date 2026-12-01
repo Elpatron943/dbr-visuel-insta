@@ -1,0 +1,69 @@
+{
+  "kicker": "PHRASE FAUSSE, PHRASE JUSTE",
+  "scenes": [
+    {
+      "type": "hook",
+      "lines": [
+        "Le client ne",
+        "défend pas ton",
+        "calcul. Il défend",
+        "le sien."
+      ],
+      "gold": [
+        "sien"
+      ],
+      "duration": 3.8
+    },
+    {
+      "type": "quote",
+      "tone": "wrong",
+      "label": "La phrase fausse",
+      "text": "Je vous envoie notre calcul de retour sur investissement.",
+      "note": "Tes hypothèses, tes chiffres. En comité, personne ne saura les défendre à ta place.",
+      "duration": 5.2
+    },
+    {
+      "type": "quote",
+      "tone": "right",
+      "label": "La phrase juste",
+      "text": "Avec vos chiffres actuels, quel gain justifierait la dépense ?",
+      "note": "Il défendra le calcul qu'il a écrit.",
+      "duration": 5.0
+    },
+    {
+      "type": "list",
+      "title": "Trois questions pour construire le calcul",
+      "gold": [
+        "construire"
+      ],
+      "items": [
+        {
+          "title": "Fais fixer l'objectif",
+          "text": "« Quel retour attendez-vous pour que ce soit un bon investissement ? »"
+        },
+        {
+          "title": "Rends la preuve possible",
+          "text": "« Quels indicateurs devraient bouger pour que vous disiez que cela a fonctionné ? »"
+        },
+        {
+          "title": "Associe celui qui valide",
+          "text": "« Qui valide ce calcul chez vous ? Construisons-le avec lui. »"
+        }
+      ],
+      "duration": 8.0
+    },
+    {
+      "type": "end",
+      "text": "Et toi, dans tes deals, qui écrit le calcul ?",
+      "gold": [
+        "calcul"
+      ],
+      "cta": "daily-business-review.com",
+      "duration": 3.8
+    }
+  ],
+  "music": {
+    "bpm": 96,
+    "seed": 1
+  }
+}
