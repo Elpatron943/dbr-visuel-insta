@@ -1,0 +1,19 @@
+{
+ "format": "portrait",
+ "kicker": "PHRASE FAUSSE, PHRASE JUSTE · BUSINESS CASE",
+ "slides": [
+  {"layout": "cover", "title": "Le client ne défend pas ton calcul. Il défend le *sien*.", "subtitle": "Une phrase fausse, une phrase juste, sur le retour sur investissement."},
+  {"layout": "quote", "kicker": "LA PHRASE FAUSSE", "title": "« Je vous envoie notre calcul de *retour* sur investissement. »", "subtitle": "Tes hypothèses, tes chiffres, ton tableau. En comité, personne ne saura les défendre à ta place."},
+  {"layout": "quote", "kicker": "LA PHRASE JUSTE", "title": "« Avec vos chiffres actuels, quel gain justifierait la *dépense* ? »", "subtitle": "Tu construis le calcul avec ses chiffres, pas les tiens.", "source": "Base Skills DBR"},
+  {"layout": "compare", "title": "Ton calcul, ou le *sien*",
+   "a": {"tag": "Phrase fausse", "title": "Ton calcul", "items": ["Tes hypothèses", "Un chiffre qu'il découvre", "Un document qu'il transmet"]},
+   "b": {"tag": "Phrase juste", "title": "Son calcul", "items": ["Ses chiffres", "Un gain qu'il a fixé lui-même", "Un argument qu'il défend"]}},
+  {"layout": "list", "title": "Trois questions pour *construire* le calcul", "source": "Base Skills DBR", "items": [
+    {"title": "Fais fixer l'objectif", "text": "« Quel retour attendez-vous pour que ce soit un bon investissement ? »"},
+    {"title": "Rends la preuve possible", "text": "« Quels indicateurs devraient bouger pour que vous disiez que cela a fonctionné ? »"},
+    {"title": "Associe celui qui valide", "text": "« Qui valide ce calcul chez vous ? Construisons-le avec lui. »"}
+  ]},
+  {"layout": "quote", "kicker": "POURQUOI", "title": "En comité, il défendra le calcul qu'il a *écrit*", "subtitle": "Il a besoin d'un argument qu'il pourra porter en interne, pas d'une démonstration de ta part."},
+  {"layout": "cta", "title": "Fais *écrire* le calcul par le client", "subtitle": "L'objection « Prouvez-moi le retour sur investissement », traitée à cinq niveaux dans les Skills de DBR Sales.", "button": "Essayer DBR Sales"}
+ ]
+}
