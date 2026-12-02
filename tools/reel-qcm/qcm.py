@@ -229,7 +229,7 @@ def draw_board(img, spec, st, compact=False):
         lw = d.textlength(letter, font=fl)
         d.text((bx + (bs - lw) / 2, by + (bs - fl.size) / 2 - 6), letter, font=fl, fill=fade(lcol, a))
         tx = bx + bs + 26
-        lines = wrap(d, txt, fa, x1 - tx - 24)
+        lines = wrap(d, txt, fa, x1 - tx - (24 if compact else 84))
         lh = fa.size + 6
         ty = y + (h - len(lines) * lh) / 2 - 4
         for k2, ln in enumerate(lines):
@@ -244,7 +244,7 @@ def draw_board(img, spec, st, compact=False):
 
 def draw_timer(img, remaining, total_s, a=1.0):
     d = ImageDraw.Draw(img)
-    cx, cy, r = W / 2, 1480, 108
+    cx, cy, r = W / 2, 1505, 108
     frac = clamp(remaining / total_s)
     hot = remaining <= 3.0
     col = RED if hot else GOLD
