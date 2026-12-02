@@ -105,7 +105,11 @@ def tts(text, voice, path, rate="0%"):
         f.write(data)
 
 
-def read_wav(path):
+def read_wav(path, tempo=1.0):
+    if abs(tempo - 1.0) > 1e-3:
+        fast = tempfile.mktemp(suffix=".wav")
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", path, "-af", f"atempo={tempo}", fast], check=True)
+        path = fast
     with wave.open(path) as w:
         sr, ch, n = w.getframerate(), w.getnchannels(), w.getnframes()
         x = np.frombuffer(w.readframes(n), dtype=np.int16).astype(np.float64) / 32768
@@ -274,7 +278,7 @@ def draw_speaker(img, sc, lt, dur, voice_dur, offset):
     if speaking:
         for k in range(3):
             ph = ((lt * 1.6) + k / 3) % 1
-            rr = r + 10 + ph * 70
+            rr = r + 10 + ph * (30 if sc.get("board") else 70)
             d.ellipse([cx - rr, cy - rr, cx + rr, cy + rr], outline=fade(col, (1 - ph) * 0.5 * a), width=3)
     d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=fade(CARD, a), outline=fade(col, a), width=5)
     fi = font(92)
@@ -360,6 +364,56 @@ def scene_why(img, sc, lt, dur):
         y += h + 24
 
 
+def paste_fade(img, im, xy, a):
+    if a <= 0:
+        return
+    im = im.copy()
+    al = im.getchannel("A").point(lambda v: int(v * a))
+    im.putalpha(al)
+    img.paste(im, (int(xy[0]), int(xy[1])), im)
+
+
+def scene_cta(img, sc, lt, dur, badges):
+    d = ImageDraw.Draw(img)
+    y = 430
+    p = ease(lt / 0.4)
+    for ln in wrap(d, sc["text"], font(66), W - 2 * M):
+        ctext(d, y + (1 - p) * 30, ln, font(66), fade(WHITE, p))
+        y += 82
+    y += 45
+    for i, blk in enumerate(sc["blocks"]):
+        p = ease((lt - 0.4 - 0.7 * i) / 0.45)
+        f1, f2 = font(56), font(40, heavy=False)
+        l2 = wrap(d, blk.get("sub", ""), f2, W - 2 * M - 80) if blk.get("sub") else []
+        h = 60 + f1.size + len(l2) * 52
+        if blk.get("free"):
+            h += 92
+        if blk.get("badges"):
+            h += 140
+        d.rounded_rectangle([M, y, W - M, y + h], radius=10, fill=fade(CARD, p), outline=fade(GOLD if i == 0 else EDGE, p), width=3)
+        yy = y + 28
+        ctext(d, yy, blk["title"], f1, fade(WHITE, p))
+        yy += f1.size + 22
+        if blk.get("free"):
+            ff = font(48)
+            tw = d.textlength(blk["free"], font=ff)
+            d.rounded_rectangle([(W - tw) / 2 - 30, yy, (W + tw) / 2 + 30, yy + 72], radius=10, fill=fade(GOLD, p))
+            ctext(d, yy + 6, blk["free"], ff, fade(BG, p) if p > 0.5 else fade(GOLD, p))
+            yy += 92
+        for ln in l2:
+            ctext(d, yy, ln, f2, fade(GOLD if not blk.get("badges") else GREY, p))
+            yy += 52
+        if blk.get("badges"):
+            bh = 104
+            ims = [b.resize((int(b.width * bh / b.height), bh), Image.LANCZOS) for b in badges]
+            tot = sum(b.width for b in ims) + 36 * (len(ims) - 1)
+            x = (W - tot) / 2
+            for b in ims:
+                paste_fade(img, b, (x, yy + 14), p)
+                x += b.width + 36
+        y += h + 30
+
+
 def scene_end(img, sc, lt, dur, logo_big):
     d = ImageDraw.Draw(img)
     p = ease(lt / 0.5)
@@ -388,14 +442,14 @@ def build_timeline(spec, voices_dir, draft):
         if sc["type"] == "line":
             who = sc["speaker"]
             v = voices[who["voice"]]
-            path = os.path.join(voices_dir, f"{idx:02d}-{who['voice']}.wav")
+            path = os.path.join(voices_dir, sc.get("voice_file") or f"{idx:02d}-{who['voice']}.wav")
             if not os.path.exists(path):
                 if draft:
                     sig = np.zeros(int(SR * (0.25 + len(sc["text"]) / 15)))
                 else:
                     tts(sc["text"], v["name"], path, v.get("rate", "0%"))
             if os.path.exists(path):
-                sig = read_wav(path) * v.get("gain", 1.0)
+                sig = read_wav(path, sc.get("tempo", v.get("tempo", 1.0))) * v.get("gain", 1.0)
             off = sc.get("offset", 0.45)
             sc["_voice"] = (off, len(sig) / SR)
             clips.append((t + off, sig))
@@ -411,7 +465,7 @@ def build_timeline(spec, voices_dir, draft):
 def board_state(sc, lt, n):
     ap, tm, lk = sc["appear"], sc["timer"], sc["lock"]
     st = {"qappear": clamp(lt / 0.4),
-          "appear": [clamp((lt - 0.6 - 0.55 * i) / 0.4) for i in range(n)]}
+          "appear": [clamp((lt - 0.5 - sc.get("step", 0.55) * i) / 0.35) for i in range(n)]}
     if lt >= ap + tm:
         st["lock"] = sc["locked"]
         st["lockp"] = clamp((lt - ap - tm) / lk)
@@ -445,6 +499,8 @@ def render_frame(spec, ctx, t, total):
         scene_why(img, sc, lt, dur)
     elif sc["type"] == "end":
         scene_end(img, sc, lt, dur, ctx["logo_big"])
+    elif sc["type"] == "cta":
+        scene_cta(img, sc, lt, dur, ctx["badges"])
     elif sc["type"] == "line":
         off, vd = sc["_voice"]
         if sc.get("board"):
@@ -546,7 +602,7 @@ def soundtrack(spec, total, clips):
             c = int((s0 + ap + tm) * SR)
             e = int((s0 + ap + tm + sc["lock"]) * SR)
             lvl[c:e] = 0.0
-        if sc["type"] in ("why", "end"):
+        if sc["type"] in ("why", "end", "cta"):
             lvl[a:b] = 0.5
     mus += drone * lvl[:n]
     # pulsation : battements plus serrés à l'approche du verrouillage
@@ -587,7 +643,7 @@ def soundtrack(spec, total, clips):
             while t < s0 + d:
                 add(mus, t, kick(0.5), 0.35)
                 t += 1.25
-        elif sc["type"] == "end":
+        elif sc["type"] in ("end", "cta"):
             add(mus, s0, chord([50, 57, 62, 65, 69], 3.5, 0.9), 0.4)
     # baisse la musique sous les voix
     env = np.abs(vox)
@@ -628,7 +684,8 @@ def main():
     logo = Image.open(os.path.join(HERE, "logo-dbr.png")).convert("RGB")
     calm, tense = make_backdrop()
     ctx = {"logo": logo.resize((88, 88), Image.LANCZOS), "logo_big": logo.resize((150, 150), Image.LANCZOS),
-           "calm": calm, "tense": tense}
+           "calm": calm, "tense": tense,
+           "badges": [Image.open(os.path.join(HERE, f)).convert("RGBA") for f in ("badge-app-store.png", "badge-google-play.png")]}
     tmp = tempfile.mkdtemp()
     wav = os.path.join(tmp, "mix.wav")
     write_wav(wav, soundtrack(spec, total, clips))
