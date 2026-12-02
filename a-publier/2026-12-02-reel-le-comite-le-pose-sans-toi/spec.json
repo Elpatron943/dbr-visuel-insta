@@ -1,0 +1,73 @@
+{
+  "kicker": "DÉRISQUER UN DEAL",
+  "scenes": [
+    {
+      "type": "hook",
+      "lines": [
+        "Le risque que",
+        "tu ne poses pas,",
+        "le comité le",
+        "pose sans toi."
+      ],
+      "gold": [
+        "toi"
+      ],
+      "duration": 3.8
+    },
+    {
+      "type": "quote",
+      "tone": "wrong",
+      "label": "La phrase qui rassure à tort",
+      "text": "Tout le monde est d'accord.",
+      "note": "Personne n'a dit ce qui pourrait échouer. Les doutes seront dits en comité, sans toi.",
+      "duration": 4.6
+    },
+    {
+      "type": "quote",
+      "tone": "right",
+      "label": "La question à poser",
+      "text": "Si ce projet ne donne rien dans un an, quelle en sera la cause, à votre avis ?",
+      "note": "Puis : qui, chez vous, se pose déjà cette question ?",
+      "duration": 5.4
+    },
+    {
+      "type": "list",
+      "title": "Avant le comité",
+      "gold": [
+        "comité"
+      ],
+      "items": [
+        {
+          "title": "Faire parler le risque",
+          "text": "Dans les mots du client."
+        },
+        {
+          "title": "L'écrire avec un nom",
+          "text": "Avec celui qui le porte chez le client."
+        },
+        {
+          "title": "Lui donner une parade",
+          "text": "Une étape du plan qui le réduit."
+        },
+        {
+          "title": "Armer ton sponsor",
+          "text": "« Votre comité va parler de risque. Préparons ensemble les réponses. »"
+        }
+      ],
+      "duration": 9.0
+    },
+    {
+      "type": "end",
+      "text": "Quel risque n'est pas écrit dans ton deal ?",
+      "gold": [
+        "écrit"
+      ],
+      "cta": "daily-business-review.com",
+      "duration": 3.8
+    }
+  ],
+  "music": {
+    "bpm": 96,
+    "seed": 2
+  }
+}
