@@ -1,0 +1,48 @@
+Directeur commercial | « Nos commerciaux ne remplissent pas le CRM. » | « Qu'est-ce que ça vous empêche de voir, concrètement ? »
+DAF | « Notre forecast est faux tous les trimestres. » | « De combien, et dans quel sens ? »
+DG | « Je veux que mes équipes vendent plus. » | « Plus de deals, plus gros, ou plus vite ? »
+Directeur commercial | « On perd trop de deals en fin de cycle. » | « À quelle étape exactement, et contre qui ? »
+Directeur des ventes | « Tout va bien, on est à 98 % de l'objectif. » | « Et l'an prochain, l'objectif monte de combien ? »
+DG | « Le problème, ce sont les commerciaux. » | « Lesquels, et qu'est-ce qu'ils font différemment des meilleurs ? »
+Directeur commercial | « On a besoin de plus de leads. » | « Combien de vos leads actuels deviennent des deals ? »
+DAF | « Je veux réduire les coûts. » | « Lesquels, et qui en est responsable ? »
+Directeur commercial | Il parle vingt minutes sans s'arrêter de son entreprise. | « Si vous deviez retenir une seule chose à changer, ce serait laquelle ? »
+DSI | « Le besoin vient du métier, pas de moi. » | « Qu'est-ce que le métier vous a dit, avec ses mots ? »
+Directeur commercial | « On a essayé une formation l'an dernier, ça n'a rien donné. » | « Qu'est-ce qui aurait dû changer, et qu'est-ce qui n'a pas changé ? »
+DG | « On veut être leader sur notre marché. » | « Qu'est-ce qui vous en sépare aujourd'hui, en chiffres ? »
+Directeur commercial | « Je veux un tableau de bord. » | « Quelle décision prendrez-vous avec ce tableau de bord ? »
+Directrice commerciale | « Nos cycles de vente sont trop longs. » | « Combien de temps aujourd'hui, et combien ce serait acceptable ? »
+DAF | « On n'a jamais mesuré ça. » | « Alors faisons une estimation ensemble : à la louche, combien ? »
+Directeur commercial | « C'est un problème, mais pas une priorité. » | « Qu'est-ce qui passe avant, et pourquoi ? »
+DG | « Mon prédécesseur avait lancé ce projet, je ne sais pas où il en est. » | « Qu'est-ce que vous, vous voulez obtenir ? »
+Directeur commercial | « Les nouveaux mettent six mois à être productifs. » | « Combien vous coûtent ces six mois par recrue ? »
+Responsable des ventes | « Je dois en parler à mon équipe avant de vous répondre. » | « Bonne idée. Quelle question leur poserez-vous ? »
+Directeur commercial | Réponse floue : « Un peu tout, en fait. » | « Si vous ne pouviez régler qu'un seul point, lequel ? »
+DAF | « Le problème est connu depuis deux ans. » | « Qu'est-ce qui a empêché de le régler jusqu'ici ? »
+DG | « On a un nouvel actionnaire qui veut des résultats. » | « Quels résultats, et pour quand ? »
+Directeur commercial | « On travaille surtout à la recommandation. » | « Que se passe-t-il quand les recommandations ralentissent ? »
+Directeur commercial | « On a perdu notre plus gros client. » | « Qu'est-ce qui vous a manqué pour le voir venir ? »
+Directeur des opérations | « Les ventes promettent des choses qu'on ne peut pas livrer. » | « Pouvez-vous me donner le dernier exemple ? »
+Directeur commercial | « Mes managers passent leur temps en reporting. » | « Combien d'heures par semaine, et pour qui ? »
+DG | « On veut ouvrir un nouveau marché. » | « Qu'est-ce qui doit être vrai dans un an pour que ce soit réussi ? »
+Directrice commerciale | « Le marché est difficile en ce moment. » | « Qu'est-ce qui a changé chez vos clients depuis un an ? »
+Directeur commercial | « On fait déjà des revues de pipeline toutes les semaines. » | « Qu'est-ce qui en ressort, concrètement, chaque lundi ? »
+DAF | « Les remises nous coûtent cher. » | « Qui les accorde, et sur quels critères ? »
+Directeur commercial | « On a trop de deals qui traînent. » | « Combien, et depuis quand pour le plus ancien ? »
+DG | « On veut que le CRM serve enfin à quelque chose. » | « À quoi devrait-il servir, lundi matin, pour vos managers ? »
+Directeur commercial | « Je n'ai pas de visibilité sur ce que font mes commerciaux. » | « Qu'est-ce que vous aimeriez savoir que vous ne savez pas ? »
+Responsable grands comptes | « Nos clients achètent de plus en plus via les achats. » | « Qu'est-ce que ça a changé dans vos marges ? »
+Directeur commercial | « On a un turnover énorme dans l'équipe. » | « Pourquoi partent-ils, d'après eux ? »
+DAF | « On veut un retour sur investissement en moins d'un an. » | « Sur quel indicateur le mesurerez-vous ? »
+DG | Il répond à chaque question par « c'est compliqué ». | « Qu'est-ce qui le rend compliqué, précisément ? »
+Directeur commercial | « On vient de recruter dix commerciaux. » | « Comment saurez-vous dans trois mois si c'était une bonne décision ? »
+Directrice commerciale | « Le siège nous impose des objectifs irréalistes. » | « Qu'est-ce qui vous permettrait de les tenir quand même ? »
+Directeur commercial | « Je veux juste que mes gars suivent la méthode. » | « Quelle méthode, et où la lâchent-ils ? »
+DG | « On n'a pas de process de vente, chacun fait à sa façon. » | « Qui obtient les meilleurs résultats, et comment fait-il ? »
+Directeur commercial | Le client minimise : « C'est un petit sujet. » | « Si rien ne change, à quoi ressemble ce petit sujet dans un an ? »
+DAF | « On a déjà un outil, il suffit de mieux l'utiliser. » | « Qu'est-ce qui empêche de mieux l'utiliser aujourd'hui ? »
+Directeur commercial | « On perd sur le prix. » | « Sur combien de deals perdus, le prix était-il vraiment la raison ? »
+Responsable commercial | Il donne des réponses de manuel. | « Et dans la vraie vie, la semaine dernière, comment ça s'est passé ? »
+DG | « Il faut que ce soit simple. » | « Simple pour qui, et qu'est-ce qui est compliqué aujourd'hui ? »
+Directeur commercial | « On a raté l'objectif de 15 % ce trimestre. » | « Qu'est-ce qui explique l'écart, d'après vous ? »
+Directeur commercial | « On réfléchit à tout ça pour l'année prochaine. » | « Qu'est-ce qui doit être décidé avant la fin de l'année ? »

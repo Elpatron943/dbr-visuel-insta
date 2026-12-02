@@ -1,0 +1,48 @@
+Commerciale | « Ce deal est à 50 %, je le sens bien. » | « Qu'est-ce que le client a fait cette semaine qui le prouve ? »
+Commercial | « Je n'ai pas eu le temps de mettre à jour le CRM. » | « Lequel de tes deals a le plus changé cette semaine ? Commençons par lui. »
+Commerciale senior | « Je ne fais pas de prospection, j'ai assez de clients. » | « Combien de tes deals actuels signeront dans les six mois ? »
+Commercial | « Le client m'a dit oui, c'est dans la poche. » | « Qui t'a dit oui, et peut-il signer ? »
+Commercial junior | « Je ne sais pas comment relancer sans être lourd. » | « Quelle information neuve peux-tu lui apporter avec ta relance ? »
+Commerciale | « J'ai perdu le deal à cause du prix. » | « Qu'est-ce que le client t'a dit exactement, mot pour mot ? »
+Commercial | Son pipeline triple la veille de la revue. | « Lesquels de ces nouveaux deals ont un rendez-vous daté ? »
+Commercial | « J'ai besoin d'une remise pour signer ce mois-ci. » | « Qu'est-ce que le client donne en échange ? »
+Commerciale | « Je n'arrive pas à atteindre le décideur. » | « Qu'est-ce que ton contact gagne à te le présenter ? »
+Commercial | « Mon objectif est irréaliste. » | « Qu'est-ce qui te manque pour l'atteindre, concrètement ? »
+Commercial | « Ce client est impossible, il change d'avis tout le temps. » | « Qui d'autre que lui pèse dans la décision ? »
+Commerciale | « J'ai fait vingt rendez-vous ce mois-ci, mais aucun deal. » | « À quelle étape s'arrêtent-ils, ces vingt rendez-vous ? »
+Commercial | Il présente un deal de 500 000 € sorti de nulle part. | « Comment est-il arrivé, et qu'est-ce que le client a déjà fait ? »
+Commercial | « Je suis sûr de signer, pas besoin de revue. » | « Alors elle durera trois minutes. Quelle est la prochaine étape datée ? »
+Commerciale | « Le marketing ne m'envoie que des mauvais leads. » | « Sur les dix derniers, qu'est-ce qui les rendait mauvais ? »
+Commercial | « Je préfère travailler seul. » | « D'accord. Sur quel deal un deuxième regard t'aurait-il aidé ? »
+Commercial | « Le client a besoin de plus de temps. » | « Pour faire quoi, et l'a-t-il dit ? »
+Commerciale | Elle dépasse son objectif, mais avec des remises partout. | « Combien t'ont coûté tes remises ce trimestre ? »
+Commercial | « Je ne vois pas l'intérêt de la méthode. » | « Sur quel deal perdu t'aurait-elle évité une surprise ? »
+Commercial | « J'ai oublié de rappeler le client. » | « Quand le rappelles-tu, et avec quelle question ? »
+Commerciale | Son deal principal glisse au trimestre suivant. | « Qu'est-ce qui a changé chez le client, et quand l'as-tu su ? »
+Commercial | « Je n'ose pas parler de prix. » | « Qu'est-ce qui se passe, d'après toi, si tu en parles au bon moment ? »
+Commercial | « J'ai tout envoyé, j'attends la réponse. » | « Qu'est-ce qui est prévu si la réponse n'arrive pas vendredi ? »
+Commerciale | Elle veut garder un deal mort pour ne pas faire baisser son pipeline. | « Qu'est-ce que ce deal t'empêche de voir dans le reste de ton pipeline ? »
+Commercial | « Le client ne veut pas que je parle à son chef. » | « Qu'est-ce qu'il craint, d'après toi ? »
+Commercial | « Mes rendez-vous se passent bien mais rien n'avance. » | « Avec quelle prochaine étape repars-tu de chaque rendez-vous ? »
+Commerciale | « J'ai trop de deals, je ne peux pas tous les suivre. » | « Lesquels garderais-tu si tu ne devais en garder que dix ? »
+Commercial | Il annonce son forecast le vendredi soir, sans détail. | « Pour chaque deal, qui signe et quand ? »
+Commercial | « Le concurrent a dénigré notre produit. » | « Qu'est-ce que le client t'a demandé ensuite ? »
+Commerciale | Elle perd trois fois de suite contre le même concurrent. | « Qu'est-ce que ce concurrent fait avant nous dans le cycle ? »
+Commercial | « Je n'ai pas le temps de m'entraîner. » | « Quel rendez-vous de la semaine prochaine te fait le plus peur ? Préparons-le. »
+Commercial | « Ce client m'a menti. » | « Qu'est-ce qu'on aurait pu vérifier plus tôt ? »
+Commerciale | Son taux de transformation est deux fois plus bas que celui de l'équipe. | « À quelle étape perds-tu le plus, par rapport aux autres ? »
+Commercial | « Le deal est perdu, passons à autre chose. » | « Avant de passer à autre chose, qu'est-ce qu'on retient pour le prochain ? »
+Commercial | « Je veux changer de secteur, le mien est saturé. » | « Qu'est-ce qui marche chez les meilleurs de ton secteur ? »
+Commerciale | « J'ai accepté une clause sans te demander. » | « Merci de le dire. Laquelle, et qu'est-ce qu'on fait maintenant ? »
+Commercial | Il recopie les mêmes notes à chaque rendez-vous. | « Qu'est-ce que tu as appris de nouveau au dernier rendez-vous ? »
+Commercial | « Je n'arrive pas à dire non à un client. » | « Quelle demande aurais-tu dû refuser ce mois-ci, et comment ? »
+Commerciale | Son deal est passé à l'étape suivante sans rendez-vous. | « Qu'est-ce qui justifie le changement d'étape ? »
+Commercial | « Je pense que je vais perdre ce deal. » | « Qu'est-ce qui te le fait penser, et que peut-on encore tenter ? »
+Commercial | « J'ai trouvé un raccourci : je saute la découverte. » | « Qu'est-ce que tu ne sais pas encore sur ce client ? »
+Commerciale | Elle signe beaucoup de petits deals, jamais de gros. | « Qu'est-ce qui t'arrête sur les gros comptes ? »
+Commercial | « Le client veut une démo, c'est bon signe. » | « Qu'est-ce qu'il veut voir, et qui sera dans la salle ? »
+Commercial | Il met la même date de clôture à tous ses deals. | « Pour chacun, qu'est-ce qui doit arriver d'ici cette date ? »
+Commerciale | « Je n'ai pas de champion sur ce deal. » | « Qui, chez le client, gagne le plus si le projet réussit ? »
+Commercial | « Je veux reprendre ce deal perdu l'an dernier. » | « Qu'est-ce qui a changé chez le client depuis ? »
+Commercial | Il a promis une fonctionnalité qui n'existe pas. | « Appelons le client ensemble aujourd'hui pour corriger. »
+Commerciale | « Je suis fatiguée, rien ne marche ce mois-ci. » | « Quel deal te ferait le plus de bien à signer ? Avançons-le ensemble. »

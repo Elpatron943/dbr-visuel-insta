@@ -1,0 +1,48 @@
+Champion | « Le DG signe tout ce que je lui recommande. » | « Super. Quand l'a-t-il fait pour la dernière fois, et sur quel montant ? »
+DAF | « Je ne suis pas concerné par ce projet. » | « Pourtant c'est vous qui validerez la dépense. Qu'avez-vous besoin de voir ? »
+Champion | « Le comité de direction se réunit le mois prochain. » | « Qui y présente le projet, et combien de temps a-t-il ? »
+Directeur commercial | « Je dois faire valider par le groupe. » | « Qui, au groupe, et sur quels critères ? »
+Assistante du DG | « Il ne rencontre pas les fournisseurs. » | « Je comprends. Quelle information lui faut-il pour décider sans me voir ? »
+Champion | « Les achats vont s'en mêler, mais c'est une formalité. » | « Quand interviennent-ils, et qu'est-ce qu'ils regardent en premier ? »
+DSI | « Je bloquerai tout projet qui ne passe pas par mon équipe. » | « Alors passons par votre équipe dès maintenant. Qui dois-je voir ? »
+Directeur commercial | « Mon patron est contre, mais je vais le convaincre. » | « Qu'est-ce qui le fait être contre, d'après vous ? »
+Champion | « Le juridique, c'est ma collègue, elle dira oui. » | « Pouvons-nous lui envoyer le contrat type dès cette semaine ? »
+DG | « Voyez ça avec mon directeur commercial. » | « Avec plaisir. Qu'attendez-vous de lui sur ce sujet ? »
+Champion | « Je pars en congé maternité dans trois semaines. » | « Qui porte le projet pendant votre absence ? Présentons-le ensemble. »
+Directeur commercial | « Mon N+1 veut voir trois solutions. » | « Qu'est-ce qui le fera choisir entre les trois ? »
+DAF | « Je veux parler directement à votre direction. » | « Bien sûr. Qu'est-ce que vous voulez entendre d'elle ? »
+Champion | « Il y a un nouveau DG, tout est gelé. » | « Quelles sont ses trois priorités ? Voyons si on en fait partie. »
+Directeur commercial | « Le directeur marketing veut aussi donner son avis. » | « Très bien. Qu'est-ce qu'il gagne ou perd avec ce projet ? »
+Champion | « Ne contactez personne d'autre, ça m'appartient. » | « D'accord. Comment faisons-nous pour que le projet ne dépende pas que de vous ? »
+DG | « C'est mon associé qui décide sur ces sujets. » | « Pouvons-nous prévoir un échange à trois ? »
+Responsable achats | « Je suis le seul interlocuteur désormais. » | « Entendu. Comment garder le lien avec le métier pour que le besoin reste juste ? »
+Directeur commercial | « Le DG a un ami qui vend une solution concurrente. » | « Qu'est-ce que le DG attend de ce projet, lui ? »
+Champion | « Le comité veut une présentation de dix minutes. » | « Préparons-la ensemble : quelle est la première question qu'ils poseront ? »
+DSI | « Il faut une analyse de sécurité, ça prend trois mois. » | « Lançons-la maintenant. De quoi avez-vous besoin de notre côté ? »
+Directeur commercial | « Les managers terrain ne sont pas au courant. » | « Qui d'entre eux doit être convaincu en premier ? »
+DAF | « Je signe seulement en fin de trimestre. » | « Quelle date exacte, et qu'est-ce qui doit être prêt avant ? »
+Champion | « Mon chef est d'accord, il me l'a dit à la machine à café. » | « Super. Pouvons-nous le confirmer avec lui en dix minutes ? »
+DG | « Je délègue complètement ce sujet. » | « À qui, et avec quel pouvoir de décision ? »
+Directeur commercial | Deux directeurs régionaux se disputent le projet. | « Qu'est-ce que chacun veut obtenir ? »
+Champion | « Il faut l'accord des représentants du personnel. » | « Quand se réunissent-ils, et qu'est-ce qui les inquiète ? »
+Responsable achats | « Le métier n'a pas à vous parler pendant l'appel d'offres. » | « Je respecte la règle. Le cahier des charges reflète-t-il bien le besoin ? »
+Directeur commercial | « Notre maison mère impose ses outils. » | « Qui, à la maison mère, peut accorder une exception ? »
+Champion | Il ne veut pas que vous voyiez le DAF. | « Qu'est-ce qui vous inquiète si je le rencontre ? »
+DG | « C'est le conseil d'administration qui tranche. » | « Qu'est-ce que le conseil regarde pour trancher ? »
+Directeur commercial | « On attend la nomination du nouveau directeur des ventes. » | « Qui assure l'intérim, et peut-il avancer sans attendre ? »
+Champion | « Le projet est soutenu par tout le monde. » | « Qui serait le plus gêné s'il échouait ? »
+DAF | « Ce n'est pas dans le budget de cette année. » | « Dans quel budget pourrait-il entrer, et qui le tient ? »
+Directeur commercial | « J'ai besoin que vous convainquiez mes managers. » | « Avec plaisir. Qu'est-ce qu'ils craignent, d'après vous ? »
+Champion | Il a changé d'avis sans explication. | « Qu'est-ce qui s'est passé depuis notre dernier échange ? »
+DG | « Je veux l'avis de mes commerciaux avant de décider. » | « Lesquels, et sur quoi précisément ? »
+Directeur commercial | « Le DSI nous a déjà dit non une fois. » | « Sur quoi portait son non ? »
+Champion | « On a un sponsor au comité, mais il ne veut pas se montrer. » | « Qu'est-ce qui le ferait se montrer ? »
+Directeur commercial | « Les achats veulent un appel d'offres formel. » | « Pouvons-nous participer à la rédaction des critères ? »
+DG | « Mon directeur financier est un peu radin. » | « Qu'est-ce qui l'a convaincu sur le dernier investissement qu'il a accepté ? »
+Champion | « Je ne sais pas qui signe au-delà de 50 000 €. » | « Pouvez-vous le découvrir cette semaine ? Je vous aide à poser la question. »
+Directeur commercial | « Il y a eu une fusion, deux équipes, deux avis. » | « Qui aura le dernier mot après la fusion ? »
+Responsable formation | « Le projet doit passer par le plan de formation. » | « Quand est-il arrêté, et qui l'arrête ? »
+Champion | « Le DG veut une référence client avant de signer. » | « Quel genre de client, et qu'est-ce qu'il veut lui demander ? »
+Directeur commercial | Le décideur annule pour la deuxième fois. | « Est-ce que le sujet est toujours prioritaire pour lui ? »
+DAF | « Je veux voir le contrat avant le comité. » | « Bien sûr. Qu'est-ce qui vous ferait le refuser ? »
+Champion | « Laissez-moi gérer, je vous tiens au courant. » | « D'accord. Fixons ensemble la date du prochain point. »

@@ -1,0 +1,48 @@
+Directeur commercial | « Je n'ai pas le temps, je suis en réunion dans deux minutes. » | « Alors je prends trente secondes, et vous me dites si ça vaut un vrai rendez-vous. »
+DAF | « Comment avez-vous eu mon numéro ? » | « Par votre site. Je vous appelle pour une raison précise, je vous la donne en une phrase ? »
+DG | « On reçoit dix appels comme le vôtre par jour. » | « Justement. Qu'est-ce qui ferait que le onzième vaille la peine d'être écouté ? »
+Directeur commercial | « Ce n'est pas le bon moment, on est en clôture d'exercice. » | « Je comprends. Quand la clôture est passée, quel sujet revient en premier sur votre bureau ? »
+Responsable achats | « Inscrivez-vous sur notre portail fournisseurs. » | « Je le fais. Qui, côté métier, exprime le besoin avant qu'il arrive sur le portail ? »
+DSI | « On ne change pas d'outil cette année. » | « Entendu. Qu'est-ce qui vous ferait changer d'avis en cours d'année ? »
+Directeur commercial | Il décroche : « Oui ? » et attend. | Se présenter en une phrase, puis donner la raison de l'appel avant toute question.
+DG | « Vous vendez quoi, exactement ? » | « Rien pour l'instant. Je cherche à savoir si vous avez le problème que nous réglons. »
+Directeur des opérations | « Envoyez-moi un mail, je le lirai. » | « Volontiers. Quelle phrase dans l'objet vous ferait l'ouvrir ? »
+Assistante de direction | « Il est en déplacement toute la semaine. » | « Merci. À quel moment de la journée prend-il ses appels quand il voyage ? »
+Directeur commercial | « On a déjà vu votre concurrent le mois dernier. » | « Et qu'est-ce qui vous a fait ne pas aller plus loin avec lui ? »
+DAF | « On n'a pas de budget pour ça. » | « Je ne vous demande pas de budget. Ce sujet vous coûte-t-il quelque chose aujourd'hui ? »
+Responsable marketing | Réponse à un message LinkedIn : « Pas intéressée, merci. » | « Merci de votre réponse. Par curiosité, c'est le sujet ou le moment qui ne colle pas ? »
+DG | Rencontré sur un salon : « Passez me voir à l'occasion. » | « Avec plaisir. Je vous propose mardi ou jeudi, qu'est-ce qui vous arrange ? »
+Directeur commercial | « Qui vous a parlé de moi ? » (recommandation) | Citer la personne et ce qu'elle a dit du problème, pas du produit.
+DRH | « Ce n'est pas moi qui m'occupe de ça. » | « Merci. Qui s'en occupe, et qu'est-ce que je devrais savoir avant de l'appeler ? »
+Directeur général adjoint | « Vous avez deux minutes, allez-y. » | Une seule question sur son problème, puis se taire.
+Directeur commercial | « On fait tout en interne. » | « Bien. Qu'est-ce qui prend le plus de temps à votre équipe en interne aujourd'hui ? »
+Gérant de PME | « Les grosses solutions, c'est pas pour nous. » | « Ça tombe bien. Quelle taille de problème avez-vous, vous ? »
+DSI | « Mettez-vous en relation avec notre intégrateur. » | « Je le ferai. Pour qu'il ait le bon contexte, quel est l'enjeu de votre côté ? »
+Directeur commercial | Il rappelle trois jours après : « Vous m'avez appelé ? » | Redonner la raison en une phrase et proposer un créneau précis.
+DAF | « On vient de signer avec quelqu'un d'autre. » | « Félicitations. Qu'est-ce qui a fait la différence dans votre choix ? »
+Responsable des ventes | « Je ne réponds jamais aux numéros inconnus, vous avez eu de la chance. » | « Alors je vais droit au but : comment gérez-vous ce sujet aujourd'hui ? »
+DG | « Votre mail était trop long, je ne l'ai pas lu. » | « Vous avez raison. En une phrase : est-ce un sujet chez vous en ce moment ? »
+Directeur commercial | « On est en pleine réorganisation. » | « Justement, qu'est-ce que la réorganisation doit régler ? »
+Office manager | « Laissez vos coordonnées, je transmettrai. » | « Merci. Je préfère le rappeler : quel est le meilleur moment ? »
+DAF | « Je ne prends pas de rendez-vous avec des fournisseurs que je ne connais pas. » | « Normal. Qu'est-ce qui vous ferait accepter vingt minutes avec un inconnu ? »
+Directeur commercial | « On a eu une mauvaise expérience avec un outil comme le vôtre. » | « Qu'est-ce qui s'est mal passé, exactement ? »
+DG | Réponse à un mail de relance : « Arrêtez de m'écrire. » | « C'est noté, je ne vous écrirai plus. Merci de me l'avoir dit clairement. »
+Directeur des ventes | « Rappelez-moi après le salon. » | « Avec plaisir. Qu'attendez-vous de ce salon cette année ? »
+Responsable commercial | « Je ne suis pas décisionnaire. » | « Merci de le dire. Qui l'est, et comment est-ce qu'il prend ce genre de décision ? »
+DAF | « Ça coûte combien ? » dès la première minute. | « Ça dépend de ce que ça vous fait gagner. Qu'est-ce qui vous coûte le plus aujourd'hui ? »
+DG | « Vous êtes encore une start-up ? » | « Oui. Qu'est-ce qui vous inquiéterait, concrètement, à travailler avec nous ? »
+Directeur commercial | Message vocal laissé par erreur : il rappelle, agacé. | S'excuser en une phrase, puis donner la raison de l'appel.
+Responsable d'agence | « Il faut voir avec le siège. » | « D'accord. Qu'est-ce que le siège vous demande d'améliorer cette année ? »
+Directeur commercial | « Je connais déjà le sujet, j'ai lu des articles. » | « Tant mieux. Qu'est-ce qui vous a semblé faux dans ce que vous avez lu ? »
+DG | « Faites-moi une démo, là, maintenant, au téléphone. » | « Je peux. Avant, quel cas voulez-vous voir résolu ? »
+DAF | « Envoyez-moi plutôt un devis. » | « Je le ferai juste. Pour ça, j'ai besoin de deux chiffres : vous me les donnez ? »
+Directeur commercial | Webinaire : il a assisté mais ne répond pas aux relances. | « Qu'est-ce qui vous avait fait vous inscrire ? »
+Directeur commercial | « Ici, mes commerciaux n'ont pas besoin d'aide. » | « Ils atteignent tous leur objectif ? »
+DG | « On est trop petits pour ça. » | « Combien de personnes vendent chez vous aujourd'hui ? »
+Responsable formation | « On a déjà un catalogue de formations. » | « Lesquelles changent vraiment ce que font vos commerciaux le lundi suivant ? »
+Directeur commercial | Le prospect répond « Oui, mais pas avant six mois. » | « Qu'est-ce qui doit être prêt dans six mois, et par qui ? »
+DSI | « Votre solution est dans le cloud ? Alors c'est non. » | « Qu'est-ce que votre politique demande exactement ? »
+Directeur commercial | « Vous avez trente secondes, pas une de plus. » | Une phrase sur le problème des pairs, une question, puis le silence.
+DG | Ancien client d'un concurrent : « On a arrêté ce genre d'outil. » | « Pourquoi l'avez-vous arrêté ? »
+Directeur commercial | « Je préfère que vous parliez à mon adjoint. » | « Avec plaisir. Que voulez-vous qu'il vérifie avant de vous en reparler ? »
+Gérant | « Mon comptable s'occupe de tout ça. » | « Et de votre côté, qu'est-ce qui vous empêche de dormir ? »

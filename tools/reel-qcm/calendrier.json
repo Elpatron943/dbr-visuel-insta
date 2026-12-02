@@ -1,0 +1,2922 @@
+[
+ {
+  "date": "2026-12-03",
+  "etape": "Proposition",
+  "interlocuteur": "Directeur général",
+  "situation": "C'est intéressant. Envoyez-moi une proposition, je regarde.",
+  "bonne_reponse": "Volontiers. Pour qu'elle vous serve, qui d'autre la lira ?",
+  "statut": "produit"
+ },
+ {
+  "date": "2026-12-04",
+  "etape": "Négociation",
+  "interlocuteur": "DAF",
+  "situation": "Un geste sur les délais de paiement, à soixante jours, et on avance.",
+  "bonne_reponse": "Et de votre côté, que pourriez-vous faire en échange ?",
+  "statut": "produit"
+ },
+ {
+  "date": "2026-12-05",
+  "etape": "Closing",
+  "interlocuteur": "Directeur général",
+  "situation": "Vous êtes bien sur ma messagerie. Laissez-moi un message, je vous rappelle.",
+  "bonne_reponse": "Dois-je comprendre que le projet n'est plus prioritaire ?",
+  "statut": "produit"
+ },
+ {
+  "date": "2026-12-06",
+  "etape": "Pilotage",
+  "interlocuteur": "Commercial de l'équipe",
+  "situation": "Celui-là, je le mets à quatre-vingt-dix pour cent. Il signe avant la fin du mois.",
+  "bonne_reponse": "Quelle est la prochaine étape datée côté client ?",
+  "statut": "produit"
+ },
+ {
+  "date": "2026-12-07",
+  "etape": "Prospection",
+  "interlocuteur": "Directeur des opérations",
+  "situation": "Envoyez-moi une plaquette par mail, je regarderai.",
+  "bonne_reponse": "Je vous l'envoie. Pour bien la choisir, comment gérez-vous ça aujourd'hui ?",
+  "statut": "produit"
+ },
+ {
+  "date": "2026-12-08",
+  "etape": "Découverte",
+  "interlocuteur": "Directeur commercial",
+  "situation": "Il nous faut juste un module de reporting, rien de plus.",
+  "bonne_reponse": "Qu'est-ce qui vous fait dire que c'est le reporting qui manque ?",
+  "statut": "produit"
+ },
+ {
+  "date": "2026-12-09",
+  "etape": "Décideurs",
+  "interlocuteur": "",
+  "situation": "« Je convaincrai le DG moi-même, pas besoin de le voir. »",
+  "bonne_reponse": "« Préparons-le ensemble : quelle question vous posera-t-il en premier ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2026-12-10",
+  "etape": "Proposition",
+  "interlocuteur": "",
+  "situation": "« Votre concurrent a une fonction que vous n'avez pas. »",
+  "bonne_reponse": "« Qu'est-ce que cette fonction vous permettrait de faire ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2026-12-11",
+  "etape": "Négociation",
+  "interlocuteur": "",
+  "situation": "« Notre budget est de 30 000 €, pas plus. »",
+  "bonne_reponse": "« Ce budget a été fixé avant ou après avoir chiffré le problème ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2026-12-12",
+  "etape": "Closing",
+  "interlocuteur": "",
+  "situation": "« On signe en janvier, c'est sûr. »",
+  "bonne_reponse": "« Qu'est-ce qui doit se passer d'ici là pour que ce soit sûr ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2026-12-13",
+  "etape": "Pilotage",
+  "interlocuteur": "",
+  "situation": "Un deal stagne depuis 60 jours, le commercial veut le garder.",
+  "bonne_reponse": "« Qu'a fait le client, lui, depuis 60 jours ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2026-12-14",
+  "etape": "Prospection",
+  "interlocuteur": "",
+  "situation": "« On a déjà un prestataire, ça se passe bien. »",
+  "bonne_reponse": "« Tant mieux. Si vous pouviez changer une seule chose chez lui, ce serait quoi ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2026-12-15",
+  "etape": "Découverte",
+  "interlocuteur": "",
+  "situation": "« On n'a pas vraiment de problème, on regarde. »",
+  "bonne_reponse": "« Qu'est-ce qui vous a fait regarder maintenant ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2026-12-16",
+  "etape": "Décideurs",
+  "interlocuteur": "",
+  "situation": "Le DG annule la réunion de décision la veille.",
+  "bonne_reponse": "« Qu'est-ce qui a changé dans ses priorités depuis notre dernier échange ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2026-12-17",
+  "etape": "Proposition",
+  "interlocuteur": "",
+  "situation": "« Faites-nous un pilote gratuit de trois mois. »",
+  "bonne_reponse": "« Quels résultats, mesurés comment, déclencheraient la commande ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2026-12-18",
+  "etape": "Négociation",
+  "interlocuteur": "",
+  "situation": "Les achats : « Dernier tour, il faut 15 % de plus. »",
+  "bonne_reponse": "« Si j'y réponds, est-ce la dernière condition avant la signature ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2026-12-19",
+  "etape": "Closing",
+  "interlocuteur": "",
+  "situation": "Le juridique ajoute des clauses la veille de la signature.",
+  "bonne_reponse": "« Lesquelles bloquent vraiment, et qui peut les arbitrer chez vous ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2026-12-20",
+  "etape": "Pilotage",
+  "interlocuteur": "",
+  "situation": "Le forecast de l'équipe est à 140 % en début de trimestre.",
+  "bonne_reponse": "« Lesquels de ces deals ont un décideur identifié et une date ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2026-12-21",
+  "etape": "Prospection",
+  "interlocuteur": "",
+  "situation": "« Rappelez-moi en janvier. »",
+  "bonne_reponse": "« Avec plaisir. Qu'est-ce qui aura changé en janvier ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2026-12-22",
+  "etape": "Découverte",
+  "interlocuteur": "",
+  "situation": "« Ça nous ferait gagner du temps. »",
+  "bonne_reponse": "« Combien de temps, pour qui, et pour en faire quoi ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2026-12-23",
+  "etape": "Décideurs",
+  "interlocuteur": "",
+  "situation": "Le contact change de poste en plein deal.",
+  "bonne_reponse": "« Avant votre départ, pouvez-vous me présenter à celui qui reprend ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2026-12-24",
+  "etape": "Proposition",
+  "interlocuteur": "",
+  "situation": "« Avez-vous des références dans notre secteur ? » (aucune)",
+  "bonne_reponse": "« Pas encore. Qu'est-ce que ces références devraient vous prouver ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2026-12-25",
+  "etape": "Négociation",
+  "interlocuteur": "",
+  "situation": "« Sur trois ans, vous baissez de 20 % ? »",
+  "bonne_reponse": "« Quelle part de cet engagement est ferme ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2026-12-26",
+  "etape": "Closing",
+  "interlocuteur": "",
+  "situation": "Le champion : « C'est validé de mon côté ! »",
+  "bonne_reponse": "« Merci. Qui signe, et que doit-il voir pour le faire ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2026-12-27",
+  "etape": "Pilotage",
+  "interlocuteur": "",
+  "situation": "Un commercial perd trois deals de suite au même stade.",
+  "bonne_reponse": "« Que s'est-il passé chez le client juste avant chaque perte ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2026-12-28",
+  "etape": "Prospection",
+  "interlocuteur": "",
+  "situation": "L'assistante : « C'est à quel sujet ? »",
+  "bonne_reponse": "Le problème précis, en une phrase, sans le nom du produit.",
+  "statut": "prévu"
+ },
+ {
+  "date": "2026-12-29",
+  "etape": "Découverte",
+  "interlocuteur": "",
+  "situation": "Deux interlocuteurs se contredisent en réunion.",
+  "bonne_reponse": "« Que se passe-t-il si vous ne faites rien ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2026-12-30",
+  "etape": "Décideurs",
+  "interlocuteur": "",
+  "situation": "Le DAF veut vous voir seul, sans votre champion.",
+  "bonne_reponse": "« Avec plaisir. Je préviens votre collègue pour qu'il ne soit pas surpris ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2026-12-31",
+  "etape": "Proposition",
+  "interlocuteur": "Directeur commercial",
+  "situation": "« Montrez-moi toutes les fonctionnalités. »",
+  "bonne_reponse": "« Je vous montre les trois qui règlent votre problème. Le reste, si vous le voulez. »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-01-01",
+  "etape": "Négociation",
+  "interlocuteur": "DAF",
+  "situation": "« Faites-moi un prix pour le volume. »",
+  "bonne_reponse": "« À partir de quel volume, et engagé sur combien de temps ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-01-02",
+  "etape": "Closing",
+  "interlocuteur": "Directeur commercial",
+  "situation": "« On est d'accord sur tout, il reste à trouver le temps de signer. »",
+  "bonne_reponse": "« Bloquons dix minutes jeudi pour la signature électronique ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-01-03",
+  "etape": "Pilotage",
+  "interlocuteur": "Commerciale",
+  "situation": "« Ce deal est à 50 %, je le sens bien. »",
+  "bonne_reponse": "« Qu'est-ce que le client a fait cette semaine qui le prouve ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-01-04",
+  "etape": "Prospection",
+  "interlocuteur": "Directeur commercial",
+  "situation": "« Je n'ai pas le temps, je suis en réunion dans deux minutes. »",
+  "bonne_reponse": "« Alors je prends trente secondes, et vous me dites si ça vaut un vrai rendez-vous. »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-01-05",
+  "etape": "Découverte",
+  "interlocuteur": "Directeur commercial",
+  "situation": "« Nos commerciaux ne remplissent pas le CRM. »",
+  "bonne_reponse": "« Qu'est-ce que ça vous empêche de voir, concrètement ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-01-06",
+  "etape": "Décideurs",
+  "interlocuteur": "Champion",
+  "situation": "« Le DG signe tout ce que je lui recommande. »",
+  "bonne_reponse": "« Super. Quand l'a-t-il fait pour la dernière fois, et sur quel montant ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-01-07",
+  "etape": "Proposition",
+  "interlocuteur": "DAF",
+  "situation": "« Votre proposition fait trente pages, je n'ai pas le temps. »",
+  "bonne_reponse": "« Voici la page qui compte : le problème, le gain, le prix. »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-01-08",
+  "etape": "Négociation",
+  "interlocuteur": "Directeur commercial",
+  "situation": "« Si vous baissez, je signe vendredi. »",
+  "bonne_reponse": "« Et si on ne baisse pas, qu'est-ce qui vous empêche de signer vendredi ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-01-09",
+  "etape": "Closing",
+  "interlocuteur": "DAF",
+  "situation": "« Le contrat est chez le juridique depuis trois semaines. »",
+  "bonne_reponse": "« Qui, au juridique, et qu'est-ce qui le retient ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-01-10",
+  "etape": "Pilotage",
+  "interlocuteur": "Commercial",
+  "situation": "« Je n'ai pas eu le temps de mettre à jour le CRM. »",
+  "bonne_reponse": "« Lequel de tes deals a le plus changé cette semaine ? Commençons par lui. »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-01-11",
+  "etape": "Prospection",
+  "interlocuteur": "DAF",
+  "situation": "« Comment avez-vous eu mon numéro ? »",
+  "bonne_reponse": "« Par votre site. Je vous appelle pour une raison précise, je vous la donne en une phrase ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-01-12",
+  "etape": "Découverte",
+  "interlocuteur": "DAF",
+  "situation": "« Notre forecast est faux tous les trimestres. »",
+  "bonne_reponse": "« De combien, et dans quel sens ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-01-13",
+  "etape": "Décideurs",
+  "interlocuteur": "DAF",
+  "situation": "« Je ne suis pas concerné par ce projet. »",
+  "bonne_reponse": "« Pourtant c'est vous qui validerez la dépense. Qu'avez-vous besoin de voir ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-01-14",
+  "etape": "Proposition",
+  "interlocuteur": "DG",
+  "situation": "« Vous êtes tous pareils. »",
+  "bonne_reponse": "« Qu'est-ce qui compterait le plus pour vous départager ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-01-15",
+  "etape": "Négociation",
+  "interlocuteur": "Responsable achats",
+  "situation": "« Tous nos fournisseurs nous font 10 %. »",
+  "bonne_reponse": "« En échange de quoi, chez eux ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-01-16",
+  "etape": "Closing",
+  "interlocuteur": "DG",
+  "situation": "« On signe après les vacances. »",
+  "bonne_reponse": "« Qu'est-ce qui se passe le jour du retour, et qui s'en occupe ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-01-17",
+  "etape": "Pilotage",
+  "interlocuteur": "Commerciale senior",
+  "situation": "« Je ne fais pas de prospection, j'ai assez de clients. »",
+  "bonne_reponse": "« Combien de tes deals actuels signeront dans les six mois ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-01-18",
+  "etape": "Prospection",
+  "interlocuteur": "DG",
+  "situation": "« On reçoit dix appels comme le vôtre par jour. »",
+  "bonne_reponse": "« Justement. Qu'est-ce qui ferait que le onzième vaille la peine d'être écouté ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-01-19",
+  "etape": "Découverte",
+  "interlocuteur": "DG",
+  "situation": "« Je veux que mes équipes vendent plus. »",
+  "bonne_reponse": "« Plus de deals, plus gros, ou plus vite ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-01-20",
+  "etape": "Décideurs",
+  "interlocuteur": "Champion",
+  "situation": "« Le comité de direction se réunit le mois prochain. »",
+  "bonne_reponse": "« Qui y présente le projet, et combien de temps a-t-il ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-01-21",
+  "etape": "Proposition",
+  "interlocuteur": "Directeur commercial",
+  "situation": "En démo : « Ça, on l'a déjà. »",
+  "bonne_reponse": "« Alors qu'est-ce qui ne marche pas encore avec ce que vous avez ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-01-22",
+  "etape": "Négociation",
+  "interlocuteur": "DG",
+  "situation": "« Je veux le même prix que votre plus gros client. »",
+  "bonne_reponse": "« Il s'est engagé sur trois ans et mille utilisateurs. Vous aussi ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-01-23",
+  "etape": "Closing",
+  "interlocuteur": "Champion",
+  "situation": "« Il faut juste la signature du DG, c'est une formalité. »",
+  "bonne_reponse": "« Quand le DG signe-t-il, et qu'est-ce qu'il voudra savoir avant ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-01-24",
+  "etape": "Pilotage",
+  "interlocuteur": "Commercial",
+  "situation": "« Le client m'a dit oui, c'est dans la poche. »",
+  "bonne_reponse": "« Qui t'a dit oui, et peut-il signer ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-01-25",
+  "etape": "Prospection",
+  "interlocuteur": "Directeur commercial",
+  "situation": "« Ce n'est pas le bon moment, on est en clôture d'exercice. »",
+  "bonne_reponse": "« Je comprends. Quand la clôture est passée, quel sujet revient en premier sur votre bureau ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-01-26",
+  "etape": "Découverte",
+  "interlocuteur": "Directeur commercial",
+  "situation": "« On perd trop de deals en fin de cycle. »",
+  "bonne_reponse": "« À quelle étape exactement, et contre qui ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-01-27",
+  "etape": "Décideurs",
+  "interlocuteur": "Directeur commercial",
+  "situation": "« Je dois faire valider par le groupe. »",
+  "bonne_reponse": "« Qui, au groupe, et sur quels critères ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-01-28",
+  "etape": "Proposition",
+  "interlocuteur": "DSI",
+  "situation": "« Votre outil doit s'intégrer à notre CRM maison. »",
+  "bonne_reponse": "« Qu'est-ce qui doit remonter, dans quel sens, et à quelle fréquence ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-01-29",
+  "etape": "Négociation",
+  "interlocuteur": "DAF",
+  "situation": "« Supprimez les frais de mise en route. »",
+  "bonne_reponse": "« Qu'est-ce qui garantira alors que la mise en route soit réussie ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-01-30",
+  "etape": "Closing",
+  "interlocuteur": "Directeur commercial",
+  "situation": "Il ne répond plus depuis l'envoi du contrat.",
+  "bonne_reponse": "« Je pense que quelque chose a changé de votre côté. Dites-moi franchement. »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-01-31",
+  "etape": "Pilotage",
+  "interlocuteur": "Commercial junior",
+  "situation": "« Je ne sais pas comment relancer sans être lourd. »",
+  "bonne_reponse": "« Quelle information neuve peux-tu lui apporter avec ta relance ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-02-01",
+  "etape": "Prospection",
+  "interlocuteur": "Responsable achats",
+  "situation": "« Inscrivez-vous sur notre portail fournisseurs. »",
+  "bonne_reponse": "« Je le fais. Qui, côté métier, exprime le besoin avant qu'il arrive sur le portail ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-02-02",
+  "etape": "Découverte",
+  "interlocuteur": "Directeur des ventes",
+  "situation": "« Tout va bien, on est à 98 % de l'objectif. »",
+  "bonne_reponse": "« Et l'an prochain, l'objectif monte de combien ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-02-03",
+  "etape": "Décideurs",
+  "interlocuteur": "Assistante du DG",
+  "situation": "« Il ne rencontre pas les fournisseurs. »",
+  "bonne_reponse": "« Je comprends. Quelle information lui faut-il pour décider sans me voir ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-02-04",
+  "etape": "Proposition",
+  "interlocuteur": "Directeur commercial",
+  "situation": "« Envoyez-nous vos tarifs, on compare. »",
+  "bonne_reponse": "« Comparer sur quoi, en dehors du prix ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-02-05",
+  "etape": "Négociation",
+  "interlocuteur": "Responsable achats",
+  "situation": "« C'est mon dernier mot. »",
+  "bonne_reponse": "« Je l'entends. Qu'est-ce qui pourrait le faire bouger, de votre côté ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-02-06",
+  "etape": "Closing",
+  "interlocuteur": "DAF",
+  "situation": "« Envoyez le bon de commande, je verrai. »",
+  "bonne_reponse": "« Je l'envoie aujourd'hui. Quand le retournez-vous signé ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-02-07",
+  "etape": "Pilotage",
+  "interlocuteur": "Commerciale",
+  "situation": "« J'ai perdu le deal à cause du prix. »",
+  "bonne_reponse": "« Qu'est-ce que le client t'a dit exactement, mot pour mot ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-02-08",
+  "etape": "Prospection",
+  "interlocuteur": "DSI",
+  "situation": "« On ne change pas d'outil cette année. »",
+  "bonne_reponse": "« Entendu. Qu'est-ce qui vous ferait changer d'avis en cours d'année ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-02-09",
+  "etape": "Découverte",
+  "interlocuteur": "DG",
+  "situation": "« Le problème, ce sont les commerciaux. »",
+  "bonne_reponse": "« Lesquels, et qu'est-ce qu'ils font différemment des meilleurs ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-02-10",
+  "etape": "Décideurs",
+  "interlocuteur": "Champion",
+  "situation": "« Les achats vont s'en mêler, mais c'est une formalité. »",
+  "bonne_reponse": "« Quand interviennent-ils, et qu'est-ce qu'ils regardent en premier ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-02-11",
+  "etape": "Proposition",
+  "interlocuteur": "DAF",
+  "situation": "« Votre calcul de gain est trop optimiste. »",
+  "bonne_reponse": "« Quel chiffre vous semble faux ? Refaisons-le avec le vôtre. »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-02-12",
+  "etape": "Négociation",
+  "interlocuteur": "Directeur commercial",
+  "situation": "« On veut payer au mois, sans engagement. »",
+  "bonne_reponse": "« Au mois, c'est possible. Quel prix pour un engagement à l'année ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-02-13",
+  "etape": "Closing",
+  "interlocuteur": "DG",
+  "situation": "« On veut encore voir une dernière solution. »",
+  "bonne_reponse": "« Qu'est-ce qui vous manque chez nous que vous espérez trouver chez elle ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-02-14",
+  "etape": "Pilotage",
+  "interlocuteur": "Commercial",
+  "situation": "Son pipeline triple la veille de la revue.",
+  "bonne_reponse": "« Lesquels de ces nouveaux deals ont un rendez-vous daté ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-02-15",
+  "etape": "Prospection",
+  "interlocuteur": "Directeur commercial",
+  "situation": "Il décroche : « Oui ? » et attend.",
+  "bonne_reponse": "Se présenter en une phrase, puis donner la raison de l'appel avant toute question.",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-02-16",
+  "etape": "Découverte",
+  "interlocuteur": "Directeur commercial",
+  "situation": "« On a besoin de plus de leads. »",
+  "bonne_reponse": "« Combien de vos leads actuels deviennent des deals ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-02-17",
+  "etape": "Décideurs",
+  "interlocuteur": "DSI",
+  "situation": "« Je bloquerai tout projet qui ne passe pas par mon équipe. »",
+  "bonne_reponse": "« Alors passons par votre équipe dès maintenant. Qui dois-je voir ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-02-18",
+  "etape": "Proposition",
+  "interlocuteur": "DG",
+  "situation": "« J'ai vu une démo bien plus jolie ailleurs. »",
+  "bonne_reponse": "« Qu'est-ce qu'elle réglait pour vous, en dehors de l'esthétique ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-02-19",
+  "etape": "Négociation",
+  "interlocuteur": "DAF",
+  "situation": "« On paie à 90 jours, c'est notre règle. »",
+  "bonne_reponse": "« D'accord. Pouvons-nous convenir d'un prix ajusté pour ce délai ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-02-20",
+  "etape": "Closing",
+  "interlocuteur": "Directeur commercial",
+  "situation": "« On signe, mais on démarre dans six mois. »",
+  "bonne_reponse": "« Qu'est-ce qui doit être prêt dans six mois, et qui le prépare ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-02-21",
+  "etape": "Pilotage",
+  "interlocuteur": "Commercial",
+  "situation": "« J'ai besoin d'une remise pour signer ce mois-ci. »",
+  "bonne_reponse": "« Qu'est-ce que le client donne en échange ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-02-22",
+  "etape": "Prospection",
+  "interlocuteur": "DG",
+  "situation": "« Vous vendez quoi, exactement ? »",
+  "bonne_reponse": "« Rien pour l'instant. Je cherche à savoir si vous avez le problème que nous réglons. »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-02-23",
+  "etape": "Découverte",
+  "interlocuteur": "DAF",
+  "situation": "« Je veux réduire les coûts. »",
+  "bonne_reponse": "« Lesquels, et qui en est responsable ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-02-24",
+  "etape": "Décideurs",
+  "interlocuteur": "Directeur commercial",
+  "situation": "« Mon patron est contre, mais je vais le convaincre. »",
+  "bonne_reponse": "« Qu'est-ce qui le fait être contre, d'après vous ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-02-25",
+  "etape": "Proposition",
+  "interlocuteur": "Directeur commercial",
+  "situation": "En démo, il regarde son téléphone.",
+  "bonne_reponse": "« Je m'arrête une seconde : est-ce que ce que je montre vous concerne ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-02-26",
+  "etape": "Négociation",
+  "interlocuteur": "Responsable achats",
+  "situation": "Il se tait après votre prix.",
+  "bonne_reponse": "Se taire aussi, et attendre sa réponse.",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-02-27",
+  "etape": "Closing",
+  "interlocuteur": "Responsable achats",
+  "situation": "« Il manque un document de conformité. »",
+  "bonne_reponse": "« Lequel ? Je vous l'envoie dans l'heure. »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-02-28",
+  "etape": "Pilotage",
+  "interlocuteur": "Commerciale",
+  "situation": "« Je n'arrive pas à atteindre le décideur. »",
+  "bonne_reponse": "« Qu'est-ce que ton contact gagne à te le présenter ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-03-01",
+  "etape": "Prospection",
+  "interlocuteur": "Directeur des opérations",
+  "situation": "« Envoyez-moi un mail, je le lirai. »",
+  "bonne_reponse": "« Volontiers. Quelle phrase dans l'objet vous ferait l'ouvrir ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-03-02",
+  "etape": "Découverte",
+  "interlocuteur": "Directeur commercial",
+  "situation": "Il parle vingt minutes sans s'arrêter de son entreprise.",
+  "bonne_reponse": "« Si vous deviez retenir une seule chose à changer, ce serait laquelle ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-03-03",
+  "etape": "Décideurs",
+  "interlocuteur": "Champion",
+  "situation": "« Le juridique, c'est ma collègue, elle dira oui. »",
+  "bonne_reponse": "« Pouvons-nous lui envoyer le contrat type dès cette semaine ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-03-04",
+  "etape": "Proposition",
+  "interlocuteur": "Responsable achats",
+  "situation": "« Il me faut votre proposition demain. »",
+  "bonne_reponse": "« Je l'envoie demain. Qui la lira, et qu'est-ce qu'il cherchera dedans ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-03-05",
+  "etape": "Négociation",
+  "interlocuteur": "DG",
+  "situation": "« On fera de la publicité pour vous en échange d'une remise. »",
+  "bonne_reponse": "« Laquelle, concrètement : un témoignage, un cas client, une conférence ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-03-06",
+  "etape": "Closing",
+  "interlocuteur": "Champion",
+  "situation": "« Le DG est malade, ça va attendre. »",
+  "bonne_reponse": "« Qui peut signer en son absence, et sur quel montant ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-03-07",
+  "etape": "Pilotage",
+  "interlocuteur": "Commercial",
+  "situation": "« Mon objectif est irréaliste. »",
+  "bonne_reponse": "« Qu'est-ce qui te manque pour l'atteindre, concrètement ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-03-08",
+  "etape": "Prospection",
+  "interlocuteur": "Assistante de direction",
+  "situation": "« Il est en déplacement toute la semaine. »",
+  "bonne_reponse": "« Merci. À quel moment de la journée prend-il ses appels quand il voyage ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-03-09",
+  "etape": "Découverte",
+  "interlocuteur": "DSI",
+  "situation": "« Le besoin vient du métier, pas de moi. »",
+  "bonne_reponse": "« Qu'est-ce que le métier vous a dit, avec ses mots ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-03-10",
+  "etape": "Décideurs",
+  "interlocuteur": "DG",
+  "situation": "« Voyez ça avec mon directeur commercial. »",
+  "bonne_reponse": "« Avec plaisir. Qu'attendez-vous de lui sur ce sujet ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-03-11",
+  "etape": "Proposition",
+  "interlocuteur": "Directeur commercial",
+  "situation": "« Votre produit est trop complet pour nous. »",
+  "bonne_reponse": "« Qu'est-ce que vous utiliseriez vraiment les trois premiers mois ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-03-12",
+  "etape": "Négociation",
+  "interlocuteur": "Responsable achats",
+  "situation": "« Votre concurrent inclut la formation. »",
+  "bonne_reponse": "« Combien d'heures, pour qui, et avec quel résultat attendu ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-03-13",
+  "etape": "Closing",
+  "interlocuteur": "Directeur commercial",
+  "situation": "« J'ai besoin d'un dernier rendez-vous avec mon équipe. »",
+  "bonne_reponse": "« Que doit-il en sortir, et quand l'organisez-vous ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-03-14",
+  "etape": "Pilotage",
+  "interlocuteur": "Commercial",
+  "situation": "« Ce client est impossible, il change d'avis tout le temps. »",
+  "bonne_reponse": "« Qui d'autre que lui pèse dans la décision ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-03-15",
+  "etape": "Prospection",
+  "interlocuteur": "Directeur commercial",
+  "situation": "« On a déjà vu votre concurrent le mois dernier. »",
+  "bonne_reponse": "« Et qu'est-ce qui vous a fait ne pas aller plus loin avec lui ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-03-16",
+  "etape": "Découverte",
+  "interlocuteur": "Directeur commercial",
+  "situation": "« On a essayé une formation l'an dernier, ça n'a rien donné. »",
+  "bonne_reponse": "« Qu'est-ce qui aurait dû changer, et qu'est-ce qui n'a pas changé ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-03-17",
+  "etape": "Décideurs",
+  "interlocuteur": "Champion",
+  "situation": "« Je pars en congé maternité dans trois semaines. »",
+  "bonne_reponse": "« Qui porte le projet pendant votre absence ? Présentons-le ensemble. »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-03-18",
+  "etape": "Proposition",
+  "interlocuteur": "DG",
+  "situation": "« Je veux voir vos résultats chez d'autres clients. »",
+  "bonne_reponse": "« Quel résultat vous convaincrait, chez quel type de client ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-03-19",
+  "etape": "Négociation",
+  "interlocuteur": "DAF",
+  "situation": "« Bloquez le prix pour cinq ans. »",
+  "bonne_reponse": "« Quel engagement prenez-vous sur cinq ans ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-03-20",
+  "etape": "Closing",
+  "interlocuteur": "DAF",
+  "situation": "« Je signe, mais je veux une remise de dernière minute. »",
+  "bonne_reponse": "« Elle n'était pas prévue. Qu'est-ce qui vous la fait demander maintenant ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-03-21",
+  "etape": "Pilotage",
+  "interlocuteur": "Commerciale",
+  "situation": "« J'ai fait vingt rendez-vous ce mois-ci, mais aucun deal. »",
+  "bonne_reponse": "« À quelle étape s'arrêtent-ils, ces vingt rendez-vous ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-03-22",
+  "etape": "Prospection",
+  "interlocuteur": "DAF",
+  "situation": "« On n'a pas de budget pour ça. »",
+  "bonne_reponse": "« Je ne vous demande pas de budget. Ce sujet vous coûte-t-il quelque chose aujourd'hui ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-03-23",
+  "etape": "Découverte",
+  "interlocuteur": "DG",
+  "situation": "« On veut être leader sur notre marché. »",
+  "bonne_reponse": "« Qu'est-ce qui vous en sépare aujourd'hui, en chiffres ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-03-24",
+  "etape": "Décideurs",
+  "interlocuteur": "Directeur commercial",
+  "situation": "« Mon N+1 veut voir trois solutions. »",
+  "bonne_reponse": "« Qu'est-ce qui le fera choisir entre les trois ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-03-25",
+  "etape": "Proposition",
+  "interlocuteur": "Directeur commercial",
+  "situation": "« Faites-nous une présentation devant toute l'équipe. »",
+  "bonne_reponse": "« Avec plaisir. Qu'est-ce que l'équipe doit penser en sortant ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-03-26",
+  "etape": "Négociation",
+  "interlocuteur": "Responsable achats",
+  "situation": "« Votre prix est 30 % au-dessus de notre budget. »",
+  "bonne_reponse": "« Qu'est-ce qu'on retire pour tenir le budget ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-03-27",
+  "etape": "Closing",
+  "interlocuteur": "DG",
+  "situation": "« On attend le budget de l'an prochain. »",
+  "bonne_reponse": "« Quand est-il voté, et qu'est-ce que notre ligne doit montrer ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-03-28",
+  "etape": "Pilotage",
+  "interlocuteur": "Commercial",
+  "situation": "Il présente un deal de 500 000 € sorti de nulle part.",
+  "bonne_reponse": "« Comment est-il arrivé, et qu'est-ce que le client a déjà fait ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-03-29",
+  "etape": "Prospection",
+  "interlocuteur": "Responsable marketing",
+  "situation": "Réponse à un message LinkedIn : « Pas intéressée, merci. »",
+  "bonne_reponse": "« Merci de votre réponse. Par curiosité, c'est le sujet ou le moment qui ne colle pas ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-03-30",
+  "etape": "Découverte",
+  "interlocuteur": "Directeur commercial",
+  "situation": "« Je veux un tableau de bord. »",
+  "bonne_reponse": "« Quelle décision prendrez-vous avec ce tableau de bord ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-03-31",
+  "etape": "Décideurs",
+  "interlocuteur": "DAF",
+  "situation": "« Je veux parler directement à votre direction. »",
+  "bonne_reponse": "« Bien sûr. Qu'est-ce que vous voulez entendre d'elle ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-04-01",
+  "etape": "Proposition",
+  "interlocuteur": "DSI",
+  "situation": "« Vos données sont hébergées où ? »",
+  "bonne_reponse": "« En Europe. Qu'est-ce que votre politique exige d'autre ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-04-02",
+  "etape": "Négociation",
+  "interlocuteur": "Directeur commercial",
+  "situation": "« Mon patron veut un geste symbolique. »",
+  "bonne_reponse": "« Lequel, qui ne touche pas au prix ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-04-03",
+  "etape": "Closing",
+  "interlocuteur": "Champion",
+  "situation": "« On a eu un imprévu, on décale d'un mois. »",
+  "bonne_reponse": "« Lequel ? Voyons ensemble s'il change le projet ou seulement la date. »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-04-04",
+  "etape": "Pilotage",
+  "interlocuteur": "Commercial",
+  "situation": "« Je suis sûr de signer, pas besoin de revue. »",
+  "bonne_reponse": "« Alors elle durera trois minutes. Quelle est la prochaine étape datée ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-04-05",
+  "etape": "Prospection",
+  "interlocuteur": "DG",
+  "situation": "Rencontré sur un salon : « Passez me voir à l'occasion. »",
+  "bonne_reponse": "« Avec plaisir. Je vous propose mardi ou jeudi, qu'est-ce qui vous arrange ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-04-06",
+  "etape": "Découverte",
+  "interlocuteur": "Directrice commerciale",
+  "situation": "« Nos cycles de vente sont trop longs. »",
+  "bonne_reponse": "« Combien de temps aujourd'hui, et combien ce serait acceptable ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-04-07",
+  "etape": "Décideurs",
+  "interlocuteur": "Champion",
+  "situation": "« Il y a un nouveau DG, tout est gelé. »",
+  "bonne_reponse": "« Quelles sont ses trois priorités ? Voyons si on en fait partie. »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-04-08",
+  "etape": "Proposition",
+  "interlocuteur": "Directeur commercial",
+  "situation": "« On aime bien, mais votre concurrent est plus connu. »",
+  "bonne_reponse": "« Qu'est-ce que la notoriété vous garantit, pour ce projet ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-04-09",
+  "etape": "Négociation",
+  "interlocuteur": "Responsable achats",
+  "situation": "« Votre proposition expire quand ? »",
+  "bonne_reponse": "« Vendredi. Qu'est-ce qui doit se passer chez vous d'ici là ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-04-10",
+  "etape": "Closing",
+  "interlocuteur": "Directeur commercial",
+  "situation": "« Votre contrat est trop compliqué. »",
+  "bonne_reponse": "« Quelle clause vous pose problème ? Relisons-la ensemble. »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-04-11",
+  "etape": "Pilotage",
+  "interlocuteur": "Commerciale",
+  "situation": "« Le marketing ne m'envoie que des mauvais leads. »",
+  "bonne_reponse": "« Sur les dix derniers, qu'est-ce qui les rendait mauvais ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-04-12",
+  "etape": "Prospection",
+  "interlocuteur": "Directeur commercial",
+  "situation": "« Qui vous a parlé de moi ? » (recommandation)",
+  "bonne_reponse": "Citer la personne et ce qu'elle a dit du problème, pas du produit.",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-04-13",
+  "etape": "Découverte",
+  "interlocuteur": "DAF",
+  "situation": "« On n'a jamais mesuré ça. »",
+  "bonne_reponse": "« Alors faisons une estimation ensemble : à la louche, combien ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-04-14",
+  "etape": "Décideurs",
+  "interlocuteur": "Directeur commercial",
+  "situation": "« Le directeur marketing veut aussi donner son avis. »",
+  "bonne_reponse": "« Très bien. Qu'est-ce qu'il gagne ou perd avec ce projet ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-04-15",
+  "etape": "Proposition",
+  "interlocuteur": "DAF",
+  "situation": "« Je veux un engagement de résultat. »",
+  "bonne_reponse": "« Sur quel indicateur, et qu'est-ce que vous mettez en place de votre côté ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-04-16",
+  "etape": "Négociation",
+  "interlocuteur": "DAF",
+  "situation": "« On ne paie pas d'avance. »",
+  "bonne_reponse": "« D'accord. Quel échéancier vous convient ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-04-17",
+  "etape": "Closing",
+  "interlocuteur": "DAF",
+  "situation": "« Je veux un essai de 30 jours avant de signer. »",
+  "bonne_reponse": "« Qu'est-ce qui, au bout de 30 jours, déclenche la signature ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-04-18",
+  "etape": "Pilotage",
+  "interlocuteur": "Commercial",
+  "situation": "« Je préfère travailler seul. »",
+  "bonne_reponse": "« D'accord. Sur quel deal un deuxième regard t'aurait-il aidé ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-04-19",
+  "etape": "Prospection",
+  "interlocuteur": "DRH",
+  "situation": "« Ce n'est pas moi qui m'occupe de ça. »",
+  "bonne_reponse": "« Merci. Qui s'en occupe, et qu'est-ce que je devrais savoir avant de l'appeler ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-04-20",
+  "etape": "Découverte",
+  "interlocuteur": "Directeur commercial",
+  "situation": "« C'est un problème, mais pas une priorité. »",
+  "bonne_reponse": "« Qu'est-ce qui passe avant, et pourquoi ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-04-21",
+  "etape": "Décideurs",
+  "interlocuteur": "Champion",
+  "situation": "« Ne contactez personne d'autre, ça m'appartient. »",
+  "bonne_reponse": "« D'accord. Comment faisons-nous pour que le projet ne dépende pas que de vous ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-04-22",
+  "etape": "Proposition",
+  "interlocuteur": "Directeur commercial",
+  "situation": "La démo plante en plein rendez-vous.",
+  "bonne_reponse": "« Je vous montre ce qui devait s'afficher, et je vous envoie la vidéo ce soir. »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-04-23",
+  "etape": "Négociation",
+  "interlocuteur": "Responsable achats",
+  "situation": "« On vous met en concurrence avec quatre autres. »",
+  "bonne_reponse": "« Sur quels critères, et avec quelle pondération ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-04-24",
+  "etape": "Closing",
+  "interlocuteur": "DG",
+  "situation": "« Je vous fais confiance, on signe la semaine prochaine. »",
+  "bonne_reponse": "« Merci. Mettons la date dans l'agenda maintenant. »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-04-25",
+  "etape": "Pilotage",
+  "interlocuteur": "Commercial",
+  "situation": "« Le client a besoin de plus de temps. »",
+  "bonne_reponse": "« Pour faire quoi, et l'a-t-il dit ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-04-26",
+  "etape": "Prospection",
+  "interlocuteur": "Directeur général adjoint",
+  "situation": "« Vous avez deux minutes, allez-y. »",
+  "bonne_reponse": "Une seule question sur son problème, puis se taire.",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-04-27",
+  "etape": "Découverte",
+  "interlocuteur": "DG",
+  "situation": "« Mon prédécesseur avait lancé ce projet, je ne sais pas où il en est. »",
+  "bonne_reponse": "« Qu'est-ce que vous, vous voulez obtenir ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-04-28",
+  "etape": "Décideurs",
+  "interlocuteur": "DG",
+  "situation": "« C'est mon associé qui décide sur ces sujets. »",
+  "bonne_reponse": "« Pouvons-nous prévoir un échange à trois ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-04-29",
+  "etape": "Proposition",
+  "interlocuteur": "DG",
+  "situation": "« C'est bien, mais ce n'est pas urgent. »",
+  "bonne_reponse": "« Qu'est-ce qui le rendrait urgent ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-04-30",
+  "etape": "Négociation",
+  "interlocuteur": "Directeur commercial",
+  "situation": "« Faites un effort, c'est notre premier projet ensemble. »",
+  "bonne_reponse": "« Qu'est-ce qui fera que ce ne soit pas le dernier ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-05-01",
+  "etape": "Closing",
+  "interlocuteur": "Directeur commercial",
+  "situation": "« Le projet est validé, mais il faut une ligne budgétaire. »",
+  "bonne_reponse": "« Qui la crée, et pour quand ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-05-02",
+  "etape": "Pilotage",
+  "interlocuteur": "Commerciale",
+  "situation": "Elle dépasse son objectif, mais avec des remises partout.",
+  "bonne_reponse": "« Combien t'ont coûté tes remises ce trimestre ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-05-03",
+  "etape": "Prospection",
+  "interlocuteur": "Directeur commercial",
+  "situation": "« On fait tout en interne. »",
+  "bonne_reponse": "« Bien. Qu'est-ce qui prend le plus de temps à votre équipe en interne aujourd'hui ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-05-04",
+  "etape": "Découverte",
+  "interlocuteur": "Directeur commercial",
+  "situation": "« Les nouveaux mettent six mois à être productifs. »",
+  "bonne_reponse": "« Combien vous coûtent ces six mois par recrue ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-05-05",
+  "etape": "Décideurs",
+  "interlocuteur": "Responsable achats",
+  "situation": "« Je suis le seul interlocuteur désormais. »",
+  "bonne_reponse": "« Entendu. Comment garder le lien avec le métier pour que le besoin reste juste ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-05-06",
+  "etape": "Proposition",
+  "interlocuteur": "Directeur commercial",
+  "situation": "« Ajoutez cette fonctionnalité et on signe. »",
+  "bonne_reponse": "« Qu'est-ce qu'elle vous permettrait de faire que vous ne faites pas aujourd'hui ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-05-07",
+  "etape": "Négociation",
+  "interlocuteur": "DG",
+  "situation": "« Vous avez fait une remise à mon voisin. »",
+  "bonne_reponse": "« Je ne parle pas des autres clients. Parlons de ce qui compte pour vous. »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-05-08",
+  "etape": "Closing",
+  "interlocuteur": "Responsable achats",
+  "situation": "« Votre fiche fournisseur n'est pas complète. »",
+  "bonne_reponse": "« Qu'est-ce qui manque ? Je la complète aujourd'hui. »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-05-09",
+  "etape": "Pilotage",
+  "interlocuteur": "Commercial",
+  "situation": "« Je ne vois pas l'intérêt de la méthode. »",
+  "bonne_reponse": "« Sur quel deal perdu t'aurait-elle évité une surprise ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-05-10",
+  "etape": "Prospection",
+  "interlocuteur": "Gérant de PME",
+  "situation": "« Les grosses solutions, c'est pas pour nous. »",
+  "bonne_reponse": "« Ça tombe bien. Quelle taille de problème avez-vous, vous ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-05-11",
+  "etape": "Découverte",
+  "interlocuteur": "Responsable des ventes",
+  "situation": "« Je dois en parler à mon équipe avant de vous répondre. »",
+  "bonne_reponse": "« Bonne idée. Quelle question leur poserez-vous ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-05-12",
+  "etape": "Décideurs",
+  "interlocuteur": "Directeur commercial",
+  "situation": "« Le DG a un ami qui vend une solution concurrente. »",
+  "bonne_reponse": "« Qu'est-ce que le DG attend de ce projet, lui ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-05-13",
+  "etape": "Proposition",
+  "interlocuteur": "Responsable achats",
+  "situation": "« Remplissez ce questionnaire de 200 questions. »",
+  "bonne_reponse": "« Je le remplis. Lesquelles comptent vraiment dans votre choix ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-05-14",
+  "etape": "Négociation",
+  "interlocuteur": "Responsable achats",
+  "situation": "« Renégocions chaque année. »",
+  "bonne_reponse": "« Sur quels critères le prix évoluerait-il ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-05-15",
+  "etape": "Closing",
+  "interlocuteur": "Champion",
+  "situation": "« Mon chef veut qu'on attende la fin de l'audit. »",
+  "bonne_reponse": "« Quand se termine l'audit, et qu'est-ce qu'il peut changer au projet ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-05-16",
+  "etape": "Pilotage",
+  "interlocuteur": "Commercial",
+  "situation": "« J'ai oublié de rappeler le client. »",
+  "bonne_reponse": "« Quand le rappelles-tu, et avec quelle question ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-05-17",
+  "etape": "Prospection",
+  "interlocuteur": "DSI",
+  "situation": "« Mettez-vous en relation avec notre intégrateur. »",
+  "bonne_reponse": "« Je le ferai. Pour qu'il ait le bon contexte, quel est l'enjeu de votre côté ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-05-18",
+  "etape": "Découverte",
+  "interlocuteur": "Directeur commercial",
+  "situation": "Réponse floue : « Un peu tout, en fait. »",
+  "bonne_reponse": "« Si vous ne pouviez régler qu'un seul point, lequel ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-05-19",
+  "etape": "Décideurs",
+  "interlocuteur": "Champion",
+  "situation": "« Le comité veut une présentation de dix minutes. »",
+  "bonne_reponse": "« Préparons-la ensemble : quelle est la première question qu'ils poseront ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-05-20",
+  "etape": "Proposition",
+  "interlocuteur": "Directeur commercial",
+  "situation": "« Votre présentation est trop longue. »",
+  "bonne_reponse": "« Vous avez raison. Quelle partie voulez-vous approfondir ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-05-21",
+  "etape": "Négociation",
+  "interlocuteur": "DAF",
+  "situation": "« Divisez la facture en deux exercices. »",
+  "bonne_reponse": "« Possible. Qu'est-ce que cela change pour vous ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-05-22",
+  "etape": "Closing",
+  "interlocuteur": "Directeur commercial",
+  "situation": "Il dit « Oui » mais ne propose aucune date.",
+  "bonne_reponse": "« Super. Quelle est la date de démarrage idéale pour vous ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-05-23",
+  "etape": "Pilotage",
+  "interlocuteur": "Commerciale",
+  "situation": "Son deal principal glisse au trimestre suivant.",
+  "bonne_reponse": "« Qu'est-ce qui a changé chez le client, et quand l'as-tu su ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-05-24",
+  "etape": "Prospection",
+  "interlocuteur": "Directeur commercial",
+  "situation": "Il rappelle trois jours après : « Vous m'avez appelé ? »",
+  "bonne_reponse": "Redonner la raison en une phrase et proposer un créneau précis.",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-05-25",
+  "etape": "Découverte",
+  "interlocuteur": "DAF",
+  "situation": "« Le problème est connu depuis deux ans. »",
+  "bonne_reponse": "« Qu'est-ce qui a empêché de le régler jusqu'ici ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-05-26",
+  "etape": "Décideurs",
+  "interlocuteur": "DSI",
+  "situation": "« Il faut une analyse de sécurité, ça prend trois mois. »",
+  "bonne_reponse": "« Lançons-la maintenant. De quoi avez-vous besoin de notre côté ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-05-27",
+  "etape": "Proposition",
+  "interlocuteur": "DAF",
+  "situation": "« Pourquoi devrions-nous payer pour ça ? »",
+  "bonne_reponse": "« Combien vous coûte le problème aujourd'hui, chaque mois ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-05-28",
+  "etape": "Négociation",
+  "interlocuteur": "Responsable achats",
+  "situation": "« Je dois ramener une économie à mon chef. »",
+  "bonne_reponse": "« Quelle économie lui ramèneriez-vous avec ce projet, en dehors du prix ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-05-29",
+  "etape": "Closing",
+  "interlocuteur": "DAF",
+  "situation": "« Le DG veut relire le contrat lui-même. »",
+  "bonne_reponse": "« Parfait. Puis-je être présent pour répondre à ses questions ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-05-30",
+  "etape": "Pilotage",
+  "interlocuteur": "Commercial",
+  "situation": "« Je n'ose pas parler de prix. »",
+  "bonne_reponse": "« Qu'est-ce qui se passe, d'après toi, si tu en parles au bon moment ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-05-31",
+  "etape": "Prospection",
+  "interlocuteur": "DAF",
+  "situation": "« On vient de signer avec quelqu'un d'autre. »",
+  "bonne_reponse": "« Félicitations. Qu'est-ce qui a fait la différence dans votre choix ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-06-01",
+  "etape": "Découverte",
+  "interlocuteur": "DG",
+  "situation": "« On a un nouvel actionnaire qui veut des résultats. »",
+  "bonne_reponse": "« Quels résultats, et pour quand ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-06-02",
+  "etape": "Décideurs",
+  "interlocuteur": "Directeur commercial",
+  "situation": "« Les managers terrain ne sont pas au courant. »",
+  "bonne_reponse": "« Qui d'entre eux doit être convaincu en premier ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-06-03",
+  "etape": "Proposition",
+  "interlocuteur": "DG",
+  "situation": "« Je veux voir le produit avant de parler de besoin. »",
+  "bonne_reponse": "« Je vous le montre. Quel cas voulez-vous que je prenne ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-06-04",
+  "etape": "Négociation",
+  "interlocuteur": "Directeur commercial",
+  "situation": "« Donnez-moi deux licences gratuites. »",
+  "bonne_reponse": "« Pour qui, et pour quoi faire ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-06-05",
+  "etape": "Closing",
+  "interlocuteur": "DG",
+  "situation": "« On signe si vous démarrez demain. »",
+  "bonne_reponse": "« On peut démarrer demain. Qui sera disponible chez vous ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-06-06",
+  "etape": "Pilotage",
+  "interlocuteur": "Commercial",
+  "situation": "« J'ai tout envoyé, j'attends la réponse. »",
+  "bonne_reponse": "« Qu'est-ce qui est prévu si la réponse n'arrive pas vendredi ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-06-07",
+  "etape": "Prospection",
+  "interlocuteur": "Responsable des ventes",
+  "situation": "« Je ne réponds jamais aux numéros inconnus, vous avez eu de la chance. »",
+  "bonne_reponse": "« Alors je vais droit au but : comment gérez-vous ce sujet aujourd'hui ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-06-08",
+  "etape": "Découverte",
+  "interlocuteur": "Directeur commercial",
+  "situation": "« On travaille surtout à la recommandation. »",
+  "bonne_reponse": "« Que se passe-t-il quand les recommandations ralentissent ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-06-09",
+  "etape": "Décideurs",
+  "interlocuteur": "DAF",
+  "situation": "« Je signe seulement en fin de trimestre. »",
+  "bonne_reponse": "« Quelle date exacte, et qu'est-ce qui doit être prêt avant ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-06-10",
+  "etape": "Proposition",
+  "interlocuteur": "Directeur commercial",
+  "situation": "« Vous pouvez faire une version personnalisée ? »",
+  "bonne_reponse": "« Qu'est-ce qui doit être différent, et pourquoi ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-06-11",
+  "etape": "Négociation",
+  "interlocuteur": "Responsable achats",
+  "situation": "Il demande une remise après avoir validé la proposition.",
+  "bonne_reponse": "« Qu'est-ce qui a changé depuis votre accord ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-06-12",
+  "etape": "Closing",
+  "interlocuteur": "Directeur commercial",
+  "situation": "« On veut d'abord former l'équipe. »",
+  "bonne_reponse": "« Avec notre outil ou sans ? Commençons ensemble, c'est compris. »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-06-13",
+  "etape": "Pilotage",
+  "interlocuteur": "Commerciale",
+  "situation": "Elle veut garder un deal mort pour ne pas faire baisser son pipeline.",
+  "bonne_reponse": "« Qu'est-ce que ce deal t'empêche de voir dans le reste de ton pipeline ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-06-14",
+  "etape": "Prospection",
+  "interlocuteur": "DG",
+  "situation": "« Votre mail était trop long, je ne l'ai pas lu. »",
+  "bonne_reponse": "« Vous avez raison. En une phrase : est-ce un sujet chez vous en ce moment ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-06-15",
+  "etape": "Découverte",
+  "interlocuteur": "Directeur commercial",
+  "situation": "« On a perdu notre plus gros client. »",
+  "bonne_reponse": "« Qu'est-ce qui vous a manqué pour le voir venir ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-06-16",
+  "etape": "Décideurs",
+  "interlocuteur": "Champion",
+  "situation": "« Mon chef est d'accord, il me l'a dit à la machine à café. »",
+  "bonne_reponse": "« Super. Pouvons-nous le confirmer avec lui en dix minutes ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-06-17",
+  "etape": "Proposition",
+  "interlocuteur": "DSI",
+  "situation": "« Il faudrait un environnement de test. »",
+  "bonne_reponse": "« Avec quelles données, et qui jugera le test réussi ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-06-18",
+  "etape": "Négociation",
+  "interlocuteur": "DAF",
+  "situation": "« Je veux des pénalités si vous ne tenez pas les délais. »",
+  "bonne_reponse": "« Bien. Et quels engagements prenez-vous sur votre part ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-06-19",
+  "etape": "Closing",
+  "interlocuteur": "Champion",
+  "situation": "« Le contrat est signé, mais pas encore retourné. »",
+  "bonne_reponse": "« Pouvez-vous me l'envoyer en photo aujourd'hui ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-06-20",
+  "etape": "Pilotage",
+  "interlocuteur": "Commercial",
+  "situation": "« Le client ne veut pas que je parle à son chef. »",
+  "bonne_reponse": "« Qu'est-ce qu'il craint, d'après toi ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-06-21",
+  "etape": "Prospection",
+  "interlocuteur": "Directeur commercial",
+  "situation": "« On est en pleine réorganisation. »",
+  "bonne_reponse": "« Justement, qu'est-ce que la réorganisation doit régler ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-06-22",
+  "etape": "Découverte",
+  "interlocuteur": "Directeur des opérations",
+  "situation": "« Les ventes promettent des choses qu'on ne peut pas livrer. »",
+  "bonne_reponse": "« Pouvez-vous me donner le dernier exemple ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-06-23",
+  "etape": "Décideurs",
+  "interlocuteur": "DG",
+  "situation": "« Je délègue complètement ce sujet. »",
+  "bonne_reponse": "« À qui, et avec quel pouvoir de décision ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-06-24",
+  "etape": "Proposition",
+  "interlocuteur": "Directeur commercial",
+  "situation": "« Votre interface est en anglais ? »",
+  "bonne_reponse": "« Elle est en français. Qu'est-ce qui compte d'autre pour vos équipes ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-06-25",
+  "etape": "Négociation",
+  "interlocuteur": "Responsable achats",
+  "situation": "« Votre prix a augmenté depuis l'an dernier. »",
+  "bonne_reponse": "« Oui. Qu'est-ce qui a changé aussi, dans ce que vous obtenez ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-06-26",
+  "etape": "Closing",
+  "interlocuteur": "DAF",
+  "situation": "« J'ai un doute de dernière minute. »",
+  "bonne_reponse": "« Lequel ? Prenons-le maintenant. »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-06-27",
+  "etape": "Pilotage",
+  "interlocuteur": "Commercial",
+  "situation": "« Mes rendez-vous se passent bien mais rien n'avance. »",
+  "bonne_reponse": "« Avec quelle prochaine étape repars-tu de chaque rendez-vous ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-06-28",
+  "etape": "Prospection",
+  "interlocuteur": "Office manager",
+  "situation": "« Laissez vos coordonnées, je transmettrai. »",
+  "bonne_reponse": "« Merci. Je préfère le rappeler : quel est le meilleur moment ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-06-29",
+  "etape": "Découverte",
+  "interlocuteur": "Directeur commercial",
+  "situation": "« Mes managers passent leur temps en reporting. »",
+  "bonne_reponse": "« Combien d'heures par semaine, et pour qui ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-06-30",
+  "etape": "Décideurs",
+  "interlocuteur": "Directeur commercial",
+  "situation": "Deux directeurs régionaux se disputent le projet.",
+  "bonne_reponse": "« Qu'est-ce que chacun veut obtenir ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-07-01",
+  "etape": "Proposition",
+  "interlocuteur": "DAF",
+  "situation": "« Faites-moi trois scénarios de prix. »",
+  "bonne_reponse": "« Volontiers. Qu'est-ce qui change entre les trois, pour vous ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-07-02",
+  "etape": "Négociation",
+  "interlocuteur": "DG",
+  "situation": "« C'est trop cher pour une PME. »",
+  "bonne_reponse": "« Combien vous coûte le problème, rapporté à la même période ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-07-03",
+  "etape": "Closing",
+  "interlocuteur": "Directeur commercial",
+  "situation": "« On veut ajouter une filiale au contrat. »",
+  "bonne_reponse": "« Bonne nouvelle. Qui, dans cette filiale, doit valider ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-07-04",
+  "etape": "Pilotage",
+  "interlocuteur": "Commerciale",
+  "situation": "« J'ai trop de deals, je ne peux pas tous les suivre. »",
+  "bonne_reponse": "« Lesquels garderais-tu si tu ne devais en garder que dix ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-07-05",
+  "etape": "Prospection",
+  "interlocuteur": "DAF",
+  "situation": "« Je ne prends pas de rendez-vous avec des fournisseurs que je ne connais pas. »",
+  "bonne_reponse": "« Normal. Qu'est-ce qui vous ferait accepter vingt minutes avec un inconnu ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-07-06",
+  "etape": "Découverte",
+  "interlocuteur": "DG",
+  "situation": "« On veut ouvrir un nouveau marché. »",
+  "bonne_reponse": "« Qu'est-ce qui doit être vrai dans un an pour que ce soit réussi ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-07-07",
+  "etape": "Décideurs",
+  "interlocuteur": "Champion",
+  "situation": "« Il faut l'accord des représentants du personnel. »",
+  "bonne_reponse": "« Quand se réunissent-ils, et qu'est-ce qui les inquiète ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-07-08",
+  "etape": "Proposition",
+  "interlocuteur": "Directeur commercial",
+  "situation": "Après la démo : « Très bien, on vous rappelle. »",
+  "bonne_reponse": "« Merci. Qu'est-ce qui doit se passer chez vous avant de nous rappeler ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-07-09",
+  "etape": "Négociation",
+  "interlocuteur": "Responsable achats",
+  "situation": "« Je veux une clause de sortie à tout moment. »",
+  "bonne_reponse": "« Avec quel préavis, et à quelles conditions ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-07-10",
+  "etape": "Closing",
+  "interlocuteur": "DG",
+  "situation": "« Votre concurrent vient de nous rappeler. »",
+  "bonne_reponse": "« Qu'est-ce qu'il vous propose qui vous fait hésiter ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-07-11",
+  "etape": "Pilotage",
+  "interlocuteur": "Commercial",
+  "situation": "Il annonce son forecast le vendredi soir, sans détail.",
+  "bonne_reponse": "« Pour chaque deal, qui signe et quand ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-07-12",
+  "etape": "Prospection",
+  "interlocuteur": "Directeur commercial",
+  "situation": "« On a eu une mauvaise expérience avec un outil comme le vôtre. »",
+  "bonne_reponse": "« Qu'est-ce qui s'est mal passé, exactement ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-07-13",
+  "etape": "Découverte",
+  "interlocuteur": "Directrice commerciale",
+  "situation": "« Le marché est difficile en ce moment. »",
+  "bonne_reponse": "« Qu'est-ce qui a changé chez vos clients depuis un an ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-07-14",
+  "etape": "Décideurs",
+  "interlocuteur": "Responsable achats",
+  "situation": "« Le métier n'a pas à vous parler pendant l'appel d'offres. »",
+  "bonne_reponse": "« Je respecte la règle. Le cahier des charges reflète-t-il bien le besoin ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-07-15",
+  "etape": "Proposition",
+  "interlocuteur": "DG",
+  "situation": "« Votre concurrent nous offre trois mois gratuits. »",
+  "bonne_reponse": "« Qu'est-ce qui doit se passer pendant ces trois mois pour que ce soit utile ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-07-16",
+  "etape": "Négociation",
+  "interlocuteur": "DAF",
+  "situation": "« Ajoutez six mois gratuits. »",
+  "bonne_reponse": "« Qu'est-ce que vous engagez en échange de ces six mois ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-07-17",
+  "etape": "Closing",
+  "interlocuteur": "Directeur commercial",
+  "situation": "Le bon de commande revient avec un montant différent.",
+  "bonne_reponse": "« Le montant diffère de la proposition. Lequel a été validé chez vous ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-07-18",
+  "etape": "Pilotage",
+  "interlocuteur": "Commercial",
+  "situation": "« Le concurrent a dénigré notre produit. »",
+  "bonne_reponse": "« Qu'est-ce que le client t'a demandé ensuite ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-07-19",
+  "etape": "Prospection",
+  "interlocuteur": "DG",
+  "situation": "Réponse à un mail de relance : « Arrêtez de m'écrire. »",
+  "bonne_reponse": "« C'est noté, je ne vous écrirai plus. Merci de me l'avoir dit clairement. »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-07-20",
+  "etape": "Découverte",
+  "interlocuteur": "Directeur commercial",
+  "situation": "« On fait déjà des revues de pipeline toutes les semaines. »",
+  "bonne_reponse": "« Qu'est-ce qui en ressort, concrètement, chaque lundi ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-07-21",
+  "etape": "Décideurs",
+  "interlocuteur": "Directeur commercial",
+  "situation": "« Notre maison mère impose ses outils. »",
+  "bonne_reponse": "« Qui, à la maison mère, peut accorder une exception ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-07-22",
+  "etape": "Proposition",
+  "interlocuteur": "Directeur commercial",
+  "situation": "« Je dois montrer ça à mon équipe, vous pouvez venir ? »",
+  "bonne_reponse": "« Avec plaisir. Qui sera là, et qu'est-ce qui les fera adhérer ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-07-23",
+  "etape": "Négociation",
+  "interlocuteur": "Responsable achats",
+  "situation": "« Votre concurrent a baissé de 25 % hier soir. »",
+  "bonne_reponse": "« Qu'est-ce qu'il a retiré pour pouvoir le faire ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-07-24",
+  "etape": "Closing",
+  "interlocuteur": "Responsable achats",
+  "situation": "« La signature électronique n'est pas acceptée chez nous. »",
+  "bonne_reponse": "« Je vous envoie l'original aujourd'hui. Qui le signe ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-07-25",
+  "etape": "Pilotage",
+  "interlocuteur": "Commerciale",
+  "situation": "Elle perd trois fois de suite contre le même concurrent.",
+  "bonne_reponse": "« Qu'est-ce que ce concurrent fait avant nous dans le cycle ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-07-26",
+  "etape": "Prospection",
+  "interlocuteur": "Directeur des ventes",
+  "situation": "« Rappelez-moi après le salon. »",
+  "bonne_reponse": "« Avec plaisir. Qu'attendez-vous de ce salon cette année ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-07-27",
+  "etape": "Découverte",
+  "interlocuteur": "DAF",
+  "situation": "« Les remises nous coûtent cher. »",
+  "bonne_reponse": "« Qui les accorde, et sur quels critères ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-07-28",
+  "etape": "Décideurs",
+  "interlocuteur": "Champion",
+  "situation": "Il ne veut pas que vous voyiez le DAF.",
+  "bonne_reponse": "« Qu'est-ce qui vous inquiète si je le rencontre ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-07-29",
+  "etape": "Proposition",
+  "interlocuteur": "Responsable commercial",
+  "situation": "« Votre outil va encore rajouter de la saisie. »",
+  "bonne_reponse": "« Combien de minutes par jour vos commerciaux peuvent-ils y consacrer ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-07-30",
+  "etape": "Négociation",
+  "interlocuteur": "Directeur commercial",
+  "situation": "« On signe si vous ajoutez le support premium. »",
+  "bonne_reponse": "« Quel incident le support premium doit-il vous éviter ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-07-31",
+  "etape": "Closing",
+  "interlocuteur": "Champion",
+  "situation": "« On attend l'avis du comité d'éthique. »",
+  "bonne_reponse": "« Qu'est-ce qu'il examine, et quand se réunit-il ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-08-01",
+  "etape": "Pilotage",
+  "interlocuteur": "Commercial",
+  "situation": "« Je n'ai pas le temps de m'entraîner. »",
+  "bonne_reponse": "« Quel rendez-vous de la semaine prochaine te fait le plus peur ? Préparons-le. »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-08-02",
+  "etape": "Prospection",
+  "interlocuteur": "Responsable commercial",
+  "situation": "« Je ne suis pas décisionnaire. »",
+  "bonne_reponse": "« Merci de le dire. Qui l'est, et comment est-ce qu'il prend ce genre de décision ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-08-03",
+  "etape": "Découverte",
+  "interlocuteur": "Directeur commercial",
+  "situation": "« On a trop de deals qui traînent. »",
+  "bonne_reponse": "« Combien, et depuis quand pour le plus ancien ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-08-04",
+  "etape": "Décideurs",
+  "interlocuteur": "DG",
+  "situation": "« C'est le conseil d'administration qui tranche. »",
+  "bonne_reponse": "« Qu'est-ce que le conseil regarde pour trancher ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-08-05",
+  "etape": "Proposition",
+  "interlocuteur": "DAF",
+  "situation": "« Votre proposition n'est pas comparable aux autres. »",
+  "bonne_reponse": "« Qu'est-ce qui vous aiderait à comparer, ligne à ligne ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-08-06",
+  "etape": "Négociation",
+  "interlocuteur": "Responsable achats",
+  "situation": "Il fait monter les enchères par mail, un vendredi à 19 h.",
+  "bonne_reponse": "« Prenons un quart d'heure au téléphone pour régler ça vraiment. »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-08-07",
+  "etape": "Closing",
+  "interlocuteur": "Directeur commercial",
+  "situation": "« Mes commerciaux sont trop occupés pour démarrer ce mois-ci. »",
+  "bonne_reponse": "« Qu'est-ce qui libérera du temps, et quand ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-08-08",
+  "etape": "Pilotage",
+  "interlocuteur": "Commercial",
+  "situation": "« Ce client m'a menti. »",
+  "bonne_reponse": "« Qu'est-ce qu'on aurait pu vérifier plus tôt ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-08-09",
+  "etape": "Prospection",
+  "interlocuteur": "DAF",
+  "situation": "« Ça coûte combien ? » dès la première minute.",
+  "bonne_reponse": "« Ça dépend de ce que ça vous fait gagner. Qu'est-ce qui vous coûte le plus aujourd'hui ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-08-10",
+  "etape": "Découverte",
+  "interlocuteur": "DG",
+  "situation": "« On veut que le CRM serve enfin à quelque chose. »",
+  "bonne_reponse": "« À quoi devrait-il servir, lundi matin, pour vos managers ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-08-11",
+  "etape": "Décideurs",
+  "interlocuteur": "Directeur commercial",
+  "situation": "« On attend la nomination du nouveau directeur des ventes. »",
+  "bonne_reponse": "« Qui assure l'intérim, et peut-il avancer sans attendre ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-08-12",
+  "etape": "Proposition",
+  "interlocuteur": "Directeur commercial",
+  "situation": "« On voudrait commencer petit, avec une seule équipe. »",
+  "bonne_reponse": "« Bonne idée. Qu'est-ce qui décidera du passage à toutes les équipes ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-08-13",
+  "etape": "Négociation",
+  "interlocuteur": "DAF",
+  "situation": "« Le prix est bon, mais la TVA nous gêne. »",
+  "bonne_reponse": "« Qu'est-ce qui vous gêne exactement : le montant ou le calendrier ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-08-14",
+  "etape": "Closing",
+  "interlocuteur": "DAF",
+  "situation": "« Ce n'est plus la priorité depuis hier. »",
+  "bonne_reponse": "« Qu'est-ce qui est devenu prioritaire ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-08-15",
+  "etape": "Pilotage",
+  "interlocuteur": "Commerciale",
+  "situation": "Son taux de transformation est deux fois plus bas que celui de l'équipe.",
+  "bonne_reponse": "« À quelle étape perds-tu le plus, par rapport aux autres ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-08-16",
+  "etape": "Prospection",
+  "interlocuteur": "DG",
+  "situation": "« Vous êtes encore une start-up ? »",
+  "bonne_reponse": "« Oui. Qu'est-ce qui vous inquiéterait, concrètement, à travailler avec nous ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-08-17",
+  "etape": "Découverte",
+  "interlocuteur": "Directeur commercial",
+  "situation": "« Je n'ai pas de visibilité sur ce que font mes commerciaux. »",
+  "bonne_reponse": "« Qu'est-ce que vous aimeriez savoir que vous ne savez pas ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-08-18",
+  "etape": "Décideurs",
+  "interlocuteur": "Champion",
+  "situation": "« Le projet est soutenu par tout le monde. »",
+  "bonne_reponse": "« Qui serait le plus gêné s'il échouait ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-08-19",
+  "etape": "Proposition",
+  "interlocuteur": "DG",
+  "situation": "« Je veux une démo sur nos propres données. »",
+  "bonne_reponse": "« Avec plaisir. Quelles données, et quel résultat attendez-vous ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-08-20",
+  "etape": "Négociation",
+  "interlocuteur": "Responsable achats",
+  "situation": "« Je veux l'option gratuite, sinon rien. »",
+  "bonne_reponse": "« Qu'est-ce que cette option vous apporte que la version de base n'a pas ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-08-21",
+  "etape": "Closing",
+  "interlocuteur": "DG",
+  "situation": "« Je veux d'abord parler à un de vos clients. »",
+  "bonne_reponse": "« Avec plaisir. Qu'est-ce que vous voulez lui demander ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-08-22",
+  "etape": "Pilotage",
+  "interlocuteur": "Commercial",
+  "situation": "« Le deal est perdu, passons à autre chose. »",
+  "bonne_reponse": "« Avant de passer à autre chose, qu'est-ce qu'on retient pour le prochain ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-08-23",
+  "etape": "Prospection",
+  "interlocuteur": "Directeur commercial",
+  "situation": "Message vocal laissé par erreur : il rappelle, agacé.",
+  "bonne_reponse": "S'excuser en une phrase, puis donner la raison de l'appel.",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-08-24",
+  "etape": "Découverte",
+  "interlocuteur": "Responsable grands comptes",
+  "situation": "« Nos clients achètent de plus en plus via les achats. »",
+  "bonne_reponse": "« Qu'est-ce que ça a changé dans vos marges ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-08-25",
+  "etape": "Décideurs",
+  "interlocuteur": "DAF",
+  "situation": "« Ce n'est pas dans le budget de cette année. »",
+  "bonne_reponse": "« Dans quel budget pourrait-il entrer, et qui le tient ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-08-26",
+  "etape": "Proposition",
+  "interlocuteur": "Directeur commercial",
+  "situation": "« Votre produit fait trop de choses, ça va perdre mes équipes. »",
+  "bonne_reponse": "« Lesquelles faut-il masquer au départ ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-08-27",
+  "etape": "Négociation",
+  "interlocuteur": "DG",
+  "situation": "« Arrondissons à 40 000, ce sera plus simple. »",
+  "bonne_reponse": "« D'accord, si on arrondit aussi la durée à deux ans. »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-08-28",
+  "etape": "Closing",
+  "interlocuteur": "Directeur commercial",
+  "situation": "Juste avant la signature : « Je préférerais un autre interlocuteur chez vous. »",
+  "bonne_reponse": "« Bien sûr. Qu'est-ce qui n'a pas fonctionné avec moi ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-08-29",
+  "etape": "Pilotage",
+  "interlocuteur": "Commercial",
+  "situation": "« Je veux changer de secteur, le mien est saturé. »",
+  "bonne_reponse": "« Qu'est-ce qui marche chez les meilleurs de ton secteur ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-08-30",
+  "etape": "Prospection",
+  "interlocuteur": "Responsable d'agence",
+  "situation": "« Il faut voir avec le siège. »",
+  "bonne_reponse": "« D'accord. Qu'est-ce que le siège vous demande d'améliorer cette année ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-08-31",
+  "etape": "Découverte",
+  "interlocuteur": "Directeur commercial",
+  "situation": "« On a un turnover énorme dans l'équipe. »",
+  "bonne_reponse": "« Pourquoi partent-ils, d'après eux ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-09-01",
+  "etape": "Décideurs",
+  "interlocuteur": "Directeur commercial",
+  "situation": "« J'ai besoin que vous convainquiez mes managers. »",
+  "bonne_reponse": "« Avec plaisir. Qu'est-ce qu'ils craignent, d'après vous ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-09-02",
+  "etape": "Proposition",
+  "interlocuteur": "DSI",
+  "situation": "« Vous avez une API ? »",
+  "bonne_reponse": "« Oui. Qu'est-ce que vous voulez connecter, en premier ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-09-03",
+  "etape": "Négociation",
+  "interlocuteur": "Responsable achats",
+  "situation": "« Votre devis comporte trop de lignes. »",
+  "bonne_reponse": "« Lesquelles vous posent question ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-09-04",
+  "etape": "Closing",
+  "interlocuteur": "Champion",
+  "situation": "« On a perdu le sponsor, il a quitté l'entreprise. »",
+  "bonne_reponse": "« Qui reprend ses responsabilités ? Présentons-lui le projet ensemble. »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-09-05",
+  "etape": "Pilotage",
+  "interlocuteur": "Commerciale",
+  "situation": "« J'ai accepté une clause sans te demander. »",
+  "bonne_reponse": "« Merci de le dire. Laquelle, et qu'est-ce qu'on fait maintenant ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-09-06",
+  "etape": "Prospection",
+  "interlocuteur": "Directeur commercial",
+  "situation": "« Je connais déjà le sujet, j'ai lu des articles. »",
+  "bonne_reponse": "« Tant mieux. Qu'est-ce qui vous a semblé faux dans ce que vous avez lu ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-09-07",
+  "etape": "Découverte",
+  "interlocuteur": "DAF",
+  "situation": "« On veut un retour sur investissement en moins d'un an. »",
+  "bonne_reponse": "« Sur quel indicateur le mesurerez-vous ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-09-08",
+  "etape": "Décideurs",
+  "interlocuteur": "Champion",
+  "situation": "Il a changé d'avis sans explication.",
+  "bonne_reponse": "« Qu'est-ce qui s'est passé depuis notre dernier échange ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-09-09",
+  "etape": "Proposition",
+  "interlocuteur": "Directeur commercial",
+  "situation": "Il demande la proposition avant la fin de la découverte.",
+  "bonne_reponse": "« Je préfère vous envoyer une proposition juste. Il me manque deux réponses. »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-09-10",
+  "etape": "Négociation",
+  "interlocuteur": "DAF",
+  "situation": "« On veut payer au résultat. »",
+  "bonne_reponse": "« Sur quel résultat, mesuré par qui ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-09-11",
+  "etape": "Closing",
+  "interlocuteur": "DAF",
+  "situation": "« Il manque le visa du contrôle de gestion. »",
+  "bonne_reponse": "« Qui est-ce, et qu'est-ce qu'il vérifie ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-09-12",
+  "etape": "Pilotage",
+  "interlocuteur": "Commercial",
+  "situation": "Il recopie les mêmes notes à chaque rendez-vous.",
+  "bonne_reponse": "« Qu'est-ce que tu as appris de nouveau au dernier rendez-vous ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-09-13",
+  "etape": "Prospection",
+  "interlocuteur": "DG",
+  "situation": "« Faites-moi une démo, là, maintenant, au téléphone. »",
+  "bonne_reponse": "« Je peux. Avant, quel cas voulez-vous voir résolu ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-09-14",
+  "etape": "Découverte",
+  "interlocuteur": "DG",
+  "situation": "Il répond à chaque question par « c'est compliqué ».",
+  "bonne_reponse": "« Qu'est-ce qui le rend compliqué, précisément ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-09-15",
+  "etape": "Décideurs",
+  "interlocuteur": "DG",
+  "situation": "« Je veux l'avis de mes commerciaux avant de décider. »",
+  "bonne_reponse": "« Lesquels, et sur quoi précisément ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-09-16",
+  "etape": "Proposition",
+  "interlocuteur": "DAF",
+  "situation": "« Vos conditions générales ne passeront jamais chez nous. »",
+  "bonne_reponse": "« Quelles clauses, et pourquoi ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-09-17",
+  "etape": "Négociation",
+  "interlocuteur": "Responsable achats",
+  "situation": "« Notre politique interdit les augmentations annuelles. »",
+  "bonne_reponse": "« Alors fixons un prix ferme sur la durée, avec un engagement en face. »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-09-18",
+  "etape": "Closing",
+  "interlocuteur": "Directeur commercial",
+  "situation": "« On signe, mais pour un an seulement. »",
+  "bonne_reponse": "« D'accord. Qu'est-ce qui décidera du renouvellement ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-09-19",
+  "etape": "Pilotage",
+  "interlocuteur": "Commercial",
+  "situation": "« Je n'arrive pas à dire non à un client. »",
+  "bonne_reponse": "« Quelle demande aurais-tu dû refuser ce mois-ci, et comment ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-09-20",
+  "etape": "Prospection",
+  "interlocuteur": "DAF",
+  "situation": "« Envoyez-moi plutôt un devis. »",
+  "bonne_reponse": "« Je le ferai juste. Pour ça, j'ai besoin de deux chiffres : vous me les donnez ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-09-21",
+  "etape": "Découverte",
+  "interlocuteur": "Directeur commercial",
+  "situation": "« On vient de recruter dix commerciaux. »",
+  "bonne_reponse": "« Comment saurez-vous dans trois mois si c'était une bonne décision ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-09-22",
+  "etape": "Décideurs",
+  "interlocuteur": "Directeur commercial",
+  "situation": "« Le DSI nous a déjà dit non une fois. »",
+  "bonne_reponse": "« Sur quoi portait son non ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-09-23",
+  "etape": "Proposition",
+  "interlocuteur": "DG",
+  "situation": "« Quelle est votre feuille de route ? »",
+  "bonne_reponse": "« Qu'est-ce que vous attendez de nous dans un an ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-09-24",
+  "etape": "Négociation",
+  "interlocuteur": "Directeur commercial",
+  "situation": "« Mon budget a été coupé de moitié hier. »",
+  "bonne_reponse": "« Qu'est-ce qui est vraiment indispensable dans la première moitié ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-09-25",
+  "etape": "Closing",
+  "interlocuteur": "DG",
+  "situation": "« Je signe ce soir, envoyez tout. »",
+  "bonne_reponse": "« Je vous envoie tout dans dix minutes. Je vous appelle à 18 h pour confirmer ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-09-26",
+  "etape": "Pilotage",
+  "interlocuteur": "Commerciale",
+  "situation": "Son deal est passé à l'étape suivante sans rendez-vous.",
+  "bonne_reponse": "« Qu'est-ce qui justifie le changement d'étape ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-09-27",
+  "etape": "Prospection",
+  "interlocuteur": "Directeur commercial",
+  "situation": "Webinaire : il a assisté mais ne répond pas aux relances.",
+  "bonne_reponse": "« Qu'est-ce qui vous avait fait vous inscrire ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-09-28",
+  "etape": "Découverte",
+  "interlocuteur": "Directrice commerciale",
+  "situation": "« Le siège nous impose des objectifs irréalistes. »",
+  "bonne_reponse": "« Qu'est-ce qui vous permettrait de les tenir quand même ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-09-29",
+  "etape": "Décideurs",
+  "interlocuteur": "Champion",
+  "situation": "« On a un sponsor au comité, mais il ne veut pas se montrer. »",
+  "bonne_reponse": "« Qu'est-ce qui le ferait se montrer ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-09-30",
+  "etape": "Proposition",
+  "interlocuteur": "Directeur commercial",
+  "situation": "« On a déjà fait un pilote avec un concurrent, ça n'a rien donné. »",
+  "bonne_reponse": "« Qu'est-ce qui était prévu pour le juger réussi ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-10-01",
+  "etape": "Négociation",
+  "interlocuteur": "Responsable achats",
+  "situation": "Il annonce une remise que vous n'avez jamais proposée.",
+  "bonne_reponse": "« Je n'ai pas proposé cette remise. Repartons de la proposition écrite. »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-10-02",
+  "etape": "Closing",
+  "interlocuteur": "Directeur commercial",
+  "situation": "« On aimerait commencer avant de signer. »",
+  "bonne_reponse": "« Signons une lettre d'intention aujourd'hui pour pouvoir démarrer. »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-10-03",
+  "etape": "Pilotage",
+  "interlocuteur": "Commercial",
+  "situation": "« Je pense que je vais perdre ce deal. »",
+  "bonne_reponse": "« Qu'est-ce qui te le fait penser, et que peut-on encore tenter ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-10-04",
+  "etape": "Prospection",
+  "interlocuteur": "Directeur commercial",
+  "situation": "« Ici, mes commerciaux n'ont pas besoin d'aide. »",
+  "bonne_reponse": "« Ils atteignent tous leur objectif ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-10-05",
+  "etape": "Découverte",
+  "interlocuteur": "Directeur commercial",
+  "situation": "« Je veux juste que mes gars suivent la méthode. »",
+  "bonne_reponse": "« Quelle méthode, et où la lâchent-ils ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-10-06",
+  "etape": "Décideurs",
+  "interlocuteur": "Directeur commercial",
+  "situation": "« Les achats veulent un appel d'offres formel. »",
+  "bonne_reponse": "« Pouvons-nous participer à la rédaction des critères ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-10-07",
+  "etape": "Proposition",
+  "interlocuteur": "Responsable achats",
+  "situation": "« Votre proposition doit tenir sur une page. »",
+  "bonne_reponse": "« Parfait. Qu'est-ce qui doit absolument y figurer pour vous ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-10-08",
+  "etape": "Négociation",
+  "interlocuteur": "DAF",
+  "situation": "« Faites-nous un prix spécial fin d'année. »",
+  "bonne_reponse": "« En échange d'une signature avant le 31 ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-10-09",
+  "etape": "Closing",
+  "interlocuteur": "Responsable achats",
+  "situation": "« Votre attestation d'assurance a expiré. »",
+  "bonne_reponse": "« Je vous envoie la nouvelle dans l'heure. »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-10-10",
+  "etape": "Pilotage",
+  "interlocuteur": "Commercial",
+  "situation": "« J'ai trouvé un raccourci : je saute la découverte. »",
+  "bonne_reponse": "« Qu'est-ce que tu ne sais pas encore sur ce client ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-10-11",
+  "etape": "Prospection",
+  "interlocuteur": "DG",
+  "situation": "« On est trop petits pour ça. »",
+  "bonne_reponse": "« Combien de personnes vendent chez vous aujourd'hui ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-10-12",
+  "etape": "Découverte",
+  "interlocuteur": "DG",
+  "situation": "« On n'a pas de process de vente, chacun fait à sa façon. »",
+  "bonne_reponse": "« Qui obtient les meilleurs résultats, et comment fait-il ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-10-13",
+  "etape": "Décideurs",
+  "interlocuteur": "DG",
+  "situation": "« Mon directeur financier est un peu radin. »",
+  "bonne_reponse": "« Qu'est-ce qui l'a convaincu sur le dernier investissement qu'il a accepté ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-10-14",
+  "etape": "Proposition",
+  "interlocuteur": "Directeur commercial",
+  "situation": "En démo, il pose une question sur une fonction que vous n'avez pas.",
+  "bonne_reponse": "« Nous ne l'avons pas. Qu'est-ce qu'elle devait régler ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-10-15",
+  "etape": "Négociation",
+  "interlocuteur": "Responsable achats",
+  "situation": "« Mon directeur va vous appeler pour négocier. »",
+  "bonne_reponse": "« Avec plaisir. Qu'est-ce qu'il voudra obtenir ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-10-16",
+  "etape": "Closing",
+  "interlocuteur": "Champion",
+  "situation": "« On n'est plus sûrs du nombre de licences. »",
+  "bonne_reponse": "« Commençons par le nombre sûr, et ajoutons le reste quand ce sera clair. »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-10-17",
+  "etape": "Pilotage",
+  "interlocuteur": "Commerciale",
+  "situation": "Elle signe beaucoup de petits deals, jamais de gros.",
+  "bonne_reponse": "« Qu'est-ce qui t'arrête sur les gros comptes ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-10-18",
+  "etape": "Prospection",
+  "interlocuteur": "Responsable formation",
+  "situation": "« On a déjà un catalogue de formations. »",
+  "bonne_reponse": "« Lesquelles changent vraiment ce que font vos commerciaux le lundi suivant ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-10-19",
+  "etape": "Découverte",
+  "interlocuteur": "Directeur commercial",
+  "situation": "Le client minimise : « C'est un petit sujet. »",
+  "bonne_reponse": "« Si rien ne change, à quoi ressemble ce petit sujet dans un an ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-10-20",
+  "etape": "Décideurs",
+  "interlocuteur": "Champion",
+  "situation": "« Je ne sais pas qui signe au-delà de 50 000 €. »",
+  "bonne_reponse": "« Pouvez-vous le découvrir cette semaine ? Je vous aide à poser la question. »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-10-21",
+  "etape": "Proposition",
+  "interlocuteur": "DAF",
+  "situation": "« Je veux voir le coût total sur trois ans. »",
+  "bonne_reponse": "« Je vous le prépare. Et le gain sur trois ans, on le calcule ensemble ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-10-22",
+  "etape": "Négociation",
+  "interlocuteur": "DG",
+  "situation": "« Je ne paie pas pour la mise en place, c'est votre problème. »",
+  "bonne_reponse": "« Qui, de votre côté, assure la mise en place si nous ne le faisons pas ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-10-23",
+  "etape": "Closing",
+  "interlocuteur": "DAF",
+  "situation": "« Le DG est d'accord, mais il veut attendre le prochain trimestre. »",
+  "bonne_reponse": "« Qu'est-ce que le prochain trimestre apporte de plus ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-10-24",
+  "etape": "Pilotage",
+  "interlocuteur": "Commercial",
+  "situation": "« Le client veut une démo, c'est bon signe. »",
+  "bonne_reponse": "« Qu'est-ce qu'il veut voir, et qui sera dans la salle ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-10-25",
+  "etape": "Prospection",
+  "interlocuteur": "Directeur commercial",
+  "situation": "Le prospect répond « Oui, mais pas avant six mois. »",
+  "bonne_reponse": "« Qu'est-ce qui doit être prêt dans six mois, et par qui ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-10-26",
+  "etape": "Découverte",
+  "interlocuteur": "DAF",
+  "situation": "« On a déjà un outil, il suffit de mieux l'utiliser. »",
+  "bonne_reponse": "« Qu'est-ce qui empêche de mieux l'utiliser aujourd'hui ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-10-27",
+  "etape": "Décideurs",
+  "interlocuteur": "Directeur commercial",
+  "situation": "« Il y a eu une fusion, deux équipes, deux avis. »",
+  "bonne_reponse": "« Qui aura le dernier mot après la fusion ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-10-28",
+  "etape": "Proposition",
+  "interlocuteur": "DG",
+  "situation": "« Votre entreprise sera-t-elle encore là dans trois ans ? »",
+  "bonne_reponse": "« C'est une vraie question. Qu'est-ce qui vous rassurerait ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-10-29",
+  "etape": "Négociation",
+  "interlocuteur": "Responsable achats",
+  "situation": "« Il faut baisser pour entrer dans notre grille. »",
+  "bonne_reponse": "« Quelle est la grille, et qu'est-ce qui la détermine ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-10-30",
+  "etape": "Closing",
+  "interlocuteur": "Directeur commercial",
+  "situation": "« Je pars en vacances, on verra à mon retour. »",
+  "bonne_reponse": "« Qui peut signer en votre absence ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-10-31",
+  "etape": "Pilotage",
+  "interlocuteur": "Commercial",
+  "situation": "Il met la même date de clôture à tous ses deals.",
+  "bonne_reponse": "« Pour chacun, qu'est-ce qui doit arriver d'ici cette date ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-11-01",
+  "etape": "Prospection",
+  "interlocuteur": "DSI",
+  "situation": "« Votre solution est dans le cloud ? Alors c'est non. »",
+  "bonne_reponse": "« Qu'est-ce que votre politique demande exactement ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-11-02",
+  "etape": "Découverte",
+  "interlocuteur": "Directeur commercial",
+  "situation": "« On perd sur le prix. »",
+  "bonne_reponse": "« Sur combien de deals perdus, le prix était-il vraiment la raison ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-11-03",
+  "etape": "Décideurs",
+  "interlocuteur": "Responsable formation",
+  "situation": "« Le projet doit passer par le plan de formation. »",
+  "bonne_reponse": "« Quand est-il arrêté, et qui l'arrête ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-11-04",
+  "etape": "Proposition",
+  "interlocuteur": "Directeur commercial",
+  "situation": "« On a besoin de réfléchir, rien ne presse. »",
+  "bonne_reponse": "« Sur quoi précisément devez-vous réfléchir ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-11-05",
+  "etape": "Négociation",
+  "interlocuteur": "DAF",
+  "situation": "« Gardez votre prix, mais rallongez le contrat sans frais. »",
+  "bonne_reponse": "« Rallonger, pourquoi faire, et pour combien de temps ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-11-06",
+  "etape": "Closing",
+  "interlocuteur": "DG",
+  "situation": "Il propose une signature au restaurant.",
+  "bonne_reponse": "« Avec plaisir. J'apporte le contrat, on le signe au café. »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-11-07",
+  "etape": "Pilotage",
+  "interlocuteur": "Commerciale",
+  "situation": "« Je n'ai pas de champion sur ce deal. »",
+  "bonne_reponse": "« Qui, chez le client, gagne le plus si le projet réussit ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-11-08",
+  "etape": "Prospection",
+  "interlocuteur": "Directeur commercial",
+  "situation": "« Vous avez trente secondes, pas une de plus. »",
+  "bonne_reponse": "Une phrase sur le problème des pairs, une question, puis le silence.",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-11-09",
+  "etape": "Découverte",
+  "interlocuteur": "Responsable commercial",
+  "situation": "Il donne des réponses de manuel.",
+  "bonne_reponse": "« Et dans la vraie vie, la semaine dernière, comment ça s'est passé ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-11-10",
+  "etape": "Décideurs",
+  "interlocuteur": "Champion",
+  "situation": "« Le DG veut une référence client avant de signer. »",
+  "bonne_reponse": "« Quel genre de client, et qu'est-ce qu'il veut lui demander ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-11-11",
+  "etape": "Proposition",
+  "interlocuteur": "Directeur commercial",
+  "situation": "« Montrez-nous plutôt la version mobile. »",
+  "bonne_reponse": "« Qui l'utilisera sur mobile, et à quel moment de la journée ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-11-12",
+  "etape": "Négociation",
+  "interlocuteur": "Responsable achats",
+  "situation": "« Je vous donne une heure pour me répondre. »",
+  "bonne_reponse": "« Je vous réponds dans l'heure. Qu'est-ce qui se passe après ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-11-13",
+  "etape": "Closing",
+  "interlocuteur": "Directeur commercial",
+  "situation": "« Le juridique demande de changer la juridiction. »",
+  "bonne_reponse": "« Laquelle propose-t-il, et pourquoi ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-11-14",
+  "etape": "Pilotage",
+  "interlocuteur": "Commercial",
+  "situation": "« Je veux reprendre ce deal perdu l'an dernier. »",
+  "bonne_reponse": "« Qu'est-ce qui a changé chez le client depuis ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-11-15",
+  "etape": "Prospection",
+  "interlocuteur": "DG",
+  "situation": "Ancien client d'un concurrent : « On a arrêté ce genre d'outil. »",
+  "bonne_reponse": "« Pourquoi l'avez-vous arrêté ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-11-16",
+  "etape": "Découverte",
+  "interlocuteur": "DG",
+  "situation": "« Il faut que ce soit simple. »",
+  "bonne_reponse": "« Simple pour qui, et qu'est-ce qui est compliqué aujourd'hui ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-11-17",
+  "etape": "Décideurs",
+  "interlocuteur": "Directeur commercial",
+  "situation": "Le décideur annule pour la deuxième fois.",
+  "bonne_reponse": "« Est-ce que le sujet est toujours prioritaire pour lui ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-11-18",
+  "etape": "Proposition",
+  "interlocuteur": "DAF",
+  "situation": "« Faites une remise et je présente votre proposition en premier. »",
+  "bonne_reponse": "« Qu'est-ce qui fera que votre comité la choisisse, en dehors de la remise ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-11-19",
+  "etape": "Négociation",
+  "interlocuteur": "Directeur commercial",
+  "situation": "« Faites comme pour l'autre filiale. »",
+  "bonne_reponse": "« Qu'est-ce qui a été négocié là-bas, et en échange de quoi ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-11-20",
+  "etape": "Closing",
+  "interlocuteur": "Champion",
+  "situation": "« On a un doute sur l'adoption par les équipes. »",
+  "bonne_reponse": "« Qu'est-ce qui vous rassurerait : un plan de démarrage écrit ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-11-21",
+  "etape": "Pilotage",
+  "interlocuteur": "Commercial",
+  "situation": "Il a promis une fonctionnalité qui n'existe pas.",
+  "bonne_reponse": "« Appelons le client ensemble aujourd'hui pour corriger. »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-11-22",
+  "etape": "Prospection",
+  "interlocuteur": "Directeur commercial",
+  "situation": "« Je préfère que vous parliez à mon adjoint. »",
+  "bonne_reponse": "« Avec plaisir. Que voulez-vous qu'il vérifie avant de vous en reparler ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-11-23",
+  "etape": "Découverte",
+  "interlocuteur": "Directeur commercial",
+  "situation": "« On a raté l'objectif de 15 % ce trimestre. »",
+  "bonne_reponse": "« Qu'est-ce qui explique l'écart, d'après vous ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-11-24",
+  "etape": "Décideurs",
+  "interlocuteur": "DAF",
+  "situation": "« Je veux voir le contrat avant le comité. »",
+  "bonne_reponse": "« Bien sûr. Qu'est-ce qui vous ferait le refuser ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-11-25",
+  "etape": "Proposition",
+  "interlocuteur": "Directeur commercial",
+  "situation": "« Vous avez des cas clients dans l'industrie ? »",
+  "bonne_reponse": "« Lequel de vos problèmes voulez-vous voir réglé dans un cas client ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-11-26",
+  "etape": "Négociation",
+  "interlocuteur": "DAF",
+  "situation": "« Nos concurrents paient moins cher que nous chez vous. »",
+  "bonne_reponse": "« Nous ne parlons pas des autres clients. Parlons de votre périmètre. »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-11-27",
+  "etape": "Closing",
+  "interlocuteur": "DAF",
+  "situation": "« Je signe si vous m'envoyez la facture en janvier. »",
+  "bonne_reponse": "« D'accord. Signature aujourd'hui, facture le 2 janvier. »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-11-28",
+  "etape": "Pilotage",
+  "interlocuteur": "Commerciale",
+  "situation": "« Je suis fatiguée, rien ne marche ce mois-ci. »",
+  "bonne_reponse": "« Quel deal te ferait le plus de bien à signer ? Avançons-le ensemble. »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-11-29",
+  "etape": "Prospection",
+  "interlocuteur": "Gérant",
+  "situation": "« Mon comptable s'occupe de tout ça. »",
+  "bonne_reponse": "« Et de votre côté, qu'est-ce qui vous empêche de dormir ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-11-30",
+  "etape": "Découverte",
+  "interlocuteur": "Directeur commercial",
+  "situation": "« On réfléchit à tout ça pour l'année prochaine. »",
+  "bonne_reponse": "« Qu'est-ce qui doit être décidé avant la fin de l'année ? »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-12-01",
+  "etape": "Décideurs",
+  "interlocuteur": "Champion",
+  "situation": "« Laissez-moi gérer, je vous tiens au courant. »",
+  "bonne_reponse": "« D'accord. Fixons ensemble la date du prochain point. »",
+  "statut": "prévu"
+ },
+ {
+  "date": "2027-12-02",
+  "etape": "Proposition",
+  "interlocuteur": "DG",
+  "situation": "Après une démo parfaite : « Bon, on verra. »",
+  "bonne_reponse": "« Qu'est-ce qui vous a manqué pour être convaincu ? »",
+  "statut": "prévu"
+ }
+]

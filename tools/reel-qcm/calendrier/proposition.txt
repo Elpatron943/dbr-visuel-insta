@@ -1,0 +1,49 @@
+Directeur commercial | « Montrez-moi toutes les fonctionnalités. » | « Je vous montre les trois qui règlent votre problème. Le reste, si vous le voulez. »
+DAF | « Votre proposition fait trente pages, je n'ai pas le temps. » | « Voici la page qui compte : le problème, le gain, le prix. »
+DG | « Vous êtes tous pareils. » | « Qu'est-ce qui compterait le plus pour vous départager ? »
+Directeur commercial | En démo : « Ça, on l'a déjà. » | « Alors qu'est-ce qui ne marche pas encore avec ce que vous avez ? »
+DSI | « Votre outil doit s'intégrer à notre CRM maison. » | « Qu'est-ce qui doit remonter, dans quel sens, et à quelle fréquence ? »
+Directeur commercial | « Envoyez-nous vos tarifs, on compare. » | « Comparer sur quoi, en dehors du prix ? »
+DAF | « Votre calcul de gain est trop optimiste. » | « Quel chiffre vous semble faux ? Refaisons-le avec le vôtre. »
+DG | « J'ai vu une démo bien plus jolie ailleurs. » | « Qu'est-ce qu'elle réglait pour vous, en dehors de l'esthétique ? »
+Directeur commercial | En démo, il regarde son téléphone. | « Je m'arrête une seconde : est-ce que ce que je montre vous concerne ? »
+Responsable achats | « Il me faut votre proposition demain. » | « Je l'envoie demain. Qui la lira, et qu'est-ce qu'il cherchera dedans ? »
+Directeur commercial | « Votre produit est trop complet pour nous. » | « Qu'est-ce que vous utiliseriez vraiment les trois premiers mois ? »
+DG | « Je veux voir vos résultats chez d'autres clients. » | « Quel résultat vous convaincrait, chez quel type de client ? »
+Directeur commercial | « Faites-nous une présentation devant toute l'équipe. » | « Avec plaisir. Qu'est-ce que l'équipe doit penser en sortant ? »
+DSI | « Vos données sont hébergées où ? » | « En Europe. Qu'est-ce que votre politique exige d'autre ? »
+Directeur commercial | « On aime bien, mais votre concurrent est plus connu. » | « Qu'est-ce que la notoriété vous garantit, pour ce projet ? »
+DAF | « Je veux un engagement de résultat. » | « Sur quel indicateur, et qu'est-ce que vous mettez en place de votre côté ? »
+Directeur commercial | La démo plante en plein rendez-vous. | « Je vous montre ce qui devait s'afficher, et je vous envoie la vidéo ce soir. »
+DG | « C'est bien, mais ce n'est pas urgent. » | « Qu'est-ce qui le rendrait urgent ? »
+Directeur commercial | « Ajoutez cette fonctionnalité et on signe. » | « Qu'est-ce qu'elle vous permettrait de faire que vous ne faites pas aujourd'hui ? »
+Responsable achats | « Remplissez ce questionnaire de 200 questions. » | « Je le remplis. Lesquelles comptent vraiment dans votre choix ? »
+Directeur commercial | « Votre présentation est trop longue. » | « Vous avez raison. Quelle partie voulez-vous approfondir ? »
+DAF | « Pourquoi devrions-nous payer pour ça ? » | « Combien vous coûte le problème aujourd'hui, chaque mois ? »
+DG | « Je veux voir le produit avant de parler de besoin. » | « Je vous le montre. Quel cas voulez-vous que je prenne ? »
+Directeur commercial | « Vous pouvez faire une version personnalisée ? » | « Qu'est-ce qui doit être différent, et pourquoi ? »
+DSI | « Il faudrait un environnement de test. » | « Avec quelles données, et qui jugera le test réussi ? »
+Directeur commercial | « Votre interface est en anglais ? » | « Elle est en français. Qu'est-ce qui compte d'autre pour vos équipes ? »
+DAF | « Faites-moi trois scénarios de prix. » | « Volontiers. Qu'est-ce qui change entre les trois, pour vous ? »
+Directeur commercial | Après la démo : « Très bien, on vous rappelle. » | « Merci. Qu'est-ce qui doit se passer chez vous avant de nous rappeler ? »
+DG | « Votre concurrent nous offre trois mois gratuits. » | « Qu'est-ce qui doit se passer pendant ces trois mois pour que ce soit utile ? »
+Directeur commercial | « Je dois montrer ça à mon équipe, vous pouvez venir ? » | « Avec plaisir. Qui sera là, et qu'est-ce qui les fera adhérer ? »
+Responsable commercial | « Votre outil va encore rajouter de la saisie. » | « Combien de minutes par jour vos commerciaux peuvent-ils y consacrer ? »
+DAF | « Votre proposition n'est pas comparable aux autres. » | « Qu'est-ce qui vous aiderait à comparer, ligne à ligne ? »
+Directeur commercial | « On voudrait commencer petit, avec une seule équipe. » | « Bonne idée. Qu'est-ce qui décidera du passage à toutes les équipes ? »
+DG | « Je veux une démo sur nos propres données. » | « Avec plaisir. Quelles données, et quel résultat attendez-vous ? »
+Directeur commercial | « Votre produit fait trop de choses, ça va perdre mes équipes. » | « Lesquelles faut-il masquer au départ ? »
+DSI | « Vous avez une API ? » | « Oui. Qu'est-ce que vous voulez connecter, en premier ? »
+Directeur commercial | Il demande la proposition avant la fin de la découverte. | « Je préfère vous envoyer une proposition juste. Il me manque deux réponses. »
+DAF | « Vos conditions générales ne passeront jamais chez nous. » | « Quelles clauses, et pourquoi ? »
+DG | « Quelle est votre feuille de route ? » | « Qu'est-ce que vous attendez de nous dans un an ? »
+Directeur commercial | « On a déjà fait un pilote avec un concurrent, ça n'a rien donné. » | « Qu'est-ce qui était prévu pour le juger réussi ? »
+Responsable achats | « Votre proposition doit tenir sur une page. » | « Parfait. Qu'est-ce qui doit absolument y figurer pour vous ? »
+Directeur commercial | En démo, il pose une question sur une fonction que vous n'avez pas. | « Nous ne l'avons pas. Qu'est-ce qu'elle devait régler ? »
+DAF | « Je veux voir le coût total sur trois ans. » | « Je vous le prépare. Et le gain sur trois ans, on le calcule ensemble ? »
+DG | « Votre entreprise sera-t-elle encore là dans trois ans ? » | « C'est une vraie question. Qu'est-ce qui vous rassurerait ? »
+Directeur commercial | « On a besoin de réfléchir, rien ne presse. » | « Sur quoi précisément devez-vous réfléchir ? »
+Directeur commercial | « Montrez-nous plutôt la version mobile. » | « Qui l'utilisera sur mobile, et à quel moment de la journée ? »
+DAF | « Faites une remise et je présente votre proposition en premier. » | « Qu'est-ce qui fera que votre comité la choisisse, en dehors de la remise ? »
+Directeur commercial | « Vous avez des cas clients dans l'industrie ? » | « Lequel de vos problèmes voulez-vous voir réglé dans un cas client ? »
+DG | Après une démo parfaite : « Bon, on verra. » | « Qu'est-ce qui vous a manqué pour être convaincu ? »

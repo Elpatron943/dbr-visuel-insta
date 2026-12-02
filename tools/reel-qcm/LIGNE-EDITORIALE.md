@@ -26,7 +26,11 @@ Chaque jour, le commercial repart avec une phrase qu'il peut dire dès son proch
 4. Les quatre réponses suivent toujours le même schéma, dans un ordre qui change : céder (baisser, accepter), fuir (repousser, « j'en parle à ma direction »), forcer (argumenter, tenir tête), et la bonne question. La bonne lettre change d'un jour à l'autre et ne revient pas trois jours de suite.
 5. On fait varier l'interlocuteur (DG, DAF, DSI, achats, directeur commercial, opérationnel), le secteur et l'enjeu (de 8 000 € à 400 000 €).
 
-## Calendrier des quatre premières semaines
+## Calendrier
+
+Le calendrier complet tient sur 365 jours, du 3/12/2026 au 2/12/2027 : `tools/reel-qcm/calendrier.md` (lisible) et `tools/reel-qcm/calendrier.json` (pour la tâche quotidienne). On y trouve 365 situations toutes différentes, et une même idée de bonne réponse ne revient jamais à moins de 60 jours. La tâche du jour prend la ligne de sa date, puis vérifie le registre et le carrousel du jour. Si le carrousel traite le même sujet, elle échange la situation avec celle de la semaine suivante pour la même étape et note l'échange dans le registre. Les situations restent rangées par étape dans `tools/reel-qcm/calendrier/<étape>.txt`, et `python3 tools/reel-qcm/calendrier/build.py` reconstruit le calendrier.
+
+Voici le mois de décembre pour mémoire :
 
 | Date | Étape | Le client dit | Bonne réponse (idée) |
 |---|---|---|---|
@@ -61,7 +65,7 @@ Chaque jour, le commercial repart avec une phrase qu'il peut dire dès son proch
 
 Les réels du 3/12 au 8/12 sont déjà produits (fil « Préparer les six prochains réels QCM », 2/12) : la tâche quotidienne ne les refait pas, elle les remet seulement si on le lui demande.
 
-Après le 30/12, on écrit les quatre semaines suivantes en relisant le registre, avec les mêmes règles.
+Après le 2/12/2027, on écrit l'année suivante avec les mêmes règles, en relisant le registre.
 
 ## Le texte
 

@@ -1,0 +1,48 @@
+DAF | « Faites-moi un prix pour le volume. » | « À partir de quel volume, et engagé sur combien de temps ? »
+Directeur commercial | « Si vous baissez, je signe vendredi. » | « Et si on ne baisse pas, qu'est-ce qui vous empêche de signer vendredi ? »
+Responsable achats | « Tous nos fournisseurs nous font 10 %. » | « En échange de quoi, chez eux ? »
+DG | « Je veux le même prix que votre plus gros client. » | « Il s'est engagé sur trois ans et mille utilisateurs. Vous aussi ? »
+DAF | « Supprimez les frais de mise en route. » | « Qu'est-ce qui garantira alors que la mise en route soit réussie ? »
+Responsable achats | « C'est mon dernier mot. » | « Je l'entends. Qu'est-ce qui pourrait le faire bouger, de votre côté ? »
+Directeur commercial | « On veut payer au mois, sans engagement. » | « Au mois, c'est possible. Quel prix pour un engagement à l'année ? »
+DAF | « On paie à 90 jours, c'est notre règle. » | « D'accord. Pouvons-nous convenir d'un prix ajusté pour ce délai ? »
+Responsable achats | Il se tait après votre prix. | Se taire aussi, et attendre sa réponse.
+DG | « On fera de la publicité pour vous en échange d'une remise. » | « Laquelle, concrètement : un témoignage, un cas client, une conférence ? »
+Responsable achats | « Votre concurrent inclut la formation. » | « Combien d'heures, pour qui, et avec quel résultat attendu ? »
+DAF | « Bloquez le prix pour cinq ans. » | « Quel engagement prenez-vous sur cinq ans ? »
+Responsable achats | « Votre prix est 30 % au-dessus de notre budget. » | « Qu'est-ce qu'on retire pour tenir le budget ? »
+Directeur commercial | « Mon patron veut un geste symbolique. » | « Lequel, qui ne touche pas au prix ? »
+Responsable achats | « Votre proposition expire quand ? » | « Vendredi. Qu'est-ce qui doit se passer chez vous d'ici là ? »
+DAF | « On ne paie pas d'avance. » | « D'accord. Quel échéancier vous convient ? »
+Responsable achats | « On vous met en concurrence avec quatre autres. » | « Sur quels critères, et avec quelle pondération ? »
+Directeur commercial | « Faites un effort, c'est notre premier projet ensemble. » | « Qu'est-ce qui fera que ce ne soit pas le dernier ? »
+DG | « Vous avez fait une remise à mon voisin. » | « Je ne parle pas des autres clients. Parlons de ce qui compte pour vous. »
+Responsable achats | « Renégocions chaque année. » | « Sur quels critères le prix évoluerait-il ? »
+DAF | « Divisez la facture en deux exercices. » | « Possible. Qu'est-ce que cela change pour vous ? »
+Responsable achats | « Je dois ramener une économie à mon chef. » | « Quelle économie lui ramèneriez-vous avec ce projet, en dehors du prix ? »
+Directeur commercial | « Donnez-moi deux licences gratuites. » | « Pour qui, et pour quoi faire ? »
+Responsable achats | Il demande une remise après avoir validé la proposition. | « Qu'est-ce qui a changé depuis votre accord ? »
+DAF | « Je veux des pénalités si vous ne tenez pas les délais. » | « Bien. Et quels engagements prenez-vous sur votre part ? »
+Responsable achats | « Votre prix a augmenté depuis l'an dernier. » | « Oui. Qu'est-ce qui a changé aussi, dans ce que vous obtenez ? »
+DG | « C'est trop cher pour une PME. » | « Combien vous coûte le problème, rapporté à la même période ? »
+Responsable achats | « Je veux une clause de sortie à tout moment. » | « Avec quel préavis, et à quelles conditions ? »
+DAF | « Ajoutez six mois gratuits. » | « Qu'est-ce que vous engagez en échange de ces six mois ? »
+Responsable achats | « Votre concurrent a baissé de 25 % hier soir. » | « Qu'est-ce qu'il a retiré pour pouvoir le faire ? »
+Directeur commercial | « On signe si vous ajoutez le support premium. » | « Quel incident le support premium doit-il vous éviter ? »
+Responsable achats | Il fait monter les enchères par mail, un vendredi à 19 h. | « Prenons un quart d'heure au téléphone pour régler ça vraiment. »
+DAF | « Le prix est bon, mais la TVA nous gêne. » | « Qu'est-ce qui vous gêne exactement : le montant ou le calendrier ? »
+Responsable achats | « Je veux l'option gratuite, sinon rien. » | « Qu'est-ce que cette option vous apporte que la version de base n'a pas ? »
+DG | « Arrondissons à 40 000, ce sera plus simple. » | « D'accord, si on arrondit aussi la durée à deux ans. »
+Responsable achats | « Votre devis comporte trop de lignes. » | « Lesquelles vous posent question ? »
+DAF | « On veut payer au résultat. » | « Sur quel résultat, mesuré par qui ? »
+Responsable achats | « Notre politique interdit les augmentations annuelles. » | « Alors fixons un prix ferme sur la durée, avec un engagement en face. »
+Directeur commercial | « Mon budget a été coupé de moitié hier. » | « Qu'est-ce qui est vraiment indispensable dans la première moitié ? »
+Responsable achats | Il annonce une remise que vous n'avez jamais proposée. | « Je n'ai pas proposé cette remise. Repartons de la proposition écrite. »
+DAF | « Faites-nous un prix spécial fin d'année. » | « En échange d'une signature avant le 31 ? »
+Responsable achats | « Mon directeur va vous appeler pour négocier. » | « Avec plaisir. Qu'est-ce qu'il voudra obtenir ? »
+DG | « Je ne paie pas pour la mise en place, c'est votre problème. » | « Qui, de votre côté, assure la mise en place si nous ne le faisons pas ? »
+Responsable achats | « Il faut baisser pour entrer dans notre grille. » | « Quelle est la grille, et qu'est-ce qui la détermine ? »
+DAF | « Gardez votre prix, mais rallongez le contrat sans frais. » | « Rallonger, pourquoi faire, et pour combien de temps ? »
+Responsable achats | « Je vous donne une heure pour me répondre. » | « Je vous réponds dans l'heure. Qu'est-ce qui se passe après ? »
+Directeur commercial | « Faites comme pour l'autre filiale. » | « Qu'est-ce qui a été négocié là-bas, et en échange de quoi ? »
+DAF | « Nos concurrents paient moins cher que nous chez vous. » | « Nous ne parlons pas des autres clients. Parlons de votre périmètre. »

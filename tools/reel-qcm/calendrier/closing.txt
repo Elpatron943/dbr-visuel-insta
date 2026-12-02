@@ -1,0 +1,48 @@
+Directeur commercial | « On est d'accord sur tout, il reste à trouver le temps de signer. » | « Bloquons dix minutes jeudi pour la signature électronique ? »
+DAF | « Le contrat est chez le juridique depuis trois semaines. » | « Qui, au juridique, et qu'est-ce qui le retient ? »
+DG | « On signe après les vacances. » | « Qu'est-ce qui se passe le jour du retour, et qui s'en occupe ? »
+Champion | « Il faut juste la signature du DG, c'est une formalité. » | « Quand le DG signe-t-il, et qu'est-ce qu'il voudra savoir avant ? »
+Directeur commercial | Il ne répond plus depuis l'envoi du contrat. | « Je pense que quelque chose a changé de votre côté. Dites-moi franchement. »
+DAF | « Envoyez le bon de commande, je verrai. » | « Je l'envoie aujourd'hui. Quand le retournez-vous signé ? »
+DG | « On veut encore voir une dernière solution. » | « Qu'est-ce qui vous manque chez nous que vous espérez trouver chez elle ? »
+Directeur commercial | « On signe, mais on démarre dans six mois. » | « Qu'est-ce qui doit être prêt dans six mois, et qui le prépare ? »
+Responsable achats | « Il manque un document de conformité. » | « Lequel ? Je vous l'envoie dans l'heure. »
+Champion | « Le DG est malade, ça va attendre. » | « Qui peut signer en son absence, et sur quel montant ? »
+Directeur commercial | « J'ai besoin d'un dernier rendez-vous avec mon équipe. » | « Que doit-il en sortir, et quand l'organisez-vous ? »
+DAF | « Je signe, mais je veux une remise de dernière minute. » | « Elle n'était pas prévue. Qu'est-ce qui vous la fait demander maintenant ? »
+DG | « On attend le budget de l'an prochain. » | « Quand est-il voté, et qu'est-ce que notre ligne doit montrer ? »
+Champion | « On a eu un imprévu, on décale d'un mois. » | « Lequel ? Voyons ensemble s'il change le projet ou seulement la date. »
+Directeur commercial | « Votre contrat est trop compliqué. » | « Quelle clause vous pose problème ? Relisons-la ensemble. »
+DAF | « Je veux un essai de 30 jours avant de signer. » | « Qu'est-ce qui, au bout de 30 jours, déclenche la signature ? »
+DG | « Je vous fais confiance, on signe la semaine prochaine. » | « Merci. Mettons la date dans l'agenda maintenant. »
+Directeur commercial | « Le projet est validé, mais il faut une ligne budgétaire. » | « Qui la crée, et pour quand ? »
+Responsable achats | « Votre fiche fournisseur n'est pas complète. » | « Qu'est-ce qui manque ? Je la complète aujourd'hui. »
+Champion | « Mon chef veut qu'on attende la fin de l'audit. » | « Quand se termine l'audit, et qu'est-ce qu'il peut changer au projet ? »
+Directeur commercial | Il dit « Oui » mais ne propose aucune date. | « Super. Quelle est la date de démarrage idéale pour vous ? »
+DAF | « Le DG veut relire le contrat lui-même. » | « Parfait. Puis-je être présent pour répondre à ses questions ? »
+DG | « On signe si vous démarrez demain. » | « On peut démarrer demain. Qui sera disponible chez vous ? »
+Directeur commercial | « On veut d'abord former l'équipe. » | « Avec notre outil ou sans ? Commençons ensemble, c'est compris. »
+Champion | « Le contrat est signé, mais pas encore retourné. » | « Pouvez-vous me l'envoyer en photo aujourd'hui ? »
+DAF | « J'ai un doute de dernière minute. » | « Lequel ? Prenons-le maintenant. »
+Directeur commercial | « On veut ajouter une filiale au contrat. » | « Bonne nouvelle. Qui, dans cette filiale, doit valider ? »
+DG | « Votre concurrent vient de nous rappeler. » | « Qu'est-ce qu'il vous propose qui vous fait hésiter ? »
+Directeur commercial | Le bon de commande revient avec un montant différent. | « Le montant diffère de la proposition. Lequel a été validé chez vous ? »
+Responsable achats | « La signature électronique n'est pas acceptée chez nous. » | « Je vous envoie l'original aujourd'hui. Qui le signe ? »
+Champion | « On attend l'avis du comité d'éthique. » | « Qu'est-ce qu'il examine, et quand se réunit-il ? »
+Directeur commercial | « Mes commerciaux sont trop occupés pour démarrer ce mois-ci. » | « Qu'est-ce qui libérera du temps, et quand ? »
+DAF | « Ce n'est plus la priorité depuis hier. » | « Qu'est-ce qui est devenu prioritaire ? »
+DG | « Je veux d'abord parler à un de vos clients. » | « Avec plaisir. Qu'est-ce que vous voulez lui demander ? »
+Directeur commercial | Juste avant la signature : « Je préférerais un autre interlocuteur chez vous. » | « Bien sûr. Qu'est-ce qui n'a pas fonctionné avec moi ? »
+Champion | « On a perdu le sponsor, il a quitté l'entreprise. » | « Qui reprend ses responsabilités ? Présentons-lui le projet ensemble. »
+DAF | « Il manque le visa du contrôle de gestion. » | « Qui est-ce, et qu'est-ce qu'il vérifie ? »
+Directeur commercial | « On signe, mais pour un an seulement. » | « D'accord. Qu'est-ce qui décidera du renouvellement ? »
+DG | « Je signe ce soir, envoyez tout. » | « Je vous envoie tout dans dix minutes. Je vous appelle à 18 h pour confirmer ? »
+Directeur commercial | « On aimerait commencer avant de signer. » | « Signons une lettre d'intention aujourd'hui pour pouvoir démarrer. »
+Responsable achats | « Votre attestation d'assurance a expiré. » | « Je vous envoie la nouvelle dans l'heure. »
+Champion | « On n'est plus sûrs du nombre de licences. » | « Commençons par le nombre sûr, et ajoutons le reste quand ce sera clair. »
+DAF | « Le DG est d'accord, mais il veut attendre le prochain trimestre. » | « Qu'est-ce que le prochain trimestre apporte de plus ? »
+Directeur commercial | « Je pars en vacances, on verra à mon retour. » | « Qui peut signer en votre absence ? »
+DG | Il propose une signature au restaurant. | « Avec plaisir. J'apporte le contrat, on le signe au café. »
+Directeur commercial | « Le juridique demande de changer la juridiction. » | « Laquelle propose-t-il, et pourquoi ? »
+Champion | « On a un doute sur l'adoption par les équipes. » | « Qu'est-ce qui vous rassurerait : un plan de démarrage écrit ? »
+DAF | « Je signe si vous m'envoyez la facture en janvier. » | « D'accord. Signature aujourd'hui, facture le 2 janvier. »
