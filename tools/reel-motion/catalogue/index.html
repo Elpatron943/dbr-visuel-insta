@@ -42,7 +42,7 @@ header p{color:var(--mute);margin:0;max-width:62ch}
 
 <header class="band"><div class="wrap">
 <h1>Réels DBR</h1>
-<p>Un réel sans personnage par jour, avec ses légendes pour Instagram, TikTok, LinkedIn et X. Rien n'est publié automatiquement. <span class="count" id="count"></span></p>
+<p>Un réel QCM « La question du deal » par jour, avec ses légendes pour Instagram, TikTok, LinkedIn, X et YouTube Shorts. Rien n'est publié automatiquement. <span class="count" id="count"></span></p>
 </div></header>
 <main class="band" style="padding-top:0"><div class="wrap" id="list"><p class="empty">Chargement des réels…</p></div></main>
 
@@ -53,7 +53,7 @@ const fmt=d=>{try{return new Date(d+'T12:00:00').toLocaleDateString('fr-FR',{wee
 const list=document.getElementById('list');
 function card(r,i){
   const tabs=r.captions.map((c,k)=>`<button class="tab" role="tab" aria-selected="${k===0}" data-k="${k}">${esc(c.net)}</button>`).join('');
-  return `<article class="reel" id="r-${esc(r.date)}">
+  return `<article class="reel" id="r-${esc(r.key||r.date)}">
   <div class="phone"><video src="${esc(r.clip)}" poster="${esc(r.thumb)}" controls playsinline preload="${i===0?'metadata':'none'}"></video></div>
   <div class="meta">
    <div class="date">${esc(fmt(r.date))}</div>

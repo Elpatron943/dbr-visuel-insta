@@ -56,3 +56,24 @@ D. Quelle est la prochaine étape datée côté client ?
 Vous répondez quoi ?
 
 DBR Training, gratuit sur l'App Store et Google Play. Vos propres deals : daily-business-review.com
+
+## YouTube Shorts
+
+Titre :
+« Celui-là, je le mets à 90 %. » Tu réponds quoi à ton commercial ? #Shorts
+
+Description :
+Revue du forecast. Ton commercial : « Celui-là, je le mets à 90 %. Il signe avant la fin du mois. » Aucune date de comité. Tu as 7 secondes.
+
+A. Tu l'ajoutes au forecast.
+B. Vous en reparlez en fin de mois.
+C. Tu le baisses d'office à 50 %.
+D. « Quelle est la prochaine étape datée côté client ? »
+
+Réponds en commentaire avant de voir la fin.
+
+Un pourcentage n'est pas une date. Le forecast se lit dans l'agenda du client.
+
+Entraîne-toi avec DBR Training, gratuit sur l'App Store et Google Play. Teste tes propres deals sur daily-business-review.com
+
+#directioncommerciale #forecast #pipeline #managementcommercial #shorts

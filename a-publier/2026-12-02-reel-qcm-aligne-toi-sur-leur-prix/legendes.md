@@ -56,3 +56,24 @@ D. À prix égal, qui choisiriez-vous, et pourquoi ?
 Vous répondez quoi ?
 
 DBR Training, gratuit sur l'App Store et Google Play. Vos propres deals : daily-business-review.com
+
+## YouTube Shorts
+
+Titre :
+« Alignez-vous sur leur prix, et je signe. » Tu réponds quoi ? #Shorts
+
+Description :
+Le client te met le prix du concurrent sous le nez. Tu as 7 secondes.
+
+A. Tu t'alignes.
+B. Tu en parles à ta direction.
+C. Ton prix est ferme.
+D. « À prix égal, qui choisiriez-vous, et pourquoi ? »
+
+Réponds en commentaire avant de voir la fin.
+
+Baisser sans savoir, c'est offrir de la marge à l'aveugle. La bonne question fait dire au client ce qu'il valorise vraiment.
+
+Entraîne-toi avec DBR Training, gratuit sur l'App Store et Google Play. Teste tes propres deals sur daily-business-review.com
+
+#vente #venteb2b #négociation #commercial #shorts

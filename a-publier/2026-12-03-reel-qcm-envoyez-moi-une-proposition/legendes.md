@@ -56,3 +56,24 @@ D. Je vous laisse réfléchir.
 Vous répondez quoi ?
 
 DBR Training, gratuit sur l'App Store et Google Play. Vos propres deals : daily-business-review.com
+
+## YouTube Shorts
+
+Titre :
+« Envoyez-moi une proposition, je regarde. » Tu réponds quoi ? #Shorts
+
+Description :
+Fin de démo. Le DG te dit : « Envoyez-moi une proposition, je regarde. » Tu as 7 secondes.
+
+A. Tu l'envoies ce soir.
+B. « Volontiers. Pour qu'elle vous serve, qui d'autre la lira ? »
+C. Tu pousses pour signer maintenant.
+D. Tu le laisses réfléchir.
+
+Réponds en commentaire avant de voir la fin.
+
+Une proposition envoyée sans savoir qui la lira finit dans un tiroir. La bonne question te dit qui décide et à qui ton document doit parler.
+
+Entraîne-toi avec DBR Training, gratuit sur l'App Store et Google Play. Teste tes propres deals sur daily-business-review.com
+
+#vente #venteb2b #propositioncommerciale #closing #shorts

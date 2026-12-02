@@ -9,7 +9,7 @@ import glob, json, os, re, shutil
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "..", ".."))
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "out")
 RAW = "https://raw.githubusercontent.com/elpatron943/dbr-visuel-insta/" + os.environ.get("REEL_BRANCH", "claude/project-thread-rhijjt") + "/"
-NETS = ["Instagram", "TikTok", "LinkedIn", "X"]
+NETS = ["Instagram", "TikTok", "LinkedIn", "X", "YouTube Shorts"]
 
 os.makedirs(os.path.join(OUT, "media"), exist_ok=True)
 reels = []

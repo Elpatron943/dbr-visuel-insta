@@ -56,3 +56,24 @@ D. Nos conditions sont les mêmes pour tous.
 Vous répondez quoi ?
 
 DBR Training, gratuit sur l'App Store et Google Play. Vos propres deals : daily-business-review.com
+
+## YouTube Shorts
+
+Titre :
+« Un geste sur les délais de paiement, et on avance. » Tu réponds quoi ? #Shorts
+
+Description :
+Le DAF : « Un geste sur les délais de paiement, à 60 jours, et on avance. » Tu as 7 secondes.
+
+A. « Et de votre côté, que pourriez-vous faire en échange ? »
+B. Tu vérifies avec ta compta.
+C. Tu accordes les 60 jours.
+D. Tes conditions sont les mêmes pour tous.
+
+Réponds en commentaire avant de voir la fin.
+
+Une concession donnée sans rien en retour en appelle une autre. En négociation, rien ne se donne, tout s'échange.
+
+Entraîne-toi avec DBR Training, gratuit sur l'App Store et Google Play. Teste tes propres deals sur daily-business-review.com
+
+#vente #venteb2b #négociation #achats #shorts

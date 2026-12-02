@@ -56,3 +56,24 @@ D. Le reporting seul ne suffira pas.
 Vous répondez quoi ?
 
 DBR Training, gratuit sur l'App Store et Google Play. Vos propres deals : daily-business-review.com
+
+## YouTube Shorts
+
+Titre :
+« Il nous faut juste un module de reporting. » Tu réponds quoi ? #Shorts
+
+Description :
+Premier rendez-vous. Le directeur commercial : « Il nous faut juste un module de reporting, rien de plus. » Tu as 7 secondes.
+
+A. Tu as exactement ce module.
+B. Tu envoies la fiche du module.
+C. « Qu'est-ce qui vous fait dire que c'est le reporting qui manque ? »
+D. Tu expliques qu'il lui faut tout.
+
+Réponds en commentaire avant de voir la fin.
+
+Le client arrive souvent avec sa solution, rarement avec son problème. Trouve le problème, la bonne solution suivra.
+
+Entraîne-toi avec DBR Training, gratuit sur l'App Store et Google Play. Teste tes propres deals sur daily-business-review.com
+
+#vente #venteb2b #découverte #commercial #shorts

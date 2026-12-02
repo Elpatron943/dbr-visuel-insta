@@ -56,3 +56,24 @@ D. Je vous rappelle la semaine prochaine.
 Vous répondez quoi ?
 
 DBR Training, gratuit sur l'App Store et Google Play. Vos propres deals : daily-business-review.com
+
+## YouTube Shorts
+
+Titre :
+« Envoyez-moi une plaquette par mail. » Tu réponds quoi ? #Shorts
+
+Description :
+Appel à froid. Le prospect : « Envoyez-moi une plaquette par mail, je regarderai. » Tu as 7 secondes.
+
+A. Tu l'envoies tout de suite.
+B. « Je vous l'envoie. Pour bien la choisir, comment gérez-vous ça aujourd'hui ? »
+C. Tu demandes plutôt dix minutes.
+D. Tu proposes de rappeler la semaine prochaine.
+
+Réponds en commentaire avant de voir la fin.
+
+« Envoyez-moi une plaquette » n'est pas un non, c'est une sortie polie. Dis oui, et gagne le droit de poser une question.
+
+Entraîne-toi avec DBR Training, gratuit sur l'App Store et Google Play. Teste tes propres deals sur daily-business-review.com
+
+#prospection #appelafroid #venteb2b #coldcall #shorts
