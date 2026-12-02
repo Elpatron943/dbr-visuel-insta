@@ -1,0 +1,162 @@
+{
+ "kicker": "LA QUESTION DU DEAL",
+ "stake": "120 000 €",
+ "seed": 7,
+ "voices": {
+  "sarah": {
+   "name": "fr-CH-ArianeNeural",
+   "rate": "-4%"
+  },
+  "client": {
+   "name": "fr-FR-HenriNeural",
+   "rate": "-6%"
+  }
+ },
+ "question": "Que doit répondre Sarah ?",
+ "answers": [
+  "« D'accord, je m'aligne sur leur prix. »",
+  "« Je dois en parler à ma direction. »",
+  "« Notre prix est ferme, à prendre ou à laisser. »",
+  "« À prix égal, qui choisiriez-vous, et pourquoi ? »"
+ ],
+ "correct": 3,
+ "scenes": [
+  {
+   "type": "title",
+   "lines": [
+    "La question",
+    "du deal"
+   ],
+   "sub": "Un rendez-vous client. Quatre réponses. Une seule fait signer.",
+   "duration": 2.6
+  },
+  {
+   "type": "text",
+   "duration": 2.8,
+   "items": [
+    {
+     "text": "Sarah, commerciale.",
+     "size": 64
+    },
+    {
+     "text": "Dernier rendez-vous avant la signature.",
+     "size": 50,
+     "heavy": false,
+     "color": "grey"
+    },
+    {
+     "text": "120 000 € sur la table.",
+     "size": 64,
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "type": "line",
+   "speaker": {
+    "initial": "C",
+    "name": "Le client",
+    "role": "Directeur des achats",
+    "voice": "client",
+    "side": "buyer"
+   },
+   "text": "Votre concurrent est vingt pour cent moins cher. Alignez-vous, et je signe aujourd'hui.",
+   "tail": 0.7
+  },
+  {
+   "type": "line",
+   "speaker": {
+    "initial": "S",
+    "name": "Sarah",
+    "role": "dans sa tête",
+    "voice": "sarah",
+    "side": "seller"
+   },
+   "text": "Si je baisse, je perds ma marge. Si je refuse, je perds le contrat.",
+   "tail": 0.6
+  },
+  {
+   "type": "qcm",
+   "appear": 3.0,
+   "timer": 10,
+   "lock": 1.3,
+   "reveal": 2.2,
+   "locked": 3,
+   "prompt": "Ta réponse en commentaire, avant la fin"
+  },
+  {
+   "type": "line",
+   "board": true,
+   "top": 1050,
+   "speaker": {
+    "initial": "S",
+    "name": "Sarah",
+    "role": "",
+    "voice": "sarah",
+    "side": "seller"
+   },
+   "text": "À prix égal, qui choisiriez-vous, et pourquoi ?",
+   "tail": 0.5
+  },
+  {
+   "type": "line",
+   "board": true,
+   "top": 1050,
+   "speaker": {
+    "initial": "C",
+    "name": "Le client",
+    "role": "",
+    "voice": "client",
+    "side": "buyer"
+   },
+   "text": "Vous. Votre équipe a déjà compris notre métier.",
+   "tail": 1.0
+  },
+  {
+   "type": "why",
+   "duration": 5.6,
+   "title": "Pourquoi D",
+   "correct": 3,
+   "items": [
+    [
+     "A",
+     "Tu donnes 24 000 € sans savoir si le prix est le vrai frein."
+    ],
+    [
+     "B",
+     "Tu repousses. Le concurrent, lui, est déjà dans le bureau."
+    ],
+    [
+     "C",
+     "Tu fermes la porte au lieu de comprendre."
+    ],
+    [
+     "D",
+     "Il te donne lui-même ce qu'il valorise. Tu défends ta valeur avec ses mots."
+    ]
+   ]
+  },
+  {
+   "type": "text",
+   "duration": 2.6,
+   "y": 700,
+   "items": [
+    {
+     "text": "Le prix n'était pas",
+     "size": 76
+    },
+    {
+     "text": "le vrai sujet.",
+     "size": 76,
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "type": "end",
+   "duration": 3.0,
+   "text": "Et toi, tu aurais répondu quoi ?",
+   "sub": "A, B, C ou D en commentaire"
+  }
+ ]
+}
