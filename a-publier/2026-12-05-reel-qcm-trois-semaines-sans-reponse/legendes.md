@@ -38,7 +38,7 @@ D. Annoncer que l'offre expire vendredi.
 
 A brade la marge sans savoir pourquoi le client se tait. B ressemble aux trois messages précédents. D crée une urgence que le client sait fausse.
 
-C est franc et respectueux. Elle appelle une réponse : un oui, un non, ou la vraie raison du silence. Dans les trois cas, votre pipeline y gagne.
+C est une question franche et respectueuse. Elle appelle une réponse : un oui, un non, ou la vraie raison du silence. Dans les trois cas, votre pipeline y gagne.
 
 Vous auriez répondu quoi ?
 
