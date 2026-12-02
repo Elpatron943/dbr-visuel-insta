@@ -1,0 +1,84 @@
+<title>Réels DBR</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE work, a delivery desk the founder uses every morning from his phone
+   IDEA the reel itself in its phone frame, with its captions laid next to it like a press kit
+   PICTURE the latest reel playing in a 9:16 frame, large on the first screen
+   COLOUR DBR night ground #0A0A0D, ink #FAFAFA, gold #F5C542 for actions, card #1C1C22
+   TYPE Manrope 800 display + Manrope 400/600 text
+   LAYOUT laptop: video left 320px, captions right; phone: title, video, captions stacked */
+:root{color-scheme:dark;--bg:#0a0a0d;--card:#1c1c22;--line:#2e2e37;--ink:#fafafa;--mute:#a1a1aa;--gold:#f5c542;--on:#0a0a0d}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip;margin:0}
+.band{padding-block:clamp(24px,4vw,52px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1180px;margin:0 auto}
+header h1{font-weight:800;font-size:clamp(32px,5vw,48px);line-height:1.05;letter-spacing:-.02em;margin:0 0 8px}
+header p{color:var(--mute);margin:0;max-width:62ch}
+.count{color:var(--gold);font-weight:600}
+.reel{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(20px,3vw,40px);padding-block:32px;border-top:1px solid var(--line)}
+.reel:first-of-type{border-top:0;padding-top:12px}
+.phone{position:relative;aspect-ratio:9/16;border-radius:22px;overflow:hidden;background:#000;border:6px solid #23232b;box-shadow:0 0 0 1px var(--line)}
+.phone video{width:100%;height:100%;object-fit:cover;display:block}
+.meta h2{font-weight:800;font-size:clamp(22px,2.6vw,30px);line-height:1.15;letter-spacing:-.01em;margin:4px 0 8px}
+.date{color:var(--gold);font-weight:600;font-size:15px}
+.note{color:var(--mute);font-size:15px;margin:0 0 16px;white-space:pre-line}
+.dl{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:20px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:10px;font:600 15px Manrope,sans-serif;text-decoration:none;cursor:pointer;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+.btn.main{background:var(--gold);color:var(--on);border-color:var(--gold)}
+.btn:hover{border-color:var(--gold)}
+.btn:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.tabs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.tab{min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--mute);font:600 14px Manrope,sans-serif;cursor:pointer}
+.tab[aria-selected=true]{background:var(--gold);color:var(--on);border-color:var(--gold)}
+.cap{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 16px 12px}
+.cap pre{margin:0 0 12px;white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.6 Manrope,sans-serif;color:var(--ink)}
+.cap .row{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.len{color:var(--mute);font-size:13px}
+.empty{color:var(--mute);padding:40px 0}
+@media(max-width:640px){.reel{grid-template-columns:minmax(0,1fr)}.phone{max-width:300px;margin:0 auto;width:100%}}
+</style>
+
+<header class="band"><div class="wrap">
+<h1>Réels DBR</h1>
+<p>Un réel sans personnage par jour, avec ses légendes pour Instagram, TikTok, LinkedIn et X. Rien n'est publié automatiquement. <span class="count" id="count"></span></p>
+</div></header>
+<main class="band" style="padding-top:0"><div class="wrap" id="list"><p class="empty">Chargement des réels…</p></div></main>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=d=>{try{return new Date(d+'T12:00:00').toLocaleDateString('fr-FR',{weekday:'long',day:'numeric',month:'long'})}catch(e){return d}};
+const list=document.getElementById('list');
+function card(r,i){
+  const tabs=r.captions.map((c,k)=>`<button class="tab" role="tab" aria-selected="${k===0}" data-k="${k}">${esc(c.net)}</button>`).join('');
+  return `<article class="reel" id="r-${esc(r.date)}">
+  <div class="phone"><video src="${esc(r.clip)}" poster="${esc(r.thumb)}" controls playsinline preload="${i===0?'metadata':'none'}"></video></div>
+  <div class="meta">
+   <div class="date">${esc(fmt(r.date))}</div>
+   <h2>${esc(r.title)}</h2>
+   <p class="note">${esc(r.note)}</p>
+   <div class="dl"><a class="btn main" href="${esc(r.video)}" target="_blank" rel="noopener">Télécharger la vidéo</a><a class="btn" href="${esc(r.cover)}" target="_blank" rel="noopener">Télécharger la couverture</a></div>
+   <div class="tabs" role="tablist">${tabs}</div>
+   <div class="cap"><pre></pre><div class="row"><span class="len"></span><button class="btn main copy">Copier la légende</button></div></div>
+  </div></article>`;
+}
+function wire(el,r){
+  const pre=el.querySelector('pre'),len=el.querySelector('.len'),copy=el.querySelector('.copy');
+  let k=0;
+  const show=()=>{const t=r.captions[k]?r.captions[k].text:'';pre.textContent=t;len.textContent=t.length+' caractères';copy.textContent='Copier la légende';
+    el.querySelectorAll('.tab').forEach(b=>b.setAttribute('aria-selected',String(+b.dataset.k===k)))};
+  el.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>{k=+b.dataset.k;show()}));
+  copy.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(pre.textContent);copy.textContent='Copiée'}catch(e){
+    const s=window.getSelection(),rg=document.createRange();rg.selectNodeContents(pre);s.removeAllRanges();s.addRange(rg);copy.textContent='Texte sélectionné, copiez-le'}});
+  show();
+}
+fetch('reels.json').then(r=>r.json()).then(reels=>{
+  if(!reels.length){list.innerHTML='<p class="empty">Aucun réel pour l\'instant.</p>';return}
+  document.getElementById('count').textContent=reels.length+(reels.length>1?' réels':' réel')+' à ce jour.';
+  list.innerHTML=reels.map(card).join('');
+  list.querySelectorAll('.reel').forEach((el,i)=>wire(el,reels[i]));
+}).catch(()=>{list.innerHTML='<p class="empty">Impossible de charger la liste des réels.</p>'});
+}
+</script>

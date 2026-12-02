@@ -1,2 +1,4 @@
 # Graphe de connaissances du code, construit en local par scripts/graphify.sh
 graphify-out/
+tools/reel-motion/catalogue/out/
+__pycache__/
