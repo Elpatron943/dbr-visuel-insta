@@ -1,0 +1,116 @@
+{
+ "kicker": "LA QUESTION DU DEAL",
+ "stake": "35 000 €",
+ "seed": 16,
+ "voices": {
+  "sarah": {
+   "name": "fr-CH-ArianeNeural",
+   "rate": "-4%",
+   "tempo": 1.08
+  },
+  "client": {
+   "name": "fr-FR-HenriNeural",
+   "rate": "-6%",
+   "tempo": 1.1
+  }
+ },
+ "question": "Que doit répondre Sarah ?",
+ "answers": [
+  "« Parfait, nous avons exactement ce module. »",
+  "« Je vous envoie la fiche du module. »",
+  "« Qu'est-ce qui vous fait dire que c'est le reporting qui manque ? »",
+  "« Le reporting seul ne suffira pas, il vous faut tout. »"
+ ],
+ "correct": 2,
+ "scenes": [
+  {
+   "type": "title",
+   "lines": [
+    "La question",
+    "du deal"
+   ],
+   "sub": "Sarah, commerciale. Premier rendez-vous, 35 000 € en vue.",
+   "duration": 2.2
+  },
+  {
+   "type": "line",
+   "voice_file": "02-client.wav",
+   "offset": 0.25,
+   "tail": 0.35,
+   "speaker": {
+    "initial": "C",
+    "name": "Le client",
+    "role": "Directeur commercial",
+    "voice": "client",
+    "side": "buyer"
+   },
+   "text": "Il nous faut juste un module de reporting, rien de plus."
+  },
+  {
+   "type": "qcm",
+   "appear": 2.0,
+   "step": 0.4,
+   "timer": 7,
+   "lock": 0.7,
+   "reveal": 1.1,
+   "locked": 2,
+   "prompt": "Ta réponse en commentaire"
+  },
+  {
+   "type": "line",
+   "voice_file": "05-sarah.wav",
+   "board": true,
+   "top": 1050,
+   "offset": 0.25,
+   "tail": 0.4,
+   "speaker": {
+    "initial": "S",
+    "name": "Sarah",
+    "role": "",
+    "voice": "sarah",
+    "side": "seller"
+   },
+   "text": "Qu'est-ce qui vous fait dire que c'est le reporting qui manque ?"
+  },
+  {
+   "type": "text",
+   "duration": 2.0,
+   "y": 640,
+   "items": [
+    {
+     "text": "La solution du client",
+     "size": 72
+    },
+    {
+     "text": "cache son problème.",
+     "size": 72,
+     "color": "gold",
+     "gap": 40
+    },
+    {
+     "text": "Trouve le problème, la solution suivra.",
+     "size": 46,
+     "heavy": false,
+     "color": "grey"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "duration": 5.0,
+   "text": "Entraîne-toi sur ces situations",
+   "blocks": [
+    {
+     "title": "DBR Training",
+     "free": "GRATUIT",
+     "sub": "Sur iPhone et Android",
+     "badges": true
+    },
+    {
+     "title": "Tes propres deals",
+     "sub": "Teste-les sur daily-business-review.com"
+    }
+   ]
+  }
+ ]
+}

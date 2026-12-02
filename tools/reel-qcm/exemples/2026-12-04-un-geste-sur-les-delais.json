@@ -1,0 +1,116 @@
+{
+ "kicker": "LA QUESTION DU DEAL",
+ "stake": "80 000 €",
+ "seed": 12,
+ "voices": {
+  "sarah": {
+   "name": "fr-CH-ArianeNeural",
+   "rate": "-4%",
+   "tempo": 1.08
+  },
+  "client": {
+   "name": "fr-FR-HenriNeural",
+   "rate": "-6%",
+   "tempo": 1.1
+  }
+ },
+ "question": "Que doit répondre Sarah ?",
+ "answers": [
+  "« Et de votre côté, que pourriez-vous faire en échange ? »",
+  "« Je vérifie avec notre comptabilité et je reviens vers vous. »",
+  "« Entendu, soixante jours, c'est accordé. »",
+  "« Nos conditions sont les mêmes pour tous nos clients. »"
+ ],
+ "correct": 0,
+ "scenes": [
+  {
+   "type": "title",
+   "lines": [
+    "La question",
+    "du deal"
+   ],
+   "sub": "Sarah, commerciale. Dernière ligne droite, 80 000 € en jeu.",
+   "duration": 2.2
+  },
+  {
+   "type": "line",
+   "voice_file": "02-client.wav",
+   "offset": 0.25,
+   "tail": 0.35,
+   "speaker": {
+    "initial": "C",
+    "name": "Le client",
+    "role": "DAF",
+    "voice": "client",
+    "side": "buyer"
+   },
+   "text": "Un geste sur les délais de paiement, à soixante jours, et on avance."
+  },
+  {
+   "type": "qcm",
+   "appear": 2.0,
+   "step": 0.4,
+   "timer": 7,
+   "lock": 0.7,
+   "reveal": 1.1,
+   "locked": 0,
+   "prompt": "Ta réponse en commentaire"
+  },
+  {
+   "type": "line",
+   "voice_file": "05-sarah.wav",
+   "board": true,
+   "top": 1050,
+   "offset": 0.25,
+   "tail": 0.4,
+   "speaker": {
+    "initial": "S",
+    "name": "Sarah",
+    "role": "",
+    "voice": "sarah",
+    "side": "seller"
+   },
+   "text": "Et de votre côté, que pourriez-vous faire en échange ?"
+  },
+  {
+   "type": "text",
+   "duration": 2.0,
+   "y": 640,
+   "items": [
+    {
+     "text": "Rien ne se donne,",
+     "size": 72
+    },
+    {
+     "text": "tout s'échange.",
+     "size": 72,
+     "color": "gold",
+     "gap": 40
+    },
+    {
+     "text": "Une concession gratuite en appelle une autre.",
+     "size": 46,
+     "heavy": false,
+     "color": "grey"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "duration": 5.0,
+   "text": "Entraîne-toi sur ces situations",
+   "blocks": [
+    {
+     "title": "DBR Training",
+     "free": "GRATUIT",
+     "sub": "Sur iPhone et Android",
+     "badges": true
+    },
+    {
+     "title": "Tes propres deals",
+     "sub": "Teste-les sur daily-business-review.com"
+    }
+   ]
+  }
+ ]
+}

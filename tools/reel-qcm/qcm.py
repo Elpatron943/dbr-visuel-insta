@@ -70,7 +70,16 @@ def fade(c, a, bg=BG):
 
 def wrap(d, text, fnt, width):
     out, cur = [], ""
+    # la ponctuation double (? ! : ; ») reste collée au mot précédent, « au mot suivant
+    words = []
     for w in text.split(" "):
+        if words and w in ("?", "!", ":", ";", "»"):
+            words[-1] += " " + w
+        elif words and words[-1] == "«":
+            words[-1] += " " + w
+        else:
+            words.append(w)
+    for w in words:
         test = (cur + " " + w).strip()
         if d.textlength(test, font=fnt) <= width or not cur:
             cur = test

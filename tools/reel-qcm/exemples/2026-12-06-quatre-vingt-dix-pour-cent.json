@@ -1,0 +1,116 @@
+{
+ "kicker": "LA QUESTION DU DEAL",
+ "stake": "150 000 €",
+ "seed": 14,
+ "voices": {
+  "sarah": {
+   "name": "fr-CH-ArianeNeural",
+   "rate": "-4%",
+   "tempo": 1.08
+  },
+  "client": {
+   "name": "fr-FR-HenriNeural",
+   "rate": "-6%",
+   "tempo": 1.1
+  }
+ },
+ "question": "Que doit répondre Sarah ?",
+ "answers": [
+  "« Très bien, je l'ajoute au forecast. »",
+  "« On en reparle en fin de mois. »",
+  "« Impossible, mets-le à 50 %. »",
+  "« Quelle est la prochaine étape datée côté client ? »"
+ ],
+ "correct": 3,
+ "scenes": [
+  {
+   "type": "title",
+   "lines": [
+    "La question",
+    "du deal"
+   ],
+   "sub": "Sarah, directrice commerciale. Revue du forecast, 150 000 € annoncés.",
+   "duration": 2.2
+  },
+  {
+   "type": "line",
+   "voice_file": "02-client.wav",
+   "offset": 0.25,
+   "tail": 0.35,
+   "speaker": {
+    "initial": "C",
+    "name": "Le commercial",
+    "role": "Commercial de son équipe",
+    "voice": "client",
+    "side": "buyer"
+   },
+   "text": "Celui-là, je le mets à quatre-vingt-dix pour cent. Il signe avant la fin du mois."
+  },
+  {
+   "type": "qcm",
+   "appear": 2.0,
+   "step": 0.4,
+   "timer": 7,
+   "lock": 0.7,
+   "reveal": 1.1,
+   "locked": 3,
+   "prompt": "Ta réponse en commentaire"
+  },
+  {
+   "type": "line",
+   "voice_file": "05-sarah.wav",
+   "board": true,
+   "top": 1050,
+   "offset": 0.25,
+   "tail": 0.4,
+   "speaker": {
+    "initial": "S",
+    "name": "Sarah",
+    "role": "",
+    "voice": "sarah",
+    "side": "seller"
+   },
+   "text": "Quelle est la prochaine étape datée côté client ?"
+  },
+  {
+   "type": "text",
+   "duration": 2.0,
+   "y": 640,
+   "items": [
+    {
+     "text": "Un pourcentage",
+     "size": 72
+    },
+    {
+     "text": "n'est pas une date.",
+     "size": 72,
+     "color": "gold",
+     "gap": 40
+    },
+    {
+     "text": "Le forecast se lit dans l'agenda du client.",
+     "size": 46,
+     "heavy": false,
+     "color": "grey"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "duration": 5.0,
+   "text": "Entraîne-toi sur ces situations",
+   "blocks": [
+    {
+     "title": "DBR Training",
+     "free": "GRATUIT",
+     "sub": "Sur iPhone et Android",
+     "badges": true
+    },
+    {
+     "title": "Tes propres deals",
+     "sub": "Teste-les sur daily-business-review.com"
+    }
+   ]
+  }
+ ]
+}

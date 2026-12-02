@@ -59,6 +59,8 @@ Chaque jour, le commercial repart avec une phrase qu'il peut dire dès son proch
 | mar. 29/12 | Découverte | Deux interlocuteurs se contredisent en réunion. | « Que se passe-t-il si vous ne faites rien ? » |
 | mer. 30/12 | Décideurs | Le DAF veut vous voir seul, sans votre champion. | « Avec plaisir. Je préviens votre collègue pour qu'il ne soit pas surpris ? » |
 
+Les réels du 3/12 au 8/12 sont déjà produits (fil « Préparer les six prochains réels QCM », 2/12) : la tâche quotidienne ne les refait pas, elle les remet seulement si on le lui demande.
+
 Après le 30/12, on écrit les quatre semaines suivantes en relisant le registre, avec les mêmes règles.
 
 ## Le texte
