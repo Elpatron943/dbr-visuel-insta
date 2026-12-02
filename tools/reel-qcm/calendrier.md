@@ -50,28 +50,28 @@
 | jeu. 7/1 | Proposition | DAF | « Votre proposition fait trente pages, je n'ai pas le temps. » | « Voici la page qui compte : le problème, le gain, le prix. » | prévu |
 | ven. 8/1 | Négociation | Directeur commercial | « Si vous baissez, je signe vendredi. » | « Et si on ne baisse pas, qu'est-ce qui vous empêche de signer vendredi ? » | prévu |
 | sam. 9/1 | Closing | DAF | « Le contrat est chez le juridique depuis trois semaines. » | « Qui, au juridique, et qu'est-ce qui le retient ? » | prévu |
-| dim. 10/1 | Pilotage | Commercial | « Je n'ai pas eu le temps de mettre à jour le CRM. » | « Lequel de tes deals a le plus changé cette semaine ? Commençons par lui. » | prévu |
+| dim. 10/1 | Pilotage | Commerciale senior | « Je ne fais pas de prospection, j'ai assez de clients. » | « Combien de tes deals actuels signeront dans les six mois ? » | prévu |
 | lun. 11/1 | Prospection | DAF | « Comment avez-vous eu mon numéro ? » | « Par votre site. Je vous appelle pour une raison précise, je vous la donne en une phrase ? » | prévu |
 | mar. 12/1 | Découverte | DAF | « Notre forecast est faux tous les trimestres. » | « De combien, et dans quel sens ? » | prévu |
 | mer. 13/1 | Décideurs | DAF | « Je ne suis pas concerné par ce projet. » | « Pourtant c'est vous qui validerez la dépense. Qu'avez-vous besoin de voir ? » | prévu |
 | jeu. 14/1 | Proposition | DG | « Vous êtes tous pareils. » | « Qu'est-ce qui compterait le plus pour vous départager ? » | prévu |
 | ven. 15/1 | Négociation | Responsable achats | « Tous nos fournisseurs nous font 10 %. » | « En échange de quoi, chez eux ? » | prévu |
 | sam. 16/1 | Closing | DG | « On signe après les vacances. » | « Qu'est-ce qui se passe le jour du retour, et qui s'en occupe ? » | prévu |
-| dim. 17/1 | Pilotage | Commerciale senior | « Je ne fais pas de prospection, j'ai assez de clients. » | « Combien de tes deals actuels signeront dans les six mois ? » | prévu |
+| dim. 17/1 | Pilotage | Commercial | « Le client m'a dit oui, c'est dans la poche. » | « Qui t'a dit oui, et peut-il signer ? » | prévu |
 | lun. 18/1 | Prospection | DG | « On reçoit dix appels comme le vôtre par jour. » | « Justement. Qu'est-ce qui ferait que le onzième vaille la peine d'être écouté ? » | prévu |
 | mar. 19/1 | Découverte | DG | « Je veux que mes équipes vendent plus. » | « Plus de deals, plus gros, ou plus vite ? » | prévu |
 | mer. 20/1 | Décideurs | Champion | « Le comité de direction se réunit le mois prochain. » | « Qui y présente le projet, et combien de temps a-t-il ? » | prévu |
 | jeu. 21/1 | Proposition | Directeur commercial | En démo : « Ça, on l'a déjà. » | « Alors qu'est-ce qui ne marche pas encore avec ce que vous avez ? » | prévu |
 | ven. 22/1 | Négociation | DG | « Je veux le même prix que votre plus gros client. » | « Il s'est engagé sur trois ans et mille utilisateurs. Vous aussi ? » | prévu |
 | sam. 23/1 | Closing | Champion | « Il faut juste la signature du DG, c'est une formalité. » | « Quand le DG signe-t-il, et qu'est-ce qu'il voudra savoir avant ? » | prévu |
-| dim. 24/1 | Pilotage | Commercial | « Le client m'a dit oui, c'est dans la poche. » | « Qui t'a dit oui, et peut-il signer ? » | prévu |
+| dim. 24/1 | Pilotage | Commercial junior | « Je ne sais pas comment relancer sans être lourd. » | « Quelle information neuve peux-tu lui apporter avec ta relance ? » | prévu |
 | lun. 25/1 | Prospection | Directeur commercial | « Ce n'est pas le bon moment, on est en clôture d'exercice. » | « Je comprends. Quand la clôture est passée, quel sujet revient en premier sur votre bureau ? » | prévu |
 | mar. 26/1 | Découverte | Directeur commercial | « On perd trop de deals en fin de cycle. » | « À quelle étape exactement, et contre qui ? » | prévu |
 | mer. 27/1 | Décideurs | Directeur commercial | « Je dois faire valider par le groupe. » | « Qui, au groupe, et sur quels critères ? » | prévu |
 | jeu. 28/1 | Proposition | DSI | « Votre outil doit s'intégrer à notre CRM maison. » | « Qu'est-ce qui doit remonter, dans quel sens, et à quelle fréquence ? » | prévu |
 | ven. 29/1 | Négociation | DAF | « Supprimez les frais de mise en route. » | « Qu'est-ce qui garantira alors que la mise en route soit réussie ? » | prévu |
 | sam. 30/1 | Closing | Directeur commercial | Il ne répond plus depuis l'envoi du contrat. | « Je pense que quelque chose a changé de votre côté. Dites-moi franchement. » | prévu |
-| dim. 31/1 | Pilotage | Commercial junior | « Je ne sais pas comment relancer sans être lourd. » | « Quelle information neuve peux-tu lui apporter avec ta relance ? » | prévu |
+| dim. 31/1 | Pilotage | Commerciale | « J'ai perdu le deal à cause du prix. » | « Qu'est-ce que le client t'a dit exactement, mot pour mot ? » | prévu |
 
 ## Février 2027
 
@@ -83,28 +83,28 @@
 | jeu. 4/2 | Proposition | Directeur commercial | « Envoyez-nous vos tarifs, on compare. » | « Comparer sur quoi, en dehors du prix ? » | prévu |
 | ven. 5/2 | Négociation | Responsable achats | « C'est mon dernier mot. » | « Je l'entends. Qu'est-ce qui pourrait le faire bouger, de votre côté ? » | prévu |
 | sam. 6/2 | Closing | DAF | « Envoyez le bon de commande, je verrai. » | « Je l'envoie aujourd'hui. Quand le retournez-vous signé ? » | prévu |
-| dim. 7/2 | Pilotage | Commerciale | « J'ai perdu le deal à cause du prix. » | « Qu'est-ce que le client t'a dit exactement, mot pour mot ? » | prévu |
+| dim. 7/2 | Pilotage | Commercial | Son pipeline triple la veille de la revue. | « Lesquels de ces nouveaux deals ont un rendez-vous daté ? » | prévu |
 | lun. 8/2 | Prospection | DSI | « On ne change pas d'outil cette année. » | « Entendu. Qu'est-ce qui vous ferait changer d'avis en cours d'année ? » | prévu |
 | mar. 9/2 | Découverte | DG | « Le problème, ce sont les commerciaux. » | « Lesquels, et qu'est-ce qu'ils font différemment des meilleurs ? » | prévu |
 | mer. 10/2 | Décideurs | Champion | « Les achats vont s'en mêler, mais c'est une formalité. » | « Quand interviennent-ils, et qu'est-ce qu'ils regardent en premier ? » | prévu |
 | jeu. 11/2 | Proposition | DAF | « Votre calcul de gain est trop optimiste. » | « Quel chiffre vous semble faux ? Refaisons-le avec le vôtre. » | prévu |
 | ven. 12/2 | Négociation | Directeur commercial | « On veut payer au mois, sans engagement. » | « Au mois, c'est possible. Quel prix pour un engagement à l'année ? » | prévu |
 | sam. 13/2 | Closing | DG | « On veut encore voir une dernière solution. » | « Qu'est-ce qui vous manque chez nous que vous espérez trouver chez elle ? » | prévu |
-| dim. 14/2 | Pilotage | Commercial | Son pipeline triple la veille de la revue. | « Lesquels de ces nouveaux deals ont un rendez-vous daté ? » | prévu |
+| dim. 14/2 | Pilotage | Commercial | « J'ai besoin d'une remise pour signer ce mois-ci. » | « Qu'est-ce que le client donne en échange ? » | prévu |
 | lun. 15/2 | Prospection | Directeur commercial | Il décroche : « Oui ? » et attend. | Se présenter en une phrase, puis donner la raison de l'appel avant toute question. | prévu |
 | mar. 16/2 | Découverte | Directeur commercial | « On a besoin de plus de leads. » | « Combien de vos leads actuels deviennent des deals ? » | prévu |
 | mer. 17/2 | Décideurs | DSI | « Je bloquerai tout projet qui ne passe pas par mon équipe. » | « Alors passons par votre équipe dès maintenant. Qui dois-je voir ? » | prévu |
 | jeu. 18/2 | Proposition | DG | « J'ai vu une démo bien plus jolie ailleurs. » | « Qu'est-ce qu'elle réglait pour vous, en dehors de l'esthétique ? » | prévu |
 | ven. 19/2 | Négociation | DAF | « On paie à 90 jours, c'est notre règle. » | « D'accord. Pouvons-nous convenir d'un prix ajusté pour ce délai ? » | prévu |
 | sam. 20/2 | Closing | Directeur commercial | « On signe, mais on démarre dans six mois. » | « Qu'est-ce qui doit être prêt dans six mois, et qui le prépare ? » | prévu |
-| dim. 21/2 | Pilotage | Commercial | « J'ai besoin d'une remise pour signer ce mois-ci. » | « Qu'est-ce que le client donne en échange ? » | prévu |
+| dim. 21/2 | Pilotage | Commerciale | « Je n'arrive pas à atteindre le décideur. » | « Qu'est-ce que ton contact gagne à te le présenter ? » | prévu |
 | lun. 22/2 | Prospection | DG | « Vous vendez quoi, exactement ? » | « Rien pour l'instant. Je cherche à savoir si vous avez le problème que nous réglons. » | prévu |
 | mar. 23/2 | Découverte | DAF | « Je veux réduire les coûts. » | « Lesquels, et qui en est responsable ? » | prévu |
 | mer. 24/2 | Décideurs | Directeur commercial | « Mon patron est contre, mais je vais le convaincre. » | « Qu'est-ce qui le fait être contre, d'après vous ? » | prévu |
 | jeu. 25/2 | Proposition | Directeur commercial | En démo, il regarde son téléphone. | « Je m'arrête une seconde : est-ce que ce que je montre vous concerne ? » | prévu |
 | ven. 26/2 | Négociation | Responsable achats | Il se tait après votre prix. | Se taire aussi, et attendre sa réponse. | prévu |
 | sam. 27/2 | Closing | Responsable achats | « Il manque un document de conformité. » | « Lequel ? Je vous l'envoie dans l'heure. » | prévu |
-| dim. 28/2 | Pilotage | Commerciale | « Je n'arrive pas à atteindre le décideur. » | « Qu'est-ce que ton contact gagne à te le présenter ? » | prévu |
+| dim. 28/2 | Pilotage | Commercial | « Mon objectif est irréaliste. » | « Qu'est-ce qui te manque pour l'atteindre, concrètement ? » | prévu |
 
 ## Mars 2027
 
@@ -116,28 +116,28 @@
 | jeu. 4/3 | Proposition | Responsable achats | « Il me faut votre proposition demain. » | « Je l'envoie demain. Qui la lira, et qu'est-ce qu'il cherchera dedans ? » | prévu |
 | ven. 5/3 | Négociation | DG | « On fera de la publicité pour vous en échange d'une remise. » | « Laquelle, concrètement : un témoignage, un cas client, une conférence ? » | prévu |
 | sam. 6/3 | Closing | Champion | « Le DG est malade, ça va attendre. » | « Qui peut signer en son absence, et sur quel montant ? » | prévu |
-| dim. 7/3 | Pilotage | Commercial | « Mon objectif est irréaliste. » | « Qu'est-ce qui te manque pour l'atteindre, concrètement ? » | prévu |
+| dim. 7/3 | Pilotage | Commercial | « Ce client est impossible, il change d'avis tout le temps. » | « Qui d'autre que lui pèse dans la décision ? » | prévu |
 | lun. 8/3 | Prospection | Assistante de direction | « Il est en déplacement toute la semaine. » | « Merci. À quel moment de la journée prend-il ses appels quand il voyage ? » | prévu |
 | mar. 9/3 | Découverte | DSI | « Le besoin vient du métier, pas de moi. » | « Qu'est-ce que le métier vous a dit, avec ses mots ? » | prévu |
 | mer. 10/3 | Décideurs | DG | « Voyez ça avec mon directeur commercial. » | « Avec plaisir. Qu'attendez-vous de lui sur ce sujet ? » | prévu |
 | jeu. 11/3 | Proposition | Directeur commercial | « Votre produit est trop complet pour nous. » | « Qu'est-ce que vous utiliseriez vraiment les trois premiers mois ? » | prévu |
 | ven. 12/3 | Négociation | Responsable achats | « Votre concurrent inclut la formation. » | « Combien d'heures, pour qui, et avec quel résultat attendu ? » | prévu |
 | sam. 13/3 | Closing | Directeur commercial | « J'ai besoin d'un dernier rendez-vous avec mon équipe. » | « Que doit-il en sortir, et quand l'organisez-vous ? » | prévu |
-| dim. 14/3 | Pilotage | Commercial | « Ce client est impossible, il change d'avis tout le temps. » | « Qui d'autre que lui pèse dans la décision ? » | prévu |
+| dim. 14/3 | Pilotage | Commerciale | « J'ai fait vingt rendez-vous ce mois-ci, mais aucun deal. » | « À quelle étape s'arrêtent-ils, ces vingt rendez-vous ? » | prévu |
 | lun. 15/3 | Prospection | Directeur commercial | « On a déjà vu votre concurrent le mois dernier. » | « Et qu'est-ce qui vous a fait ne pas aller plus loin avec lui ? » | prévu |
 | mar. 16/3 | Découverte | Directeur commercial | « On a essayé une formation l'an dernier, ça n'a rien donné. » | « Qu'est-ce qui aurait dû changer, et qu'est-ce qui n'a pas changé ? » | prévu |
 | mer. 17/3 | Décideurs | Champion | « Je pars en congé maternité dans trois semaines. » | « Qui porte le projet pendant votre absence ? Présentons-le ensemble. » | prévu |
 | jeu. 18/3 | Proposition | DG | « Je veux voir vos résultats chez d'autres clients. » | « Quel résultat vous convaincrait, chez quel type de client ? » | prévu |
 | ven. 19/3 | Négociation | DAF | « Bloquez le prix pour cinq ans. » | « Quel engagement prenez-vous sur cinq ans ? » | prévu |
 | sam. 20/3 | Closing | DAF | « Je signe, mais je veux une remise de dernière minute. » | « Elle n'était pas prévue. Qu'est-ce qui vous la fait demander maintenant ? » | prévu |
-| dim. 21/3 | Pilotage | Commerciale | « J'ai fait vingt rendez-vous ce mois-ci, mais aucun deal. » | « À quelle étape s'arrêtent-ils, ces vingt rendez-vous ? » | prévu |
+| dim. 21/3 | Pilotage | Commercial | Il présente un deal de 500 000 € sorti de nulle part. | « Comment est-il arrivé, et qu'est-ce que le client a déjà fait ? » | prévu |
 | lun. 22/3 | Prospection | DAF | « On n'a pas de budget pour ça. » | « Je ne vous demande pas de budget. Ce sujet vous coûte-t-il quelque chose aujourd'hui ? » | prévu |
 | mar. 23/3 | Découverte | DG | « On veut être leader sur notre marché. » | « Qu'est-ce qui vous en sépare aujourd'hui, en chiffres ? » | prévu |
 | mer. 24/3 | Décideurs | Directeur commercial | « Mon N+1 veut voir trois solutions. » | « Qu'est-ce qui le fera choisir entre les trois ? » | prévu |
 | jeu. 25/3 | Proposition | Directeur commercial | « Faites-nous une présentation devant toute l'équipe. » | « Avec plaisir. Qu'est-ce que l'équipe doit penser en sortant ? » | prévu |
 | ven. 26/3 | Négociation | Responsable achats | « Votre prix est 30 % au-dessus de notre budget. » | « Qu'est-ce qu'on retire pour tenir le budget ? » | prévu |
 | sam. 27/3 | Closing | DG | « On attend le budget de l'an prochain. » | « Quand est-il voté, et qu'est-ce que notre ligne doit montrer ? » | prévu |
-| dim. 28/3 | Pilotage | Commercial | Il présente un deal de 500 000 € sorti de nulle part. | « Comment est-il arrivé, et qu'est-ce que le client a déjà fait ? » | prévu |
+| dim. 28/3 | Pilotage | Commercial | « Je suis sûr de signer, pas besoin de revue. » | « Alors elle durera trois minutes. Quelle est la prochaine étape datée ? » | prévu |
 | lun. 29/3 | Prospection | Responsable marketing | Réponse à un message LinkedIn : « Pas intéressée, merci. » | « Merci de votre réponse. Par curiosité, c'est le sujet ou le moment qui ne colle pas ? » | prévu |
 | mar. 30/3 | Découverte | Directeur commercial | « Je veux un tableau de bord. » | « Quelle décision prendrez-vous avec ce tableau de bord ? » | prévu |
 | mer. 31/3 | Décideurs | DAF | « Je veux parler directement à votre direction. » | « Bien sûr. Qu'est-ce que vous voulez entendre d'elle ? » | prévu |
@@ -149,28 +149,28 @@
 | jeu. 1/4 | Proposition | DSI | « Vos données sont hébergées où ? » | « En Europe. Qu'est-ce que votre politique exige d'autre ? » | prévu |
 | ven. 2/4 | Négociation | Directeur commercial | « Mon patron veut un geste symbolique. » | « Lequel, qui ne touche pas au prix ? » | prévu |
 | sam. 3/4 | Closing | Champion | « On a eu un imprévu, on décale d'un mois. » | « Lequel ? Voyons ensemble s'il change le projet ou seulement la date. » | prévu |
-| dim. 4/4 | Pilotage | Commercial | « Je suis sûr de signer, pas besoin de revue. » | « Alors elle durera trois minutes. Quelle est la prochaine étape datée ? » | prévu |
+| dim. 4/4 | Pilotage | Commerciale | « Le marketing ne m'envoie que des mauvais leads. » | « Sur les dix derniers, qu'est-ce qui les rendait mauvais ? » | prévu |
 | lun. 5/4 | Prospection | DG | Rencontré sur un salon : « Passez me voir à l'occasion. » | « Avec plaisir. Je vous propose mardi ou jeudi, qu'est-ce qui vous arrange ? » | prévu |
 | mar. 6/4 | Découverte | Directrice commerciale | « Nos cycles de vente sont trop longs. » | « Combien de temps aujourd'hui, et combien ce serait acceptable ? » | prévu |
 | mer. 7/4 | Décideurs | Champion | « Il y a un nouveau DG, tout est gelé. » | « Quelles sont ses trois priorités ? Voyons si on en fait partie. » | prévu |
 | jeu. 8/4 | Proposition | Directeur commercial | « On aime bien, mais votre concurrent est plus connu. » | « Qu'est-ce que la notoriété vous garantit, pour ce projet ? » | prévu |
 | ven. 9/4 | Négociation | Responsable achats | « Votre proposition expire quand ? » | « Vendredi. Qu'est-ce qui doit se passer chez vous d'ici là ? » | prévu |
 | sam. 10/4 | Closing | Directeur commercial | « Votre contrat est trop compliqué. » | « Quelle clause vous pose problème ? Relisons-la ensemble. » | prévu |
-| dim. 11/4 | Pilotage | Commerciale | « Le marketing ne m'envoie que des mauvais leads. » | « Sur les dix derniers, qu'est-ce qui les rendait mauvais ? » | prévu |
+| dim. 11/4 | Pilotage | Commercial | « Je préfère travailler seul. » | « D'accord. Sur quel deal un deuxième regard t'aurait-il aidé ? » | prévu |
 | lun. 12/4 | Prospection | Directeur commercial | « Qui vous a parlé de moi ? » (recommandation) | Citer la personne et ce qu'elle a dit du problème, pas du produit. | prévu |
 | mar. 13/4 | Découverte | DAF | « On n'a jamais mesuré ça. » | « Alors faisons une estimation ensemble : à la louche, combien ? » | prévu |
 | mer. 14/4 | Décideurs | Directeur commercial | « Le directeur marketing veut aussi donner son avis. » | « Très bien. Qu'est-ce qu'il gagne ou perd avec ce projet ? » | prévu |
 | jeu. 15/4 | Proposition | DAF | « Je veux un engagement de résultat. » | « Sur quel indicateur, et qu'est-ce que vous mettez en place de votre côté ? » | prévu |
 | ven. 16/4 | Négociation | DAF | « On ne paie pas d'avance. » | « D'accord. Quel échéancier vous convient ? » | prévu |
 | sam. 17/4 | Closing | DAF | « Je veux un essai de 30 jours avant de signer. » | « Qu'est-ce qui, au bout de 30 jours, déclenche la signature ? » | prévu |
-| dim. 18/4 | Pilotage | Commercial | « Je préfère travailler seul. » | « D'accord. Sur quel deal un deuxième regard t'aurait-il aidé ? » | prévu |
+| dim. 18/4 | Pilotage | Commercial | « Le client a besoin de plus de temps. » | « Pour faire quoi, et l'a-t-il dit ? » | prévu |
 | lun. 19/4 | Prospection | DRH | « Ce n'est pas moi qui m'occupe de ça. » | « Merci. Qui s'en occupe, et qu'est-ce que je devrais savoir avant de l'appeler ? » | prévu |
 | mar. 20/4 | Découverte | Directeur commercial | « C'est un problème, mais pas une priorité. » | « Qu'est-ce qui passe avant, et pourquoi ? » | prévu |
 | mer. 21/4 | Décideurs | Champion | « Ne contactez personne d'autre, ça m'appartient. » | « D'accord. Comment faisons-nous pour que le projet ne dépende pas que de vous ? » | prévu |
 | jeu. 22/4 | Proposition | Directeur commercial | La démo plante en plein rendez-vous. | « Je vous montre ce qui devait s'afficher, et je vous envoie la vidéo ce soir. » | prévu |
 | ven. 23/4 | Négociation | Responsable achats | « On vous met en concurrence avec quatre autres. » | « Sur quels critères, et avec quelle pondération ? » | prévu |
 | sam. 24/4 | Closing | DG | « Je vous fais confiance, on signe la semaine prochaine. » | « Merci. Mettons la date dans l'agenda maintenant. » | prévu |
-| dim. 25/4 | Pilotage | Commercial | « Le client a besoin de plus de temps. » | « Pour faire quoi, et l'a-t-il dit ? » | prévu |
+| dim. 25/4 | Pilotage | Commerciale | Elle dépasse son objectif, mais avec des remises partout. | « Combien t'ont coûté tes remises ce trimestre ? » | prévu |
 | lun. 26/4 | Prospection | Directeur général adjoint | « Vous avez deux minutes, allez-y. » | Une seule question sur son problème, puis se taire. | prévu |
 | mar. 27/4 | Découverte | DG | « Mon prédécesseur avait lancé ce projet, je ne sais pas où il en est. » | « Qu'est-ce que vous, vous voulez obtenir ? » | prévu |
 | mer. 28/4 | Décideurs | DG | « C'est mon associé qui décide sur ces sujets. » | « Pouvons-nous prévoir un échange à trois ? » | prévu |
@@ -182,35 +182,35 @@
 | Date | Étape | Interlocuteur | Le client dit | Bonne réponse (idée) | Statut |
 |---|---|---|---|---|---|
 | sam. 1/5 | Closing | Directeur commercial | « Le projet est validé, mais il faut une ligne budgétaire. » | « Qui la crée, et pour quand ? » | prévu |
-| dim. 2/5 | Pilotage | Commerciale | Elle dépasse son objectif, mais avec des remises partout. | « Combien t'ont coûté tes remises ce trimestre ? » | prévu |
+| dim. 2/5 | Pilotage | Commercial | « Je ne vois pas l'intérêt de la méthode. » | « Sur quel deal perdu t'aurait-elle évité une surprise ? » | prévu |
 | lun. 3/5 | Prospection | Directeur commercial | « On fait tout en interne. » | « Bien. Qu'est-ce qui prend le plus de temps à votre équipe en interne aujourd'hui ? » | prévu |
 | mar. 4/5 | Découverte | Directeur commercial | « Les nouveaux mettent six mois à être productifs. » | « Combien vous coûtent ces six mois par recrue ? » | prévu |
 | mer. 5/5 | Décideurs | Responsable achats | « Je suis le seul interlocuteur désormais. » | « Entendu. Comment garder le lien avec le métier pour que le besoin reste juste ? » | prévu |
 | jeu. 6/5 | Proposition | Directeur commercial | « Ajoutez cette fonctionnalité et on signe. » | « Qu'est-ce qu'elle vous permettrait de faire que vous ne faites pas aujourd'hui ? » | prévu |
 | ven. 7/5 | Négociation | DG | « Vous avez fait une remise à mon voisin. » | « Je ne parle pas des autres clients. Parlons de ce qui compte pour vous. » | prévu |
 | sam. 8/5 | Closing | Responsable achats | « Votre fiche fournisseur n'est pas complète. » | « Qu'est-ce qui manque ? Je la complète aujourd'hui. » | prévu |
-| dim. 9/5 | Pilotage | Commercial | « Je ne vois pas l'intérêt de la méthode. » | « Sur quel deal perdu t'aurait-elle évité une surprise ? » | prévu |
+| dim. 9/5 | Pilotage | Commercial | « J'ai oublié de rappeler le client. » | « Quand le rappelles-tu, et avec quelle question ? » | prévu |
 | lun. 10/5 | Prospection | Gérant de PME | « Les grosses solutions, c'est pas pour nous. » | « Ça tombe bien. Quelle taille de problème avez-vous, vous ? » | prévu |
 | mar. 11/5 | Découverte | Responsable des ventes | « Je dois en parler à mon équipe avant de vous répondre. » | « Bonne idée. Quelle question leur poserez-vous ? » | prévu |
 | mer. 12/5 | Décideurs | Directeur commercial | « Le DG a un ami qui vend une solution concurrente. » | « Qu'est-ce que le DG attend de ce projet, lui ? » | prévu |
 | jeu. 13/5 | Proposition | Responsable achats | « Remplissez ce questionnaire de 200 questions. » | « Je le remplis. Lesquelles comptent vraiment dans votre choix ? » | prévu |
 | ven. 14/5 | Négociation | Responsable achats | « Renégocions chaque année. » | « Sur quels critères le prix évoluerait-il ? » | prévu |
 | sam. 15/5 | Closing | Champion | « Mon chef veut qu'on attende la fin de l'audit. » | « Quand se termine l'audit, et qu'est-ce qu'il peut changer au projet ? » | prévu |
-| dim. 16/5 | Pilotage | Commercial | « J'ai oublié de rappeler le client. » | « Quand le rappelles-tu, et avec quelle question ? » | prévu |
+| dim. 16/5 | Pilotage | Commerciale | Son deal principal glisse au trimestre suivant. | « Qu'est-ce qui a changé chez le client, et quand l'as-tu su ? » | prévu |
 | lun. 17/5 | Prospection | DSI | « Mettez-vous en relation avec notre intégrateur. » | « Je le ferai. Pour qu'il ait le bon contexte, quel est l'enjeu de votre côté ? » | prévu |
 | mar. 18/5 | Découverte | Directeur commercial | Réponse floue : « Un peu tout, en fait. » | « Si vous ne pouviez régler qu'un seul point, lequel ? » | prévu |
 | mer. 19/5 | Décideurs | Champion | « Le comité veut une présentation de dix minutes. » | « Préparons-la ensemble : quelle est la première question qu'ils poseront ? » | prévu |
 | jeu. 20/5 | Proposition | Directeur commercial | « Votre présentation est trop longue. » | « Vous avez raison. Quelle partie voulez-vous approfondir ? » | prévu |
 | ven. 21/5 | Négociation | DAF | « Divisez la facture en deux exercices. » | « Possible. Qu'est-ce que cela change pour vous ? » | prévu |
 | sam. 22/5 | Closing | Directeur commercial | Il dit « Oui » mais ne propose aucune date. | « Super. Quelle est la date de démarrage idéale pour vous ? » | prévu |
-| dim. 23/5 | Pilotage | Commerciale | Son deal principal glisse au trimestre suivant. | « Qu'est-ce qui a changé chez le client, et quand l'as-tu su ? » | prévu |
+| dim. 23/5 | Pilotage | Commercial | « Je n'ose pas parler de prix. » | « Qu'est-ce qui se passe, d'après toi, si tu en parles au bon moment ? » | prévu |
 | lun. 24/5 | Prospection | Directeur commercial | Il rappelle trois jours après : « Vous m'avez appelé ? » | Redonner la raison en une phrase et proposer un créneau précis. | prévu |
 | mar. 25/5 | Découverte | DAF | « Le problème est connu depuis deux ans. » | « Qu'est-ce qui a empêché de le régler jusqu'ici ? » | prévu |
 | mer. 26/5 | Décideurs | DSI | « Il faut une analyse de sécurité, ça prend trois mois. » | « Lançons-la maintenant. De quoi avez-vous besoin de notre côté ? » | prévu |
 | jeu. 27/5 | Proposition | DAF | « Pourquoi devrions-nous payer pour ça ? » | « Combien vous coûte le problème aujourd'hui, chaque mois ? » | prévu |
 | ven. 28/5 | Négociation | Responsable achats | « Je dois ramener une économie à mon chef. » | « Quelle économie lui ramèneriez-vous avec ce projet, en dehors du prix ? » | prévu |
 | sam. 29/5 | Closing | DAF | « Le DG veut relire le contrat lui-même. » | « Parfait. Puis-je être présent pour répondre à ses questions ? » | prévu |
-| dim. 30/5 | Pilotage | Commercial | « Je n'ose pas parler de prix. » | « Qu'est-ce qui se passe, d'après toi, si tu en parles au bon moment ? » | prévu |
+| dim. 30/5 | Pilotage | Commercial | « J'ai tout envoyé, j'attends la réponse. » | « Qu'est-ce qui est prévu si la réponse n'arrive pas vendredi ? » | prévu |
 | lun. 31/5 | Prospection | DAF | « On vient de signer avec quelqu'un d'autre. » | « Félicitations. Qu'est-ce qui a fait la différence dans votre choix ? » | prévu |
 
 ## Juin 2027
@@ -222,28 +222,28 @@
 | jeu. 3/6 | Proposition | DG | « Je veux voir le produit avant de parler de besoin. » | « Je vous le montre. Quel cas voulez-vous que je prenne ? » | prévu |
 | ven. 4/6 | Négociation | Directeur commercial | « Donnez-moi deux licences gratuites. » | « Pour qui, et pour quoi faire ? » | prévu |
 | sam. 5/6 | Closing | DG | « On signe si vous démarrez demain. » | « On peut démarrer demain. Qui sera disponible chez vous ? » | prévu |
-| dim. 6/6 | Pilotage | Commercial | « J'ai tout envoyé, j'attends la réponse. » | « Qu'est-ce qui est prévu si la réponse n'arrive pas vendredi ? » | prévu |
+| dim. 6/6 | Pilotage | Commerciale | Elle veut garder un deal mort pour ne pas faire baisser son pipeline. | « Qu'est-ce que ce deal t'empêche de voir dans le reste de ton pipeline ? » | prévu |
 | lun. 7/6 | Prospection | Responsable des ventes | « Je ne réponds jamais aux numéros inconnus, vous avez eu de la chance. » | « Alors je vais droit au but : comment gérez-vous ce sujet aujourd'hui ? » | prévu |
 | mar. 8/6 | Découverte | Directeur commercial | « On travaille surtout à la recommandation. » | « Que se passe-t-il quand les recommandations ralentissent ? » | prévu |
 | mer. 9/6 | Décideurs | DAF | « Je signe seulement en fin de trimestre. » | « Quelle date exacte, et qu'est-ce qui doit être prêt avant ? » | prévu |
 | jeu. 10/6 | Proposition | Directeur commercial | « Vous pouvez faire une version personnalisée ? » | « Qu'est-ce qui doit être différent, et pourquoi ? » | prévu |
 | ven. 11/6 | Négociation | Responsable achats | Il demande une remise après avoir validé la proposition. | « Qu'est-ce qui a changé depuis votre accord ? » | prévu |
 | sam. 12/6 | Closing | Directeur commercial | « On veut d'abord former l'équipe. » | « Avec notre outil ou sans ? Commençons ensemble, c'est compris. » | prévu |
-| dim. 13/6 | Pilotage | Commerciale | Elle veut garder un deal mort pour ne pas faire baisser son pipeline. | « Qu'est-ce que ce deal t'empêche de voir dans le reste de ton pipeline ? » | prévu |
+| dim. 13/6 | Pilotage | Commercial | « Le client ne veut pas que je parle à son chef. » | « Qu'est-ce qu'il craint, d'après toi ? » | prévu |
 | lun. 14/6 | Prospection | DG | « Votre mail était trop long, je ne l'ai pas lu. » | « Vous avez raison. En une phrase : est-ce un sujet chez vous en ce moment ? » | prévu |
 | mar. 15/6 | Découverte | Directeur commercial | « On a perdu notre plus gros client. » | « Qu'est-ce qui vous a manqué pour le voir venir ? » | prévu |
 | mer. 16/6 | Décideurs | Champion | « Mon chef est d'accord, il me l'a dit à la machine à café. » | « Super. Pouvons-nous le confirmer avec lui en dix minutes ? » | prévu |
 | jeu. 17/6 | Proposition | DSI | « Il faudrait un environnement de test. » | « Avec quelles données, et qui jugera le test réussi ? » | prévu |
 | ven. 18/6 | Négociation | DAF | « Je veux des pénalités si vous ne tenez pas les délais. » | « Bien. Et quels engagements prenez-vous sur votre part ? » | prévu |
 | sam. 19/6 | Closing | Champion | « Le contrat est signé, mais pas encore retourné. » | « Pouvez-vous me l'envoyer en photo aujourd'hui ? » | prévu |
-| dim. 20/6 | Pilotage | Commercial | « Le client ne veut pas que je parle à son chef. » | « Qu'est-ce qu'il craint, d'après toi ? » | prévu |
+| dim. 20/6 | Pilotage | Commercial | « Mes rendez-vous se passent bien mais rien n'avance. » | « Avec quelle prochaine étape repars-tu de chaque rendez-vous ? » | prévu |
 | lun. 21/6 | Prospection | Directeur commercial | « On est en pleine réorganisation. » | « Justement, qu'est-ce que la réorganisation doit régler ? » | prévu |
 | mar. 22/6 | Découverte | Directeur des opérations | « Les ventes promettent des choses qu'on ne peut pas livrer. » | « Pouvez-vous me donner le dernier exemple ? » | prévu |
 | mer. 23/6 | Décideurs | DG | « Je délègue complètement ce sujet. » | « À qui, et avec quel pouvoir de décision ? » | prévu |
 | jeu. 24/6 | Proposition | Directeur commercial | « Votre interface est en anglais ? » | « Elle est en français. Qu'est-ce qui compte d'autre pour vos équipes ? » | prévu |
 | ven. 25/6 | Négociation | Responsable achats | « Votre prix a augmenté depuis l'an dernier. » | « Oui. Qu'est-ce qui a changé aussi, dans ce que vous obtenez ? » | prévu |
 | sam. 26/6 | Closing | DAF | « J'ai un doute de dernière minute. » | « Lequel ? Prenons-le maintenant. » | prévu |
-| dim. 27/6 | Pilotage | Commercial | « Mes rendez-vous se passent bien mais rien n'avance. » | « Avec quelle prochaine étape repars-tu de chaque rendez-vous ? » | prévu |
+| dim. 27/6 | Pilotage | Commercial | « Je n'ai pas eu le temps de mettre à jour le CRM. » | « Lequel de tes deals a le plus changé cette semaine ? Commençons par lui. » | prévu |
 | lun. 28/6 | Prospection | Office manager | « Laissez vos coordonnées, je transmettrai. » | « Merci. Je préfère le rappeler : quel est le meilleur moment ? » | prévu |
 | mar. 29/6 | Découverte | Directeur commercial | « Mes managers passent leur temps en reporting. » | « Combien d'heures par semaine, et pour qui ? » | prévu |
 | mer. 30/6 | Décideurs | Directeur commercial | Deux directeurs régionaux se disputent le projet. | « Qu'est-ce que chacun veut obtenir ? » | prévu |

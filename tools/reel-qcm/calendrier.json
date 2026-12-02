@@ -306,9 +306,9 @@
  {
   "date": "2027-01-10",
   "etape": "Pilotage",
-  "interlocuteur": "Commercial",
-  "situation": "« Je n'ai pas eu le temps de mettre à jour le CRM. »",
-  "bonne_reponse": "« Lequel de tes deals a le plus changé cette semaine ? Commençons par lui. »",
+  "interlocuteur": "Commerciale senior",
+  "situation": "« Je ne fais pas de prospection, j'ai assez de clients. »",
+  "bonne_reponse": "« Combien de tes deals actuels signeront dans les six mois ? »",
   "statut": "prévu"
  },
  {
@@ -362,9 +362,9 @@
  {
   "date": "2027-01-17",
   "etape": "Pilotage",
-  "interlocuteur": "Commerciale senior",
-  "situation": "« Je ne fais pas de prospection, j'ai assez de clients. »",
-  "bonne_reponse": "« Combien de tes deals actuels signeront dans les six mois ? »",
+  "interlocuteur": "Commercial",
+  "situation": "« Le client m'a dit oui, c'est dans la poche. »",
+  "bonne_reponse": "« Qui t'a dit oui, et peut-il signer ? »",
   "statut": "prévu"
  },
  {
@@ -418,9 +418,9 @@
  {
   "date": "2027-01-24",
   "etape": "Pilotage",
-  "interlocuteur": "Commercial",
-  "situation": "« Le client m'a dit oui, c'est dans la poche. »",
-  "bonne_reponse": "« Qui t'a dit oui, et peut-il signer ? »",
+  "interlocuteur": "Commercial junior",
+  "situation": "« Je ne sais pas comment relancer sans être lourd. »",
+  "bonne_reponse": "« Quelle information neuve peux-tu lui apporter avec ta relance ? »",
   "statut": "prévu"
  },
  {
@@ -474,9 +474,9 @@
  {
   "date": "2027-01-31",
   "etape": "Pilotage",
-  "interlocuteur": "Commercial junior",
-  "situation": "« Je ne sais pas comment relancer sans être lourd. »",
-  "bonne_reponse": "« Quelle information neuve peux-tu lui apporter avec ta relance ? »",
+  "interlocuteur": "Commerciale",
+  "situation": "« J'ai perdu le deal à cause du prix. »",
+  "bonne_reponse": "« Qu'est-ce que le client t'a dit exactement, mot pour mot ? »",
   "statut": "prévu"
  },
  {
@@ -530,9 +530,9 @@
  {
   "date": "2027-02-07",
   "etape": "Pilotage",
-  "interlocuteur": "Commerciale",
-  "situation": "« J'ai perdu le deal à cause du prix. »",
-  "bonne_reponse": "« Qu'est-ce que le client t'a dit exactement, mot pour mot ? »",
+  "interlocuteur": "Commercial",
+  "situation": "Son pipeline triple la veille de la revue.",
+  "bonne_reponse": "« Lesquels de ces nouveaux deals ont un rendez-vous daté ? »",
   "statut": "prévu"
  },
  {
@@ -587,8 +587,8 @@
   "date": "2027-02-14",
   "etape": "Pilotage",
   "interlocuteur": "Commercial",
-  "situation": "Son pipeline triple la veille de la revue.",
-  "bonne_reponse": "« Lesquels de ces nouveaux deals ont un rendez-vous daté ? »",
+  "situation": "« J'ai besoin d'une remise pour signer ce mois-ci. »",
+  "bonne_reponse": "« Qu'est-ce que le client donne en échange ? »",
   "statut": "prévu"
  },
  {
@@ -642,9 +642,9 @@
  {
   "date": "2027-02-21",
   "etape": "Pilotage",
-  "interlocuteur": "Commercial",
-  "situation": "« J'ai besoin d'une remise pour signer ce mois-ci. »",
-  "bonne_reponse": "« Qu'est-ce que le client donne en échange ? »",
+  "interlocuteur": "Commerciale",
+  "situation": "« Je n'arrive pas à atteindre le décideur. »",
+  "bonne_reponse": "« Qu'est-ce que ton contact gagne à te le présenter ? »",
   "statut": "prévu"
  },
  {
@@ -698,9 +698,9 @@
  {
   "date": "2027-02-28",
   "etape": "Pilotage",
-  "interlocuteur": "Commerciale",
-  "situation": "« Je n'arrive pas à atteindre le décideur. »",
-  "bonne_reponse": "« Qu'est-ce que ton contact gagne à te le présenter ? »",
+  "interlocuteur": "Commercial",
+  "situation": "« Mon objectif est irréaliste. »",
+  "bonne_reponse": "« Qu'est-ce qui te manque pour l'atteindre, concrètement ? »",
   "statut": "prévu"
  },
  {
@@ -755,8 +755,8 @@
   "date": "2027-03-07",
   "etape": "Pilotage",
   "interlocuteur": "Commercial",
-  "situation": "« Mon objectif est irréaliste. »",
-  "bonne_reponse": "« Qu'est-ce qui te manque pour l'atteindre, concrètement ? »",
+  "situation": "« Ce client est impossible, il change d'avis tout le temps. »",
+  "bonne_reponse": "« Qui d'autre que lui pèse dans la décision ? »",
   "statut": "prévu"
  },
  {
@@ -810,9 +810,9 @@
  {
   "date": "2027-03-14",
   "etape": "Pilotage",
-  "interlocuteur": "Commercial",
-  "situation": "« Ce client est impossible, il change d'avis tout le temps. »",
-  "bonne_reponse": "« Qui d'autre que lui pèse dans la décision ? »",
+  "interlocuteur": "Commerciale",
+  "situation": "« J'ai fait vingt rendez-vous ce mois-ci, mais aucun deal. »",
+  "bonne_reponse": "« À quelle étape s'arrêtent-ils, ces vingt rendez-vous ? »",
   "statut": "prévu"
  },
  {
@@ -866,9 +866,9 @@
  {
   "date": "2027-03-21",
   "etape": "Pilotage",
-  "interlocuteur": "Commerciale",
-  "situation": "« J'ai fait vingt rendez-vous ce mois-ci, mais aucun deal. »",
-  "bonne_reponse": "« À quelle étape s'arrêtent-ils, ces vingt rendez-vous ? »",
+  "interlocuteur": "Commercial",
+  "situation": "Il présente un deal de 500 000 € sorti de nulle part.",
+  "bonne_reponse": "« Comment est-il arrivé, et qu'est-ce que le client a déjà fait ? »",
   "statut": "prévu"
  },
  {
@@ -923,8 +923,8 @@
   "date": "2027-03-28",
   "etape": "Pilotage",
   "interlocuteur": "Commercial",
-  "situation": "Il présente un deal de 500 000 € sorti de nulle part.",
-  "bonne_reponse": "« Comment est-il arrivé, et qu'est-ce que le client a déjà fait ? »",
+  "situation": "« Je suis sûr de signer, pas besoin de revue. »",
+  "bonne_reponse": "« Alors elle durera trois minutes. Quelle est la prochaine étape datée ? »",
   "statut": "prévu"
  },
  {
@@ -978,9 +978,9 @@
  {
   "date": "2027-04-04",
   "etape": "Pilotage",
-  "interlocuteur": "Commercial",
-  "situation": "« Je suis sûr de signer, pas besoin de revue. »",
-  "bonne_reponse": "« Alors elle durera trois minutes. Quelle est la prochaine étape datée ? »",
+  "interlocuteur": "Commerciale",
+  "situation": "« Le marketing ne m'envoie que des mauvais leads. »",
+  "bonne_reponse": "« Sur les dix derniers, qu'est-ce qui les rendait mauvais ? »",
   "statut": "prévu"
  },
  {
@@ -1034,9 +1034,9 @@
  {
   "date": "2027-04-11",
   "etape": "Pilotage",
-  "interlocuteur": "Commerciale",
-  "situation": "« Le marketing ne m'envoie que des mauvais leads. »",
-  "bonne_reponse": "« Sur les dix derniers, qu'est-ce qui les rendait mauvais ? »",
+  "interlocuteur": "Commercial",
+  "situation": "« Je préfère travailler seul. »",
+  "bonne_reponse": "« D'accord. Sur quel deal un deuxième regard t'aurait-il aidé ? »",
   "statut": "prévu"
  },
  {
@@ -1091,8 +1091,8 @@
   "date": "2027-04-18",
   "etape": "Pilotage",
   "interlocuteur": "Commercial",
-  "situation": "« Je préfère travailler seul. »",
-  "bonne_reponse": "« D'accord. Sur quel deal un deuxième regard t'aurait-il aidé ? »",
+  "situation": "« Le client a besoin de plus de temps. »",
+  "bonne_reponse": "« Pour faire quoi, et l'a-t-il dit ? »",
   "statut": "prévu"
  },
  {
@@ -1146,9 +1146,9 @@
  {
   "date": "2027-04-25",
   "etape": "Pilotage",
-  "interlocuteur": "Commercial",
-  "situation": "« Le client a besoin de plus de temps. »",
-  "bonne_reponse": "« Pour faire quoi, et l'a-t-il dit ? »",
+  "interlocuteur": "Commerciale",
+  "situation": "Elle dépasse son objectif, mais avec des remises partout.",
+  "bonne_reponse": "« Combien t'ont coûté tes remises ce trimestre ? »",
   "statut": "prévu"
  },
  {
@@ -1202,9 +1202,9 @@
  {
   "date": "2027-05-02",
   "etape": "Pilotage",
-  "interlocuteur": "Commerciale",
-  "situation": "Elle dépasse son objectif, mais avec des remises partout.",
-  "bonne_reponse": "« Combien t'ont coûté tes remises ce trimestre ? »",
+  "interlocuteur": "Commercial",
+  "situation": "« Je ne vois pas l'intérêt de la méthode. »",
+  "bonne_reponse": "« Sur quel deal perdu t'aurait-elle évité une surprise ? »",
   "statut": "prévu"
  },
  {
@@ -1259,8 +1259,8 @@
   "date": "2027-05-09",
   "etape": "Pilotage",
   "interlocuteur": "Commercial",
-  "situation": "« Je ne vois pas l'intérêt de la méthode. »",
-  "bonne_reponse": "« Sur quel deal perdu t'aurait-elle évité une surprise ? »",
+  "situation": "« J'ai oublié de rappeler le client. »",
+  "bonne_reponse": "« Quand le rappelles-tu, et avec quelle question ? »",
   "statut": "prévu"
  },
  {
@@ -1314,9 +1314,9 @@
  {
   "date": "2027-05-16",
   "etape": "Pilotage",
-  "interlocuteur": "Commercial",
-  "situation": "« J'ai oublié de rappeler le client. »",
-  "bonne_reponse": "« Quand le rappelles-tu, et avec quelle question ? »",
+  "interlocuteur": "Commerciale",
+  "situation": "Son deal principal glisse au trimestre suivant.",
+  "bonne_reponse": "« Qu'est-ce qui a changé chez le client, et quand l'as-tu su ? »",
   "statut": "prévu"
  },
  {
@@ -1370,9 +1370,9 @@
  {
   "date": "2027-05-23",
   "etape": "Pilotage",
-  "interlocuteur": "Commerciale",
-  "situation": "Son deal principal glisse au trimestre suivant.",
-  "bonne_reponse": "« Qu'est-ce qui a changé chez le client, et quand l'as-tu su ? »",
+  "interlocuteur": "Commercial",
+  "situation": "« Je n'ose pas parler de prix. »",
+  "bonne_reponse": "« Qu'est-ce qui se passe, d'après toi, si tu en parles au bon moment ? »",
   "statut": "prévu"
  },
  {
@@ -1427,8 +1427,8 @@
   "date": "2027-05-30",
   "etape": "Pilotage",
   "interlocuteur": "Commercial",
-  "situation": "« Je n'ose pas parler de prix. »",
-  "bonne_reponse": "« Qu'est-ce qui se passe, d'après toi, si tu en parles au bon moment ? »",
+  "situation": "« J'ai tout envoyé, j'attends la réponse. »",
+  "bonne_reponse": "« Qu'est-ce qui est prévu si la réponse n'arrive pas vendredi ? »",
   "statut": "prévu"
  },
  {
@@ -1482,9 +1482,9 @@
  {
   "date": "2027-06-06",
   "etape": "Pilotage",
-  "interlocuteur": "Commercial",
-  "situation": "« J'ai tout envoyé, j'attends la réponse. »",
-  "bonne_reponse": "« Qu'est-ce qui est prévu si la réponse n'arrive pas vendredi ? »",
+  "interlocuteur": "Commerciale",
+  "situation": "Elle veut garder un deal mort pour ne pas faire baisser son pipeline.",
+  "bonne_reponse": "« Qu'est-ce que ce deal t'empêche de voir dans le reste de ton pipeline ? »",
   "statut": "prévu"
  },
  {
@@ -1538,9 +1538,9 @@
  {
   "date": "2027-06-13",
   "etape": "Pilotage",
-  "interlocuteur": "Commerciale",
-  "situation": "Elle veut garder un deal mort pour ne pas faire baisser son pipeline.",
-  "bonne_reponse": "« Qu'est-ce que ce deal t'empêche de voir dans le reste de ton pipeline ? »",
+  "interlocuteur": "Commercial",
+  "situation": "« Le client ne veut pas que je parle à son chef. »",
+  "bonne_reponse": "« Qu'est-ce qu'il craint, d'après toi ? »",
   "statut": "prévu"
  },
  {
@@ -1595,8 +1595,8 @@
   "date": "2027-06-20",
   "etape": "Pilotage",
   "interlocuteur": "Commercial",
-  "situation": "« Le client ne veut pas que je parle à son chef. »",
-  "bonne_reponse": "« Qu'est-ce qu'il craint, d'après toi ? »",
+  "situation": "« Mes rendez-vous se passent bien mais rien n'avance. »",
+  "bonne_reponse": "« Avec quelle prochaine étape repars-tu de chaque rendez-vous ? »",
   "statut": "prévu"
  },
  {
@@ -1651,8 +1651,8 @@
   "date": "2027-06-27",
   "etape": "Pilotage",
   "interlocuteur": "Commercial",
-  "situation": "« Mes rendez-vous se passent bien mais rien n'avance. »",
-  "bonne_reponse": "« Avec quelle prochaine étape repars-tu de chaque rendez-vous ? »",
+  "situation": "« Je n'ai pas eu le temps de mettre à jour le CRM. »",
+  "bonne_reponse": "« Lequel de tes deals a le plus changé cette semaine ? Commençons par lui. »",
   "statut": "prévu"
  },
  {

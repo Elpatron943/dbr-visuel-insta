@@ -1,5 +1,4 @@
 Commerciale | « Ce deal est à 50 %, je le sens bien. » | « Qu'est-ce que le client a fait cette semaine qui le prouve ? »
-Commercial | « Je n'ai pas eu le temps de mettre à jour le CRM. » | « Lequel de tes deals a le plus changé cette semaine ? Commençons par lui. »
 Commerciale senior | « Je ne fais pas de prospection, j'ai assez de clients. » | « Combien de tes deals actuels signeront dans les six mois ? »
 Commercial | « Le client m'a dit oui, c'est dans la poche. » | « Qui t'a dit oui, et peut-il signer ? »
 Commercial junior | « Je ne sais pas comment relancer sans être lourd. » | « Quelle information neuve peux-tu lui apporter avec ta relance ? »
@@ -24,6 +23,7 @@ Commercial | « J'ai tout envoyé, j'attends la réponse. » | « Qu'est-ce qui 
 Commerciale | Elle veut garder un deal mort pour ne pas faire baisser son pipeline. | « Qu'est-ce que ce deal t'empêche de voir dans le reste de ton pipeline ? »
 Commercial | « Le client ne veut pas que je parle à son chef. » | « Qu'est-ce qu'il craint, d'après toi ? »
 Commercial | « Mes rendez-vous se passent bien mais rien n'avance. » | « Avec quelle prochaine étape repars-tu de chaque rendez-vous ? »
+Commercial | « Je n'ai pas eu le temps de mettre à jour le CRM. » | « Lequel de tes deals a le plus changé cette semaine ? Commençons par lui. »
 Commerciale | « J'ai trop de deals, je ne peux pas tous les suivre. » | « Lesquels garderais-tu si tu ne devais en garder que dix ? »
 Commercial | Il annonce son forecast le vendredi soir, sans détail. | « Pour chaque deal, qui signe et quand ? »
 Commercial | « Le concurrent a dénigré notre produit. » | « Qu'est-ce que le client t'a demandé ensuite ? »
