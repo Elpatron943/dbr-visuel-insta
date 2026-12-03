@@ -1,0 +1,602 @@
+[
+ {
+  "date_article": "2026-12-04",
+  "date_formats": "2026-12-05",
+  "theme": "Pipeline commercial",
+  "sujet": "Cycle de vente : les étapes et comment le raccourcir",
+  "requete": "cycle de vente",
+  "volume": "320 R, 590 S",
+  "reel": "Oui",
+  "statut": "prévu"
+ },
+ {
+  "date_article": "2026-12-05",
+  "date_formats": "2026-12-06",
+  "theme": "Management commercial",
+  "sujet": "Directeur commercial : le rôle et les missions",
+  "requete": "directeur commercial",
+  "volume": "2 400 S",
+  "reel": "Oui",
+  "statut": "prévu"
+ },
+ {
+  "date_article": "2026-12-06",
+  "date_formats": "2026-12-07",
+  "theme": "Argumentation et objections",
+  "sujet": "Techniques de vente : les méthodes qui marchent en B2B",
+  "requete": "techniques de vente",
+  "volume": "390 à 590 R",
+  "reel": "Oui",
+  "statut": "prévu"
+ },
+ {
+  "date_article": "2026-12-07",
+  "date_formats": "2026-12-08",
+  "theme": "Qualification MEDDIC",
+  "sujet": "MEDDPICC : les deux lettres en plus (paper process, competition)",
+  "requete": "meddpicc",
+  "volume": "720 S",
+  "reel": "Oui",
+  "statut": "prévu"
+ },
+ {
+  "date_article": "2026-12-08",
+  "date_formats": "2026-12-09",
+  "theme": "Tableau de bord et KPI",
+  "sujet": "Exemple de tableau de bord commercial pour un manager",
+  "requete": "exemple de tableau de bord",
+  "volume": "3 603 S",
+  "reel": "Variante : L'erreur à repérer",
+  "statut": "prévu"
+ },
+ {
+  "date_article": "2026-12-09",
+  "date_formats": "2026-12-10",
+  "theme": "Prévision des ventes",
+  "sujet": "Prévision des ventes : les méthodes et un exemple",
+  "requete": "prévision des ventes",
+  "volume": "590 S",
+  "reel": "Variante : Devinez le chiffre",
+  "statut": "prévu"
+ },
+ {
+  "date_article": "2026-12-10",
+  "date_formats": "2026-12-11",
+  "theme": "Pipeline commercial",
+  "sujet": "RevOps : le rôle et ce qu'il change pour les ventes",
+  "requete": "revops",
+  "volume": "590 S",
+  "reel": "Variante : Vrai ou faux",
+  "statut": "prévu"
+ },
+ {
+  "date_article": "2026-12-11",
+  "date_formats": "2026-12-12",
+  "theme": "Méthodes de qualification",
+  "sujet": "Qualifier un lead entrant en 10 minutes",
+  "requete": "qualification lead",
+  "volume": "210 S (améliorer qualification leads)",
+  "reel": "Oui",
+  "statut": "prévu"
+ },
+ {
+  "date_article": "2026-12-12",
+  "date_formats": "2026-12-13",
+  "theme": "Management commercial",
+  "sujet": "Manager commercial : le rôle et la semaine type",
+  "requete": "manager commercial",
+  "volume": "480 R, 680 S",
+  "reel": "Oui",
+  "statut": "prévu"
+ },
+ {
+  "date_article": "2026-12-13",
+  "date_formats": "2026-12-14",
+  "theme": "Argumentation et objections",
+  "sujet": "Négociation commerciale : la préparer et la conduire",
+  "requete": "négociation commerciale",
+  "volume": "260 R",
+  "reel": "Oui",
+  "statut": "prévu"
+ },
+ {
+  "date_article": "2026-12-14",
+  "date_formats": "2026-12-15",
+  "theme": "Pipeline commercial",
+  "sujet": "Pipeline CRM : le lire au-delà des étapes",
+  "requete": "pipeline crm",
+  "volume": "510 S",
+  "reel": "Oui",
+  "statut": "prévu"
+ },
+ {
+  "date_article": "2026-12-15",
+  "date_formats": "2026-12-16",
+  "theme": "Qualification MEDDIC",
+  "sujet": "MEDDICC : la lettre competition",
+  "requete": "meddicc",
+  "volume": "480 S",
+  "reel": "Oui",
+  "statut": "prévu"
+ },
+ {
+  "date_article": "2026-12-16",
+  "date_formats": "2026-12-17",
+  "theme": "Tableau de bord et KPI",
+  "sujet": "Calculer le chiffre d'affaires d'une équipe commerciale",
+  "requete": "comment calculer un chiffre d'affaires",
+  "volume": "1 940 S",
+  "reel": "Variante : Devinez le chiffre",
+  "statut": "prévu"
+ },
+ {
+  "date_article": "2026-12-17",
+  "date_formats": "2026-12-18",
+  "theme": "Management commercial",
+  "sujet": "Coaching commercial : coacher deal par deal",
+  "requete": "coaching commercial",
+  "volume": "210 R, 480 S",
+  "reel": "Oui",
+  "statut": "prévu"
+ },
+ {
+  "date_article": "2026-12-18",
+  "date_formats": "2026-12-19",
+  "theme": "Argumentation et objections",
+  "sujet": "Challenger sale : la méthode et ses limites",
+  "requete": "challenger sale",
+  "volume": "170 S",
+  "reel": "Oui",
+  "statut": "prévu"
+ },
+ {
+  "date_article": "2026-12-19",
+  "date_formats": "2026-12-20",
+  "theme": "Pipeline commercial",
+  "sujet": "Les 7 étapes de la vente",
+  "requete": "7 étapes de la vente",
+  "volume": "390 S",
+  "reel": "Oui",
+  "statut": "prévu"
+ },
+ {
+  "date_article": "2026-12-20",
+  "date_formats": "2026-12-21",
+  "theme": "Prévision des ventes",
+  "sujet": "Couverture du pipeline : le bon ratio",
+  "requete": "couverture du pipeline",
+  "volume": "à mesurer",
+  "reel": "Variante : Devinez le chiffre",
+  "statut": "prévu"
+ },
+ {
+  "date_article": "2026-12-21",
+  "date_formats": "2026-12-22",
+  "theme": "Méthodes de qualification",
+  "sujet": "Méthode BANT : les 4 critères et leurs limites",
+  "requete": "méthode bant",
+  "volume": "170 S",
+  "reel": "Oui",
+  "statut": "prévu"
+ },
+ {
+  "date_article": "2026-12-22",
+  "date_formats": "2026-12-23",
+  "theme": "Qualification MEDDIC",
+  "sujet": "Méthode MEDDIC : les 6 questions à poser en rendez-vous",
+  "requete": "méthode meddic",
+  "volume": "260 R",
+  "reel": "Oui",
+  "statut": "prévu"
+ },
+ {
+  "date_article": "2026-12-23",
+  "date_formats": "2026-12-24",
+  "theme": "Pipeline commercial",
+  "sujet": "Funnel de vente : les étapes et les taux",
+  "requete": "funnel de vente",
+  "volume": "390 S",
+  "reel": "Variante : L'erreur à repérer",
+  "statut": "prévu"
+ },
+ {
+  "date_article": "2026-12-24",
+  "date_formats": "2026-12-25",
+  "theme": "Management commercial",
+  "sujet": "Management commercial : les rituels d'équipe",
+  "requete": "management commercial",
+  "volume": "170 R",
+  "reel": "Oui",
+  "statut": "prévu"
+ },
+ {
+  "date_article": "2026-12-25",
+  "date_formats": "2026-12-26",
+  "theme": "Argumentation et objections",
+  "sujet": "Reformulation commerciale : la technique et des exemples",
+  "requete": "reformulation commerciale",
+  "volume": "à mesurer",
+  "reel": "Oui",
+  "statut": "prévu"
+ },
+ {
+  "date_article": "2026-12-26",
+  "date_formats": "2026-12-27",
+  "theme": "Tableau de bord et KPI",
+  "sujet": "KPI commercial : exemples par métier (terrain, sédentaire, manager)",
+  "requete": "kpi commercial exemple",
+  "volume": "10 à 110 R",
+  "reel": "Variante : Devinez le chiffre",
+  "statut": "prévu"
+ },
+ {
+  "date_article": "2026-12-27",
+  "date_formats": "2026-12-28",
+  "theme": "Pipeline commercial",
+  "sujet": "Sales ops : missions et outils",
+  "requete": "sales ops",
+  "volume": "320 S",
+  "reel": "Variante : Vrai ou faux",
+  "statut": "prévu"
+ },
+ {
+  "date_article": "2026-12-28",
+  "date_formats": "2026-12-29",
+  "theme": "Management commercial",
+  "sujet": "Entretien annuel d'un commercial : la grille",
+  "requete": "entretien commercial",
+  "volume": "à mesurer",
+  "reel": "Oui",
+  "statut": "prévu"
+ },
+ {
+  "date_article": "2026-12-29",
+  "date_formats": "2026-12-30",
+  "theme": "Qualification MEDDIC",
+  "sujet": "MEDDIC sales : les erreurs fréquentes",
+  "requete": "meddic sales",
+  "volume": "170 R",
+  "reel": "Oui",
+  "statut": "prévu"
+ },
+ {
+  "date_article": "2026-12-30",
+  "date_formats": "2026-12-31",
+  "theme": "Argumentation et objections",
+  "sujet": "Closing commercial : les techniques pour conclure",
+  "requete": "closing commercial (closing 3 600 S, polysémique)",
+  "volume": "à mesurer",
+  "reel": "Oui",
+  "statut": "prévu"
+ },
+ {
+  "date_article": "2026-12-31",
+  "date_formats": "2027-01-01",
+  "theme": "Pipeline commercial",
+  "sujet": "Processus de vente B2B : le formaliser",
+  "requete": "processus de vente",
+  "volume": "260 S",
+  "reel": "Variante : L'erreur à repérer",
+  "statut": "prévu"
+ },
+ {
+  "date_article": "2027-01-01",
+  "date_formats": "2027-01-02",
+  "theme": "Prévision des ventes",
+  "sujet": "Forecast commercial : la revue deal par deal",
+  "requete": "forecast commercial",
+  "volume": "à mesurer",
+  "reel": "Oui",
+  "statut": "prévu"
+ },
+ {
+  "date_article": "2027-01-02",
+  "date_formats": "2027-01-03",
+  "theme": "Tableau de bord et KPI",
+  "sujet": "Taux de transformation commercial : le calculer et le lire",
+  "requete": "taux de transformation commercial",
+  "volume": "à mesurer",
+  "reel": "Variante : Devinez le chiffre",
+  "statut": "prévu"
+ },
+ {
+  "date_article": "2027-01-03",
+  "date_formats": "2027-01-04",
+  "theme": "Management commercial",
+  "sujet": "Manager commercial : salaire et évolution",
+  "requete": "manager commercial salaire",
+  "volume": "110 R",
+  "reel": "Variante : Vrai ou faux",
+  "statut": "prévu"
+ },
+ {
+  "date_article": "2027-01-04",
+  "date_formats": "2027-01-05",
+  "theme": "Méthodes de qualification",
+  "sujet": "BANT : exemple de questions par critère",
+  "requete": "bant questions",
+  "volume": "à mesurer",
+  "reel": "Oui",
+  "statut": "prévu"
+ },
+ {
+  "date_article": "2027-01-05",
+  "date_formats": "2027-01-06",
+  "theme": "Pipeline commercial",
+  "sujet": "Vente B2B : définition et différences avec le B2C",
+  "requete": "vente b2b",
+  "volume": "210 R",
+  "reel": "Variante : Vrai ou faux",
+  "statut": "prévu"
+ },
+ {
+  "date_article": "2027-01-06",
+  "date_formats": "2027-01-07",
+  "theme": "Argumentation et objections",
+  "sujet": "Méthode SONCAS seule : les 6 leviers d'achat",
+  "requete": "soncas",
+  "volume": "à mesurer",
+  "reel": "Oui",
+  "statut": "prévu"
+ },
+ {
+  "date_article": "2027-01-07",
+  "date_formats": "2027-01-08",
+  "theme": "Qualification MEDDIC",
+  "sujet": "Value pyramid et MEDDIC",
+  "requete": "value pyramid meddic",
+  "volume": "10 R",
+  "reel": "Variante : Vrai ou faux",
+  "statut": "prévu"
+ },
+ {
+  "date_article": "2027-01-08",
+  "date_formats": "2027-01-09",
+  "theme": "Management commercial",
+  "sujet": "Onboarding d'un commercial : les 90 premiers jours",
+  "requete": "onboarding commercial",
+  "volume": "à mesurer",
+  "reel": "Variante : L'erreur à repérer",
+  "statut": "prévu"
+ },
+ {
+  "date_article": "2027-01-09",
+  "date_formats": "2027-01-10",
+  "theme": "Pipeline commercial",
+  "sujet": "Cycle de vente B2B complexe : ce qui l'allonge",
+  "requete": "cycle de vente b2b",
+  "volume": "40 R",
+  "reel": "Oui",
+  "statut": "prévu"
+ },
+ {
+  "date_article": "2027-01-10",
+  "date_formats": "2027-01-11",
+  "theme": "Tableau de bord et KPI",
+  "sujet": "Panier moyen B2B : le calcul et ce qu'il dit",
+  "requete": "panier moyen b2b",
+  "volume": "à mesurer",
+  "reel": "Variante : Devinez le chiffre",
+  "statut": "prévu"
+ },
+ {
+  "date_article": "2027-01-11",
+  "date_formats": "2027-01-12",
+  "theme": "Argumentation et objections",
+  "sujet": "CAP SONCAS en exemple : un argumentaire complet",
+  "requete": "cap soncas exemple",
+  "volume": "à mesurer",
+  "reel": "Oui",
+  "statut": "prévu"
+ },
+ {
+  "date_article": "2027-01-12",
+  "date_formats": "2027-01-13",
+  "theme": "Pipeline commercial",
+  "sujet": "Cycle de vente court ou long : adapter sa méthode",
+  "requete": "cycle de vente court ou long",
+  "volume": "10 R",
+  "reel": "Oui",
+  "statut": "prévu"
+ },
+ {
+  "date_article": "2027-01-13",
+  "date_formats": "2027-01-14",
+  "theme": "Management commercial",
+  "sujet": "Directeur commercial : fiche de poste",
+  "requete": "fiche de poste directeur commercial",
+  "volume": "90 R",
+  "reel": "Variante : Vrai ou faux",
+  "statut": "prévu"
+ },
+ {
+  "date_article": "2027-01-14",
+  "date_formats": "2027-01-15",
+  "theme": "Qualification MEDDIC",
+  "sujet": "MEDDIC metrics : chiffrer le gain avec le client",
+  "requete": "meddic metrics",
+  "volume": "à mesurer",
+  "reel": "Oui",
+  "statut": "prévu"
+ },
+ {
+  "date_article": "2027-01-15",
+  "date_formats": "2027-01-16",
+  "theme": "Prévision des ventes",
+  "sujet": "Probabilité de closing par étape : pourquoi elle trompe",
+  "requete": "probabilité de closing",
+  "volume": "à mesurer",
+  "reel": "Oui",
+  "statut": "prévu"
+ },
+ {
+  "date_article": "2027-01-16",
+  "date_formats": "2027-01-17",
+  "theme": "Méthodes de qualification",
+  "sujet": "GPCTBA C&I : la méthode HubSpot",
+  "requete": "gpctba",
+  "volume": "à mesurer",
+  "reel": "Oui",
+  "statut": "prévu"
+ },
+ {
+  "date_article": "2027-01-17",
+  "date_formats": "2027-01-18",
+  "theme": "Argumentation et objections",
+  "sujet": "Questions ouvertes et fermées en vente",
+  "requete": "questions ouvertes vente",
+  "volume": "à mesurer",
+  "reel": "Oui",
+  "statut": "prévu"
+ },
+ {
+  "date_article": "2027-01-18",
+  "date_formats": "2027-01-19",
+  "theme": "Pipeline commercial",
+  "sujet": "QBR : préparer la revue trimestrielle d'un client",
+  "requete": "qbr",
+  "volume": "à mesurer",
+  "reel": "Variante : L'erreur à repérer",
+  "statut": "prévu"
+ },
+ {
+  "date_article": "2027-01-19",
+  "date_formats": "2027-01-20",
+  "theme": "Management commercial",
+  "sujet": "Directeur commercial : salaire en France",
+  "requete": "salaire directeur commercial",
+  "volume": "90 R",
+  "reel": "Variante : Vrai ou faux",
+  "statut": "prévu"
+ },
+ {
+  "date_article": "2027-01-20",
+  "date_formats": "2027-01-21",
+  "theme": "Tableau de bord et KPI",
+  "sujet": "Taux de conversion du pipeline par étape",
+  "requete": "taux de conversion pipeline",
+  "volume": "à mesurer",
+  "reel": "Variante : Devinez le chiffre",
+  "statut": "prévu"
+ },
+ {
+  "date_article": "2027-01-21",
+  "date_formats": "2027-01-22",
+  "theme": "Qualification MEDDIC",
+  "sujet": "Identify pain : faire dire la douleur au client",
+  "requete": "meddic identify pain",
+  "volume": "à mesurer",
+  "reel": "Oui",
+  "statut": "prévu"
+ },
+ {
+  "date_article": "2027-01-22",
+  "date_formats": "2027-01-23",
+  "theme": "Pipeline commercial",
+  "sujet": "Plan de compte : le modèle en 6 parties (pilier, angle exemple)",
+  "requete": "plan de compte exemple",
+  "volume": "à mesurer",
+  "reel": "Variante : L'erreur à repérer",
+  "statut": "prévu"
+ },
+ {
+  "date_article": "2027-01-23",
+  "date_formats": "2027-01-24",
+  "theme": "Argumentation et objections",
+  "sujet": "Écoute active en entretien commercial",
+  "requete": "écoute active vente",
+  "volume": "à mesurer",
+  "reel": "Oui",
+  "statut": "prévu"
+ },
+ {
+  "date_article": "2027-01-24",
+  "date_formats": "2027-01-25",
+  "theme": "Management commercial",
+  "sujet": "Recruter un directeur commercial : les critères",
+  "requete": "recruter directeur commercial",
+  "volume": "90 R",
+  "reel": "Variante : Vrai ou faux",
+  "statut": "prévu"
+ },
+ {
+  "date_article": "2027-01-25",
+  "date_formats": "2027-01-26",
+  "theme": "Prévision des ventes",
+  "sujet": "Forecast par zone de risque (Commit, Best case, Pipeline)",
+  "requete": "forecast commit best case",
+  "volume": "à mesurer",
+  "reel": "Oui",
+  "statut": "prévu"
+ },
+ {
+  "date_article": "2027-01-26",
+  "date_formats": "2027-01-27",
+  "theme": "Pipeline commercial",
+  "sujet": "Lead scoring B2B : noter les leads avant de les appeler",
+  "requete": "lead scoring",
+  "volume": "à mesurer",
+  "reel": "Oui",
+  "statut": "prévu"
+ },
+ {
+  "date_article": "2027-01-27",
+  "date_formats": "2027-01-28",
+  "theme": "Méthodes de qualification",
+  "sujet": "SPIN selling : la méthode en 4 questions",
+  "requete": "spin selling",
+  "volume": "à mesurer",
+  "reel": "Oui",
+  "statut": "prévu"
+ },
+ {
+  "date_article": "2027-01-28",
+  "date_formats": "2027-01-29",
+  "theme": "Tableau de bord et KPI",
+  "sujet": "Rapport d'activité commercial : le modèle hebdomadaire",
+  "requete": "rapport d'activité commercial",
+  "volume": "à mesurer",
+  "reel": "Variante : L'erreur à repérer",
+  "statut": "prévu"
+ },
+ {
+  "date_article": "2027-01-29",
+  "date_formats": "2027-01-30",
+  "theme": "Qualification MEDDIC",
+  "sujet": "Paper process : le circuit de signature à qualifier tôt",
+  "requete": "paper process",
+  "volume": "à mesurer",
+  "reel": "Oui",
+  "statut": "prévu"
+ },
+ {
+  "date_article": "2027-01-30",
+  "date_formats": "2027-01-31",
+  "theme": "Management commercial",
+  "sujet": "Plan de rémunération variable des commerciaux",
+  "requete": "rémunération variable commercial",
+  "volume": "à mesurer",
+  "reel": "Variante : Vrai ou faux",
+  "statut": "prévu"
+ },
+ {
+  "date_article": "2027-01-31",
+  "date_formats": "2027-02-01",
+  "theme": "Argumentation et objections",
+  "sujet": "Entretien commercial : la trame d'un premier rendez-vous",
+  "requete": "entretien commercial",
+  "volume": "à mesurer",
+  "reel": "Oui",
+  "statut": "prévu"
+ },
+ {
+  "date_article": "2027-02-01",
+  "date_formats": "2027-02-02",
+  "theme": "Pipeline commercial",
+  "sujet": "Sales enablement : définition et premiers pas",
+  "requete": "sales enablement",
+  "volume": "à mesurer",
+  "reel": "Variante : Vrai ou faux",
+  "statut": "prévu"
+ }
+]
