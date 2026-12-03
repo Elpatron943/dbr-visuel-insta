@@ -6,6 +6,26 @@ Un réel par jour, moins de 30 s. Une commerciale (Sarah, voix Ariane) face à u
 
 Chaque jour, le commercial repart avec une phrase qu'il peut dire dès son prochain rendez-vous. La bonne réponse est toujours une question ou une phrase réutilisable, jamais une astuce de manipulation. La fin explique en une ligne pourquoi elle marche.
 
+## Depuis le 9 décembre 2026 : le réel décline l'article de blog de la veille
+
+Décidé avec Tony le 3 décembre 2026. Cette section passe avant l'étape 1 de la tâche quotidienne et avant le calendrier ci-dessous. Règles complètes : `editorial/REGLES.md`.
+
+1. Lire `editorial/REGLES.md`, `editorial/calendrier-articles.json` et `editorial/registre.json` (même branche).
+2. Trouver l'article publié la veille (heure de Paris) : l'entrée du calendrier dont `date_formats` est la date du jour et `statut` « publié », sinon l'article du blog publié la veille dans Sanity (projet mlmsq89t, dataset production, type blog, lecture seule). Lire l'article sur `https://daily-business-review.com/blog/<slug>`.
+3. Si la colonne `reel` de l'entrée vaut « Oui » (ou si l'article donne une scène de vente) : la situation vient de l'article. C'est toujours une situation commerciale (commerciale face à un client, ou manager face à un commercial). La bonne réponse est le principe de l'article.
+4. Sinon, la variante indiquée, avec la même voix, le même minuteur et la même fin :
+   - « Devinez le chiffre » : un calcul ou un indicateur de l'article, quatre résultats, le bon et comment on l'obtient ;
+   - « Vrai ou faux » : une idée reçue, deux réponses (Vrai, Faux), puis la règle de l'article ;
+   - « L'erreur à repérer » : un tableau, un rapport ou un plan avec une erreur, quatre propositions, la bonne et la correction.
+   Le titre du réel garde « La question du deal » sauf pour une variante, où il prend son nom.
+5. Le carrousel du même jour décline le même article sous l'angle de la méthode : le réel met en scène, il ne reprend pas l'accroche du carrousel.
+6. Légendes : le lien `https://daily-business-review.com/blog/<slug>` en fin de légende LinkedIn et X ; sur Instagram, TikTok et YouTube Shorts, l'adresse écrite en fin de légende (et dans la description des Shorts) avec « lien en bio ».
+7. Anti doublon : lire aussi `editorial/registre.json`. Pas la même situation, ni la même accroche, ni la même bonne réponse à moins de 60 jours. L'interlocuteur change d'un jour à l'autre (DG, DAF, achats, manager, commercial).
+8. Après le commit, ajouter une ligne à `editorial/registre.json` : date, format « réel », sujet, slug de l'article, accroche, situation, bonne réponse, variante, dossier ; en plus de `tools/reel-qcm/registre.json`.
+9. Pas d'article publié la veille : on reprend le calendrier ci-dessous, sans lien d'article.
+
+Les réels du 3 au 8 décembre 2026, déjà produits, ne changent pas.
+
 ## Une étape de vente par jour de la semaine
 
 | Jour | Étape | Ce que le réel apprend |
