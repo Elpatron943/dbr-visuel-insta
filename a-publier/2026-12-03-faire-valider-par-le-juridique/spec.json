@@ -1,0 +1,77 @@
+{
+ "format": "portrait",
+ "kicker": "S1 · ÉP. 6 · JOUR 4 · LA SCÈNE",
+ "slides": [
+  {
+   "layout": "cover",
+   "title": "« Je dois d'abord faire valider par la sécurité et le *juridique*. »",
+   "subtitle": "Scène à deux voix. Le prospect parle. Puis toi."
+  },
+  {
+   "layout": "quote",
+   "kicker": "La scène",
+   "title": "Ton contact est *convaincu*. Puis cette phrase arrive.",
+   "subtitle": "Fin de rendez-vous, deal fictif. Il reste une étape que personne n'avait prévue : la validation de la sécurité et du juridique."
+  },
+  {
+   "layout": "compare",
+   "title": "Une formalité ou un *risque* ?",
+   "a": {
+    "tag": "Tu entends",
+    "title": "Une formalité",
+    "items": [
+     "« Tenez-moi au courant. »",
+     "Tu attends la réponse",
+     "Tu découvres le refus après"
+    ]
+   },
+   "b": {
+    "tag": "Tu vois",
+    "title": "Un risque à traiter",
+    "items": [
+     "Ce qu'ils vérifient",
+     "Qui vérifie",
+     "Ce qui pourrait bloquer"
+    ]
+   }
+  },
+  {
+   "layout": "list",
+   "kicker": "Toi",
+   "title": "Ta réponse, en trois *questions*",
+   "subtitle": "Phrases de la base Skills de l'app DBR.",
+   "items": [
+    {
+     "title": "Le contenu",
+     "text": "« C'est normal. Que doivent-ils vérifier exactement ? »"
+    },
+    {
+     "title": "Les personnes",
+     "text": "« Qui examine le dossier ? Peut-on les rencontrer cette semaine ? »"
+    },
+    {
+     "title": "Le dossier",
+     "text": "« Je vous remets aujourd'hui nos documents de sécurité et notre projet de contrat. »"
+    }
+   ]
+  },
+  {
+   "layout": "quote",
+   "kicker": "Toi, au niveau 5",
+   "title": "« Quel a été leur dernier motif de *refus* sur un fournisseur comme nous ? Réglons-le avant l'examen. »",
+   "subtitle": "Tu traites le refus possible avant le dépôt du dossier, pas après."
+  },
+  {
+   "layout": "quote",
+   "kicker": "Et si c'était autre chose ?",
+   "title": "« Ou cette validation est-elle une façon polie de ne pas *avancer* ? »",
+   "subtitle": "Tu testes la sincérité. Mieux vaut l'apprendre aujourd'hui qu'après le comité."
+  },
+  {
+   "layout": "cta",
+   "title": "Une étape normale. Un point de *rupture* si tu ne l'anticipes pas.",
+   "subtitle": "Les cinq niveaux de réponse sont dans Skills, avec le Training pour t'y exercer.",
+   "button": "Essayer DBR Sales"
+  }
+ ]
+}
