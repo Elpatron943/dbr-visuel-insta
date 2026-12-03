@@ -1,19 +1,49 @@
 {
- "at": "2026-12-01T23:56:04.928Z",
+ "at": "2026-12-03T05:05:40.437Z",
  "account": {
   "username": "aryanadbr",
-  "followers": 551,
-  "following": 1069,
-  "media_count": 22
+  "followers": 550,
+  "following": 1067,
+  "media_count": 24
  },
  "last_7_days": {
-  "reach": 108,
-  "views": 165,
+  "reach": 146,
+  "views": 255,
   "accounts_engaged": 1,
   "total_interactions": 2,
   "follows_and_unfollows": null
  },
  "media": [
+  {
+   "permalink": "https://www.instagram.com/reel/DgcsWDuIhCu/",
+   "type": "REELS",
+   "at": "2026-12-02T13:47:26+0000",
+   "first_line": "Le client te met le prix du concurrent sous le nez. Tu as 7 secondes.",
+   "likes": 0,
+   "comments": 0,
+   "reach": 38,
+   "views": 40,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 9756,
+   "ig_reels_video_view_total_time": 360999
+  },
+  {
+   "permalink": "https://www.instagram.com/reel/DgcFvxLo5y9/",
+   "type": "REELS",
+   "at": "2026-12-02T08:08:40+0000",
+   "first_line": "Le risque que tu ne poses pas, le comité le pose sans toi.",
+   "likes": 0,
+   "comments": 0,
+   "reach": 9,
+   "views": 14,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 2561,
+   "ig_reels_video_view_total_time": 23054
+  },
   {
    "permalink": "https://www.instagram.com/reel/DgaZffKol6B/",
    "type": "REELS",
@@ -21,13 +51,13 @@
    "first_line": "Le client ne défend pas ton calcul. Il défend le sien.",
    "likes": 0,
    "comments": 0,
-   "reach": 6,
-   "views": 7,
+   "reach": 12,
+   "views": 15,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 6362,
-   "ig_reels_video_view_total_time": 44538
+   "ig_reels_avg_watch_time": 4579,
+   "ig_reels_video_view_total_time": 64113
   },
   {
    "permalink": "https://www.instagram.com/reel/DgUVqLMI-Lv/",
