@@ -1,0 +1,24 @@
+{
+ "format": "portrait",
+ "kicker": "S1 · ÉP. 6 · JOUR 5 · TEST 1 OU 2",
+ "slides": [
+  {"layout": "cover", "title": "Deux sponsors avant le comité. Un seul te *rassure* vraiment.", "subtitle": "Le test 1 ou 2. Lis les deux phrases, choisis, puis glisse pour la réponse."},
+  {"layout": "quote", "kicker": "SPONSOR 1", "title": "« Tout le monde est d'accord. Je présente le projet au comité *jeudi*. »", "subtitle": "Deal fictif. Il est confiant, il ne voit aucun obstacle."},
+  {"layout": "quote", "kicker": "SPONSOR 2", "title": "« Le DAF va demander ce qui se passe si le déploiement prend du *retard*. Préparons la réponse. »", "subtitle": "Deal fictif. Il est prudent, il te pose une question gênante."},
+  {"layout": "quote", "kicker": "À TOI", "title": "1 ou 2 : quel deal est le plus *sûr* avant le comité ?", "subtitle": "Réponds en commentaire avant de glisser."},
+  {"layout": "list", "kicker": "LA RÉPONSE", "title": "Le sponsor *2*", "items": [
+    {"title": "Le risque est nommé", "text": "Le retard de déploiement est sur la table, avant la séance."},
+    {"title": "Il sait qui le posera", "text": "Le DAF a un visage et une question précise."},
+    {"title": "Tu peux encore agir", "text": "Vous préparez la réponse ensemble, avant le comité."}
+  ]},
+  {"layout": "compare", "title": "Un oui confiant ou un doute *nommé*",
+   "a": {"tag": "Sponsor 1", "title": "Le oui confiant", "items": ["Aucun risque dit", "Les questions arrivent en séance", "Tu apprends le verdict après"]},
+   "b": {"tag": "Sponsor 2", "title": "Le doute nommé", "items": ["Un risque précis", "Une personne qui le portera", "Une réponse préparée à deux"]}},
+  {"layout": "list", "kicker": "AVEC LE SPONSOR 1", "title": "Trois questions pour faire *parler* le comité", "items": [
+    {"title": "« Qui posera la question la plus difficile ? »", "text": "Tu cherches le contradicteur avant la séance."},
+    {"title": "« Que doit-il entendre pour dire oui ? »", "text": "Tu fais nommer la condition, pas l'adhésion."},
+    {"title": "« Que direz-vous s'il parle de risque ? »", "text": "Tu vérifies que ton sponsor a sa réponse."}
+  ]},
+  {"layout": "cta", "title": "Un doute nommé se *traite*. Un doute caché se paie en comité.", "subtitle": "La réponse de l'énigme de lundi arrive dimanche. Qualifie chaque deal avec DBR Sales, sur daily-business-review.com.", "button": "Essayer DBR Sales"}
+ ]
+}
