@@ -4,7 +4,7 @@ Du 4 décembre 2026 au 1er février 2027 (60 articles). Sujets tirés de la banq
 
 | Article | Thème | Sujet | Requête (volume) | Réel du lendemain |
 |---|---|---|---|---|
-| ven. 4/12 | Pipeline commercial | Cycle de vente : les étapes et comment le raccourcir | cycle de vente (320 R, 590 S) | Oui |
+| ven. 4/12 | Qualification MEDDIC | MEDDIC metrics : chiffrer le gain avec le client (publié : meddic-metrics) | meddic metrics (à mesurer) | Oui |
 | sam. 5/12 | Management commercial | Directeur commercial : le rôle et les missions | directeur commercial (2 400 S) | Oui |
 | dim. 6/12 | Argumentation et objections | Techniques de vente : les méthodes qui marchent en B2B | techniques de vente (390 à 590 R) | Oui |
 | lun. 7/12 | Qualification MEDDIC | MEDDPICC : les deux lettres en plus (paper process, competition) | meddpicc (720 S) | Oui |
@@ -45,7 +45,7 @@ Du 4 décembre 2026 au 1er février 2027 (60 articles). Sujets tirés de la banq
 | lun. 11/1 | Argumentation et objections | CAP SONCAS en exemple : un argumentaire complet | cap soncas exemple (à mesurer) | Oui |
 | mar. 12/1 | Pipeline commercial | Cycle de vente court ou long : adapter sa méthode | cycle de vente court ou long (10 R) | Oui |
 | mer. 13/1 | Management commercial | Directeur commercial : fiche de poste | fiche de poste directeur commercial (90 R) | Vrai ou faux |
-| jeu. 14/1 | Qualification MEDDIC | MEDDIC metrics : chiffrer le gain avec le client | meddic metrics (à mesurer) | Oui |
+| jeu. 14/1 | Pipeline commercial | Cycle de vente : les étapes et comment le raccourcir | cycle de vente (320 R, 590 S) | Oui |
 | ven. 15/1 | Prévision des ventes | Probabilité de closing par étape : pourquoi elle trompe | probabilité de closing (à mesurer) | Oui |
 | sam. 16/1 | Méthodes de qualification | GPCTBA C&I : la méthode HubSpot | gpctba (à mesurer) | Oui |
 | dim. 17/1 | Argumentation et objections | Questions ouvertes et fermées en vente | questions ouvertes vente (à mesurer) | Oui |
