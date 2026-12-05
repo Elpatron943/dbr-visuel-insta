@@ -6,10 +6,11 @@
   "scenes": [
     {
       "type": "hook",
-      "title": "Ce qui fait signer un DAF",
-      "teaser": "?? jours",
-      "teaser_label": "Le chiffre qu'il ne te dira pas",
-      "say": "Ton DAF ne te dira jamais ce chiffre."
+      "title": "Tu veux signer avec un DAF ?",
+      "card": "Ta solution",
+      "punch": "Il s'en fout.",
+      "next": "Voici ce qui l'intéresse",
+      "say": "Tu veux signer avec un DAF ? Il se fout de ta solution. Voici ce qui l'intéresse."
     },
     {
       "type": "kpi",

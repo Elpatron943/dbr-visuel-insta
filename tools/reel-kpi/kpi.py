@@ -74,30 +74,30 @@ def words_in(d, lines, y, fnt, color, lt, start=0.0, per=0.07, lh=None):
 
 
 def s_hook(img, sc, lt, dur):
+    """Accroche provocatrice : la question, la carte « Ta solution » barrée, la relance."""
     d = ImageDraw.Draw(img)
-    ft = font(96)
-    words_in(d, wrap(d, sc["title"], ft, W - 2 * M), 430, ft, GOLD, lt, start=0.0, per=0.06)
-    # carte KPI masquée : la valeur est floutée, elle tremble légèrement
-    a = ease((lt - 0.25) / 0.4)
-    top = 800 + (1 - a) * 50
-    card = Image.new("RGB", (W - 2 * M, 560), BG)
-    cd = ImageDraw.Draw(card)
-    cd.rounded_rectangle((0, 0, W - 2 * M - 1, 559), 10, fill=CARD, outline=EDGE, width=2)
-    cd.rounded_rectangle((60, 70, 380, 120), 25, fill=LINE)
-    cd.rounded_rectangle((60, 150, 620, 185), 17, fill=LINE)
-    fv = font(200)
-    cd.text((60, 220), "58", font=fv, fill=GOLD)
-    cd.text((60 + cd.textlength("58", font=fv) + 24, 330), "jours", font=font(60), fill=WHITE)
-    blur = card.crop((40, 210, 600, 460)).filter(ImageFilter.GaussianBlur(float(28 - 6 * abs(math.sin(lt * 5)))))
-    card.paste(blur, (40, 210))
-    lock = "?"
-    cd = ImageDraw.Draw(card)
-    fq = font(150)
-    cd.text((W - 2 * M - 200, 220), lock, font=fq, fill=GOLD)
-    cd.rounded_rectangle((60, 480, W - 2 * M - 60, 500), 10, fill=LINE)
-    if a > 0:
-        img.paste(Image.blend(Image.new("RGB", card.size, BG), card, a), (M, int(top)))
-    ctext(d, int(top) + 600, sc["teaser_label"], font(40, heavy=False), fade(GREY, ease((lt - 0.8) / 0.4)))
+    ft = font(92)
+    words_in(d, wrap(d, sc["title"], ft, W - 2 * M), 400, ft, WHITE, lt, start=0.0, per=0.06)
+    # carte « Ta solution » qui tombe puis se fait barrer
+    a = ease((lt - 0.3) / 0.35)
+    top = 760 + (1 - a) * -40
+    shake = 10 * math.sin(lt * 60) * clamp(1 - abs(lt - 2.05) / 0.25) if lt > 1.8 else 0
+    x0, x1 = M + 60 + shake, W - M - 60 + shake
+    rrect(d, (x0, top, x1, top + 240), 10, fade(CARD, a), outline=fade(EDGE, a), width=2)
+    fc = font(90)
+    tw = d.textlength(sc["card"], font=fc)
+    d.text(((W - tw) / 2 + shake, top + 62), sc["card"], font=fc, fill=fade(GREY, a))
+    s = ease((lt - 1.8) / 0.3)
+    if s > 0:
+        cx0, cx1 = (W - tw) / 2 - 30 + shake, (W - tw) / 2 - 30 + (tw + 60) * s + shake
+        d.line((cx0, top + 120, cx1, top + 120), fill=RED, width=14)
+    p = ease((lt - 1.95) / 0.25)
+    if p > 0:
+        fp = font(int(110 + 40 * (1 - p)))
+        ctext(d, top + 300, sc["punch"], fp, fade(RED, p))
+    q = ease((lt - 3.2) / 0.35)
+    if q > 0:
+        ctext(d, top + 500, sc["next"], font(62), fade(GOLD, q))
 
 
 def s_kpi(img, sc, lt, dur):
@@ -172,6 +172,27 @@ def s_end(img, sc, lt, dur, ctx):
     ctext(d, 1020, sc["cta"], font(44, heavy=False), fade(GREY, ease((lt - 0.8) / 0.4)))
 
 
+def tighten(x, keep=0.3):
+    """Raccourcit les silences entre phrases (Azure laisse près d'une seconde) pour garder du rythme."""
+    env = np.convolve(np.abs(x), np.ones(441) / 441, mode="same")
+    quiet = env < 0.004
+    out, i, n, k = [], 0, len(x), int(keep * SR)
+    while i < n:
+        if quiet[i]:
+            j = i
+            while j < n and quiet[j]:
+                j += 1
+            out.append(x[i:i + min(j - i, k)])
+            i = j
+        else:
+            j = i
+            while j < n and not quiet[j]:
+                j += 1
+            out.append(x[i:j])
+            i = j
+    return np.concatenate(out)
+
+
 def build(spec, voices_dir):
     os.makedirs(voices_dir, exist_ok=True)
     t, clips = 0.0, []
@@ -179,7 +200,7 @@ def build(spec, voices_dir):
         p = os.path.join(voices_dir, f"{i:02d}.wav")
         if not os.path.exists(p):
             qcm.tts(sc["say"], spec["voice"], p, spec.get("rate", "0%"))
-        x = qcm.read_wav(p)
+        x = tighten(qcm.read_wav(p))
         vd = len(x) / SR
         sc["_start"], sc["_dur"] = t, PAD_IN + vd + (PAD_OUT if i < len(spec["scenes"]) - 1 else 1.6)
         clips.append((t + PAD_IN, x))
