@@ -41,10 +41,12 @@
     },
     {
       "type": "end",
-      "line": "Ses 8 KPI et son tableau de bord",
+      "warn": "Ta solution ne touche aucun de ses KPI ?",
+      "warn2": "Aucune sensibilité.",
+      "line": "Ses priorités 2027 et ses KPI",
       "site": "daily-business-review.com",
       "cta": "Lien en bio",
-      "say": "Ses huit indicateurs sont sur daily business review point com."
+      "say": "Si ta solution ne répond à aucun de ses indicateurs, il n'aura aucune sensibilité. Découvre sous ce lien toutes ses priorités en 2027 et les indicateurs qu'il suit."
     }
   ]
 }

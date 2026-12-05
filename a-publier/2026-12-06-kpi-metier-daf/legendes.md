@@ -1,4 +1,4 @@
-# Un KPI, un métier : le DAF (pilote v3, à valider)
+# Un KPI, un métier : le DAF (pilote v4, à valider)
 
 Article : https://daily-business-review.com/blog/kpi-daf
 
@@ -9,7 +9,7 @@ Son délai d'encaissement client est à 58 jours pour un objectif de 50. Sur 40 
 
 La question à lui poser en rendez-vous : combien de jours d'encaissement mon projet vous ferait-il gagner ?
 
-Ses 8 KPI et son tableau de bord : daily-business-review.com, lien en bio.
+Si ta solution ne répond à aucun de ses KPI, il n'aura aucune sensibilité. Ses priorités 2027 et les KPI qu'il suit : daily-business-review.com, lien en bio.
 
 #vente #venteb2b #DAF #directionfinanciere #KPI #prospection #businessdeveloper #commercial #sales #tresorerie
 
@@ -25,7 +25,7 @@ Dans l'exemple, son délai d'encaissement client est à 58 jours pour un objecti
 
 La question à lui poser en rendez-vous : « Combien de jours d'encaissement mon projet vous ferait-il gagner ? »
 
-Ses 8 KPI, son tableau de bord et ce qu'il achète pour sa direction :
+Si ta solution ne répond à aucun de ses KPI, il n'aura aucune sensibilité. Découvre ses priorités 2027 et les KPI qu'il suit :
 https://daily-business-review.com/blog/kpi-daf
 
 ## X

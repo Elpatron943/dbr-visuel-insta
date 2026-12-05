@@ -28,7 +28,7 @@ GOLD, GOLD2, WHITE, GREY, RED = qcm.GOLD, qcm.GOLD2, qcm.WHITE, qcm.GREY, qcm.RE
 ORANGE = (245, 158, 66)
 M = 80
 font, ease, fade, wrap, ctext, clamp = qcm.font, qcm.ease, qcm.fade, qcm.wrap, qcm.ctext, qcm.clamp
-PAD_IN, PAD_OUT = 0.35, 0.75
+PAD_IN, PAD_OUT = 0.3, 0.45
 
 
 def fr_int(n):
@@ -160,16 +160,31 @@ def s_ask(img, sc, lt, dur):
 def s_end(img, sc, lt, dur, ctx):
     d = ImageDraw.Draw(img)
     a = ease(lt / 0.4)
+    fw = font(64)
+    y = words_in(d, wrap(d, sc["warn"], fw, W - 2 * M), 330, fw, WHITE, lt, start=0.0, per=0.06)
+    r = ease((lt - 2.9) / 0.3)
+    if r > 0:
+        ctext(d, y + 20, sc["warn2"], font(84), fade(RED, r))
+    b = ease((lt - 4.2) / 0.4)
     lb = ctx["logo_big"]
-    if a > 0:
-        img.paste(Image.blend(Image.new("RGB", lb.size, BG), lb, a), ((W - lb.size[0]) // 2, 480))
-    ctext(d, 720, sc["line"], font(60), fade(WHITE, a))
-    b = ease((lt - 0.4) / 0.4)
+    if b > 0:
+        img.paste(Image.blend(Image.new("RGB", lb.size, BG), lb, b), ((W - lb.size[0]) // 2, 760))
+    fl = font(56)
+    yy = 980
+    for ln in wrap(d, sc["line"], fl, W - 2 * M):
+        if b > 0:
+            ctext(d, yy, ln, fl, fade(GOLD, b))
+        yy += 70
+    c = ease((lt - 4.6) / 0.4)
     fs = font(64)
     tw = d.textlength(sc["site"], font=fs)
-    rrect(d, ((W - tw) / 2 - 44, 850, (W + tw) / 2 + 44, 970), 10, fade(GOLD, b))
-    ctext(d, 872, sc["site"], fs, fade(BG, b, GOLD))
-    ctext(d, 1020, sc["cta"], font(44, heavy=False), fade(GREY, ease((lt - 0.8) / 0.4)))
+    yb = yy + 40
+    if c > 0:
+        rrect(d, ((W - tw) / 2 - 44, yb, (W + tw) / 2 + 44, yb + 120), 10, fade(GOLD, c))
+        ctext(d, yb + 22, sc["site"], fs, BG)
+    e = ease((lt - 5.0) / 0.4)
+    if e > 0:
+        ctext(d, yb + 170, sc["cta"], font(44, heavy=False), fade(GREY, e))
 
 
 def tighten(x, keep=0.3):
