@@ -22,7 +22,8 @@ Décidé avec Tony le 3 décembre 2026. Cette section passe avant l'étape 1 de 
 6. Légendes : le lien `https://daily-business-review.com/blog/<slug>` en fin de légende LinkedIn et X ; sur Instagram, TikTok et YouTube Shorts, l'adresse écrite en fin de légende (et dans la description des Shorts) avec « lien en bio ».
 7. Anti doublon : lire aussi `editorial/registre.json`. Pas la même situation, ni la même accroche, ni la même bonne réponse à moins de 60 jours. L'interlocuteur change d'un jour à l'autre (DG, DAF, achats, manager, commercial).
 8. Après le commit, ajouter une ligne à `editorial/registre.json` : date, format « réel », sujet, slug de l'article, accroche, situation, bonne réponse, variante, dossier ; en plus de `tools/reel-qcm/registre.json`.
-9. Pas d'article publié la veille : on reprend le calendrier ci-dessous, sans lien d'article.
+9. Le carrousel du jour ne peut pas écrire dans cette branche : s'il existe un dossier a-publier/<date>-*/ (hors reel-qcm) dans la branche claude/project-thread-ut7eie et que son legendes.md porte une ligne de registre (JSON, format « carrousel »), la recopier dans `editorial/registre.json` si elle n'y est pas déjà, dans le même commit. À faire aussi les jours où le réel est déjà produit.
+10. Pas d'article publié la veille : on reprend le calendrier ci-dessous, sans lien d'article.
 
 Les réels du 3 au 8 décembre 2026, déjà produits, ne changent pas.
 

@@ -7,5 +7,14 @@
     "requete": "meddic metrics",
     "slug": "meddic-metrics",
     "url": "https://daily-business-review.com/blog/meddic-metrics"
+  },
+  {
+    "date": "2026-12-05",
+    "format": "carrousel",
+    "theme": "Qualification MEDDIC",
+    "sujet": "MEDDIC metrics : chiffrer le gain avec le client",
+    "slug": "meddic-metrics",
+    "accroche": "« Ils vont gagner du temps. » Ce n'est pas un Metrics.",
+    "dossier": "a-publier/2026-12-05-ce-nest-pas-un-metrics (branche claude/project-thread-ut7eie)"
   }
 ]
