@@ -1,4 +1,4 @@
-# Un KPI, un métier : le DAF (pilote v4, à valider)
+# Un KPI, un métier : le DAF (pilote v5, à valider)
 
 Article : https://daily-business-review.com/blog/kpi-daf
 

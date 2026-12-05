@@ -157,6 +157,38 @@ def s_ask(img, sc, lt, dur):
     words_in(d, lines, top + 60, fq, WHITE, lt, start=0.5, per=0.09, lh=lh)
 
 
+def s_grid(img, sc, lt, dur):
+    d = ImageDraw.Draw(img)
+    segs = [s - sc["_segs"][0] for s in sc["_segs"]]
+    ctext(d, 330, sc["title"], font(84), fade(WHITE, ease(lt / 0.35)))
+    gw, gh, gap = (W - 2 * M - 30) // 2, 190, 26
+    for k, (name, val, rank) in enumerate(sc["tiles"]):
+        col, row = k % 2, k // 2
+        x0, y0 = M + col * (gw + 30), 480 + row * (gh + gap)
+        a = ease((lt - 0.15 - 0.05 * k) / 0.35)
+        if a <= 0:
+            continue
+        tile = Image.new("RGB", (gw, gh), BG)
+        td = ImageDraw.Draw(tile)
+        shown = rank > 0 and lt >= segs[min(rank - 1, len(segs) - 1)] + (0 if rank == 1 else 0.1)
+        hi = rank > 1 and shown and lt - segs[rank - 1] < 0.6
+        td.rounded_rectangle((0, 0, gw - 1, gh - 1), 10, fill=CARD, outline=GOLD if hi or (shown and rank > 0) else EDGE, width=3 if hi else 2)
+        fn = font(36)
+        lines = wrap(td, name, fn, gw - 50)[:2]
+        for li, ln in enumerate(lines):
+            td.text((26, 22 + li * 42), ln, font=fn, fill=WHITE)
+        td.text((26, gh - 78), val, font=font(50), fill=GOLD)
+        if not shown:
+            tile = tile.filter(ImageFilter.GaussianBlur(16))
+            td = ImageDraw.Draw(tile)
+            fq = font(80)
+            td.text(((gw - td.textlength("?", font=fq)) / 2, (gh - 100) / 2), "?", font=fq, fill=GOLD)
+        img.paste(Image.blend(Image.new("RGB", tile.size, BG), tile, a), (x0, y0))
+    e = ease((lt - segs[-1] - 1.4) / 0.35)
+    if e > 0:
+        ctext(d, 480 + 4 * (gh + gap) + 40, sc["hidden"], font(56), fade(GOLD, e))
+
+
 def s_end(img, sc, lt, dur, ctx):
     d = ImageDraw.Draw(img)
     a = ease(lt / 0.4)
@@ -212,10 +244,18 @@ def build(spec, voices_dir):
     os.makedirs(voices_dir, exist_ok=True)
     t, clips = 0.0, []
     for i, sc in enumerate(spec["scenes"]):
-        p = os.path.join(voices_dir, f"{i:02d}.wav")
-        if not os.path.exists(p):
-            qcm.tts(sc["say"], spec["voice"], p, spec.get("rate", "0%"))
-        x = tighten(qcm.read_wav(p))
+        says = sc["say"] if isinstance(sc["say"], list) else [sc["say"]]
+        parts, segs, pos = [], [], 0.0
+        for j, txt in enumerate(says):
+            p = os.path.join(voices_dir, f"{i:02d}.wav" if len(says) == 1 else f"{i:02d}-{j}.wav")
+            if not os.path.exists(p):
+                qcm.tts(txt, spec["voice"], p, spec.get("rate", "0%"))
+            seg = tighten(qcm.read_wav(p))
+            segs.append(PAD_IN + pos)
+            parts += [seg, np.zeros(int(0.28 * SR))]
+            pos += len(seg) / SR + 0.28
+        x = np.concatenate(parts[:-1])
+        sc["_segs"] = segs
         vd = len(x) / SR
         sc["_start"], sc["_dur"] = t, PAD_IN + vd + (PAD_OUT if i < len(spec["scenes"]) - 1 else 1.6)
         clips.append((t + PAD_IN, x))
@@ -257,7 +297,7 @@ def frame(spec, ctx, t, total):
     for sc in spec["scenes"]:
         if sc["_start"] <= t < sc["_start"] + sc["_dur"] or sc is spec["scenes"][-1] and t >= sc["_start"]:
             lt, dur = t - sc["_start"], sc["_dur"]
-            fn = {"hook": s_hook, "kpi": s_kpi, "money": s_money, "ask": s_ask}.get(sc["type"])
+            fn = {"hook": s_hook, "kpi": s_kpi, "money": s_money, "ask": s_ask, "grid": s_grid}.get(sc["type"])
             if fn:
                 fn(img, sc, lt, dur)
             else:

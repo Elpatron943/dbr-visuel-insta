@@ -22,7 +22,7 @@
       "alert": "Alerte au-delà de 60 jours",
       "fill": 0.86,
       "status": "À surveiller",
-      "say": "Son délai d'encaissement client. Objectif : cinquante jours. Ce mois-ci : cinquante-huit."
+      "say": "Son délai d'encaissement client : cinquante-huit jours, pour un objectif de cinquante."
     },
     {
       "type": "money",
@@ -31,13 +31,65 @@
       "suffix": " €",
       "label": "de trésorerie bloquée",
       "note": "Exemple fictif : PME de 40 M€ de chiffre d'affaires",
-      "say": "Huit jours de trop, sur quarante millions de chiffre d'affaires, c'est huit cent quatre-vingt mille euros de trésorerie bloquée."
+      "say": "Huit jours de trop, sur quarante millions de chiffre d'affaires : huit cent quatre-vingt mille euros bloqués."
     },
     {
       "type": "ask",
       "title": "La question à lui poser",
-      "question": "« Combien de jours d'encaissement mon projet vous ferait-il gagner ? »",
-      "say": "La question à lui poser en rendez-vous : combien de jours d'encaissement mon projet vous ferait-il gagner ?"
+      "question": "« Combien de jours mon projet vous fait-il gagner ? »",
+      "say": "La question à lui poser : combien de jours mon projet vous fait-il gagner ?"
+    },
+    {
+      "type": "grid",
+      "title": "Ses 8 KPI",
+      "tiles": [
+        [
+          "DSO",
+          "58 jours",
+          1
+        ],
+        [
+          "Délai de clôture",
+          "8 jours ouvrés",
+          2
+        ],
+        [
+          "Free cash flow",
+          "1,1 M€",
+          3
+        ],
+        [
+          "Trésorerie disponible",
+          "3,2 M€",
+          0
+        ],
+        [
+          "BFR",
+          "47 jours de CA",
+          0
+        ],
+        [
+          "Marge brute",
+          "34 %",
+          0
+        ],
+        [
+          "Budget EBITDA atteint",
+          "92 %",
+          0
+        ],
+        [
+          "Écart du forecast",
+          "6 %",
+          0
+        ]
+      ],
+      "hidden": "Les 5 autres sont sous le lien",
+      "say": [
+        "Il en suit sept autres.",
+        "Le délai de clôture de ses comptes.",
+        "Le cash qu'il génère après investissements."
+      ]
     },
     {
       "type": "end",
@@ -46,7 +98,7 @@
       "line": "Ses priorités 2027 et ses KPI",
       "site": "daily-business-review.com",
       "cta": "Lien en bio",
-      "say": "Si ta solution ne répond à aucun de ses indicateurs, il n'aura aucune sensibilité. Découvre sous ce lien toutes ses priorités en 2027 et les indicateurs qu'il suit."
+      "say": "Si ta solution ne touche aucun de ses indicateurs, il n'aura aucune sensibilité. Ses priorités 2027 sont sous ce lien."
     }
   ]
 }
