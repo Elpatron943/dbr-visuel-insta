@@ -1,0 +1,77 @@
+{
+  "slug": "ce-qu-il-voulait-dire",
+  "kicker": "CE QU'IL A DIT, CE QU'IL VOULAIT DIRE",
+  "episode": "Épisode 1",
+  "voice": "fr-FR-DeniseNeural",
+  "voices": {
+    "narrateur": "fr-FR-DeniseNeural",
+    "commercial": "fr-CH-ArianeNeural",
+    "client": "fr-FR-HenriNeural"
+  },
+  "rate": "+4%",
+  "scenes": [
+    {
+      "type": "open",
+      "title": "Ton client te ment.",
+      "punch": "Gentiment.",
+      "next": "Voici la traduction",
+      "punch_seg": 1,
+      "next_seg": 2,
+      "say": [
+        "Ton client te ment.",
+        "Gentiment.",
+        "Voici la traduction."
+      ]
+    },
+    {
+      "type": "translate",
+      "said": "« Envoyez-moi une proposition. »",
+      "meant": "« Je veux finir ce rendez-vous. »",
+      "reply": "« Avec plaisir. Qui la lira avec vous, et sur quoi la jugera-t-il ? »",
+      "say": [
+        {
+          "who": "client",
+          "text": "Envoyez-moi une proposition."
+        },
+        "Traduction : je veux finir ce rendez-vous.",
+        {
+          "who": "commercial",
+          "text": "Avec plaisir. Qui la lira avec vous, et sur quoi la jugera-t-il ?"
+        }
+      ]
+    },
+    {
+      "type": "translate",
+      "said": "« On en reparle à la rentrée. »",
+      "meant": "« Ce projet passe après tout le reste. »",
+      "reply": "« Qu'est-ce qui passe avant, et qu'est-ce qui le ferait remonter ? »",
+      "say": [
+        {
+          "who": "client",
+          "text": "On en reparle à la rentrée."
+        },
+        "Traduction : ce projet passe après tout le reste.",
+        {
+          "who": "commercial",
+          "text": "Qu'est-ce qui passe avant, et qu'est-ce qui le ferait remonter ?"
+        }
+      ]
+    },
+    {
+      "type": "close",
+      "line": "« Je vous rappelle la semaine prochaine. »",
+      "sub": "Il veut dire quoi ? Réponds en commentaire",
+      "sub_seg": 1,
+      "site_seg": 1,
+      "site": "daily-business-review.com",
+      "cta": "Entraîne-toi sur DBR Training, lien en bio",
+      "say": [
+        {
+          "who": "client",
+          "text": "Je vous rappelle la semaine prochaine."
+        },
+        "Il veut dire quoi ? Réponds en commentaire."
+      ]
+    }
+  ]
+}

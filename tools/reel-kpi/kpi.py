@@ -51,7 +51,7 @@ def rrect(d, box, r, fill, outline=None, width=0):
 
 def chrome(img, ctx, spec, t, total):
     d = ImageDraw.Draw(img)
-    d.text((M, 150), "UN KPI, UN MÉTIER", font=font(34), fill=GOLD)
+    d.text((M, 150), spec.get("kicker", "UN KPI, UN MÉTIER"), font=font(34), fill=GOLD)
     f = font(30, heavy=False)
     d.text((M, 198), spec["episode"], font=f, fill=GREY)
     img.paste(ctx["logo"], (W - M - 88, 140))
@@ -189,6 +189,140 @@ def s_grid(img, sc, lt, dur):
         ctext(d, 480 + 4 * (gh + gap) + 40, sc["hidden"], font(56), fade(GOLD, e))
 
 
+def seg_t(sc, k):
+    segs = sc["_segs"]
+    return segs[min(k, len(segs) - 1)] - PAD_IN + 0.3
+
+
+def stars(d, x, y, n, total=5, size=44, a=1.0):
+    for k in range(total):
+        cx, cy, r = x + k * (size + 14) + size / 2, y + size / 2, size / 2
+        pts = []
+        for i in range(10):
+            ang = -math.pi / 2 + i * math.pi / 5
+            rr = r if i % 2 == 0 else r * 0.45
+            pts.append((cx + rr * math.cos(ang), cy + rr * math.sin(ang)))
+        d.polygon(pts, fill=fade(GOLD if k < n else EDGE, a))
+
+
+def s_open(img, sc, lt, dur):
+    """Accroche générique : titre, carte (barrée ou non), chute en rouge, relance en or, calées sur la voix."""
+    d = ImageDraw.Draw(img)
+    ft = font(88)
+    words_in(d, wrap(d, sc["title"], ft, W - 2 * M), 400, ft, WHITE, lt, start=0.0, per=0.06)
+    a = ease((lt - 0.3) / 0.35)
+    top = 720
+    if sc.get("card") and a > 0:
+        fc = font(sc.get("card_size", 84))
+        lines = wrap(d, sc["card"], fc, W - 2 * M - 120)
+        lh = int(fc.size * 1.2)
+        rrect(d, (M, top, W - M, top + len(lines) * lh + 110), 10, fade(CARD, a), outline=fade(sc.get("card_edge") and GOLD or EDGE, a), width=3)
+        for i, ln in enumerate(lines):
+            ctext(d, top + 55 + i * lh, ln, fc, fade(WHITE, a))
+        top += len(lines) * lh + 110
+    tp = seg_t(sc, sc.get("punch_seg", 1))
+    p = ease((lt - tp) / 0.25)
+    if p > 0:
+        fp = font(int(96 + 30 * (1 - p)))
+        for i, ln in enumerate(wrap(d, sc["punch"], fp, W - 2 * M)):
+            ctext(d, top + 60 + i * int(fp.size * 1.15), ln, fp, fade(RED, p))
+    if sc.get("next"):
+        q = ease((lt - seg_t(sc, sc.get("next_seg", 2))) / 0.35)
+        if q > 0:
+            ctext(d, top + 330, sc["next"], font(60), fade(GOLD, q))
+
+
+def s_level(img, sc, lt, dur):
+    d = ImageDraw.Draw(img)
+    a = ease(lt / 0.3)
+    stars(d, (W - (5 * 58 + 5 * 14)) / 2 + 20, 380, sc["stars"], size=72 if sc["stars"] else 72, a=a)
+    ctext(d, 480, sc["label"], font(56), fade(GOLD, a))
+    fq = font(64)
+    lines = wrap(d, sc["answer"], fq, W - 2 * M - 100)
+    lh = int(fq.size * 1.22)
+    top = 620
+    b = ease((lt - 0.2) / 0.3)
+    rrect(d, (M, top, W - M, top + len(lines) * lh + 110), 10, fade(CARD, b), outline=fade(GOLD if sc["stars"] >= 5 else EDGE, b), width=3)
+    words_in(d, lines, top + 55, fq, WHITE, lt, start=seg_t(sc, 1), per=0.12, lh=lh)
+    w = ease((lt - dur + 1.6) / 0.35)
+    if w > 0:
+        fw = font(44, heavy=False)
+        for i, ln in enumerate(wrap(d, sc["why"], fw, W - 2 * M)):
+            ctext(d, top + len(lines) * lh + 160 + i * 56, ln, fw, fade(GREY, w))
+
+
+def s_ladder(img, sc, lt, dur):
+    d = ImageDraw.Draw(img)
+    ctext(d, 360, sc["title"], font(76), fade(WHITE, ease(lt / 0.35)))
+    for k, (n, txt, shown) in enumerate(sc["rows"]):
+        a = ease((lt - 0.15 - 0.12 * k) / 0.35)
+        if a <= 0:
+            continue
+        y = 500 + k * 190
+        tile = Image.new("RGB", (W - 2 * M, 165), BG)
+        td = ImageDraw.Draw(tile)
+        td.rounded_rectangle((0, 0, W - 2 * M - 1, 164), 10, fill=CARD, outline=GOLD if shown else EDGE, width=2)
+        stars(td, 28, 22, n, size=34)
+        td.text((28, 78), txt, font=font(38, heavy=False), fill=WHITE)
+        if not shown:
+            tile = tile.filter(ImageFilter.GaussianBlur(14))
+            td = ImageDraw.Draw(tile)
+            stars(td, 28, 22, n, size=34)
+            fq = font(70)
+            td.text((W - 2 * M - 110, 40), "?", font=fq, fill=GOLD)
+        img.paste(Image.blend(Image.new("RGB", tile.size, BG), tile, a), (M, y))
+    e = ease((lt - seg_t(sc, 1)) / 0.35)
+    if e > 0:
+        ctext(d, 500 + len(sc["rows"]) * 190 + 30, sc["hidden"], font(54), fade(GOLD, e))
+
+
+def s_translate(img, sc, lt, dur):
+    d = ImageDraw.Draw(img)
+    a = ease(lt / 0.3)
+    d.text((M, 360), "IL DIT", font=font(40), fill=fade(GREY, a))
+    fq = font(70)
+    lines = wrap(d, sc["said"], fq, W - 2 * M - 100)
+    lh = int(fq.size * 1.2)
+    rrect(d, (M, 420, W - M, 420 + len(lines) * lh + 100), 10, fade(CARD, a), outline=fade(EDGE, a), width=2)
+    words_in(d, lines, 470, fq, WHITE, lt, start=0.1, per=0.08, lh=lh)
+    y = 420 + len(lines) * lh + 160
+    t1 = seg_t(sc, 1)
+    b = ease((lt - t1) / 0.3)
+    if b > 0:
+        d.text((M, y), "IL VEUT DIRE", font=font(40), fill=fade(RED, b))
+        fm = font(74)
+        ml = wrap(d, sc["meant"], fm, W - 2 * M)
+        words_in(d, ml, y + 64, fm, GOLD, lt, start=t1 + 0.1, per=0.08, lh=int(fm.size * 1.2))
+        y += 64 + len(ml) * int(fm.size * 1.2) + 70
+    t2 = seg_t(sc, 2)
+    c = ease((lt - t2) / 0.3)
+    if c > 0 and sc.get("reply"):
+        d.text((M, y), "TA RÉPONSE", font=font(40), fill=fade(GREY, c))
+        fr = font(48, heavy=False)
+        for i, ln in enumerate(wrap(d, sc["reply"], fr, W - 2 * M)):
+            d.text((M, y + 60 + i * 60), ln, font=fr, fill=fade(WHITE, c))
+
+
+def s_close(img, sc, lt, dur, ctx):
+    d = ImageDraw.Draw(img)
+    fw = font(68)
+    y = words_in(d, wrap(d, sc["line"], fw, W - 2 * M), 380, fw, WHITE, lt, start=0.0, per=0.06)
+    if sc.get("sub"):
+        r = ease((lt - seg_t(sc, sc.get("sub_seg", 1))) / 0.3)
+        if r > 0:
+            for i, ln in enumerate(wrap(d, sc["sub"], font(60), W - 2 * M)):
+                ctext(d, y + 30 + i * 74, ln, font(60), fade(GOLD, r))
+    b = ease((lt - seg_t(sc, sc.get("site_seg", 1)) - 0.3) / 0.4)
+    lb = ctx["logo_big"]
+    if b > 0:
+        img.paste(Image.blend(Image.new("RGB", lb.size, BG), lb, b), ((W - lb.size[0]) // 2, 900))
+        fs = font(64)
+        tw = d.textlength(sc["site"], font=fs)
+        rrect(d, ((W - tw) / 2 - 44, 1110, (W + tw) / 2 + 44, 1230), 10, fade(GOLD, b))
+        ctext(d, 1132, sc["site"], fs, BG)
+        ctext(d, 1280, sc["cta"], font(44, heavy=False), fade(GREY, b))
+
+
 def s_end(img, sc, lt, dur, ctx):
     d = ImageDraw.Draw(img)
     a = ease(lt / 0.4)
@@ -247,9 +381,12 @@ def build(spec, voices_dir):
         says = sc["say"] if isinstance(sc["say"], list) else [sc["say"]]
         parts, segs, pos = [], [], 0.0
         for j, txt in enumerate(says):
+            voice = spec["voice"]
+            if isinstance(txt, dict):
+                voice, txt = spec.get("voices", {}).get(txt["who"], spec["voice"]), txt["text"]
             p = os.path.join(voices_dir, f"{i:02d}.wav" if len(says) == 1 else f"{i:02d}-{j}.wav")
             if not os.path.exists(p):
-                qcm.tts(txt, spec["voice"], p, spec.get("rate", "0%"))
+                qcm.tts(txt, voice, p, spec.get("rate", "0%"))
             seg = tighten(qcm.read_wav(p))
             segs.append(PAD_IN + pos)
             parts += [seg, np.zeros(int(0.28 * SR))]
@@ -297,8 +434,10 @@ def frame(spec, ctx, t, total):
     for sc in spec["scenes"]:
         if sc["_start"] <= t < sc["_start"] + sc["_dur"] or sc is spec["scenes"][-1] and t >= sc["_start"]:
             lt, dur = t - sc["_start"], sc["_dur"]
-            fn = {"hook": s_hook, "kpi": s_kpi, "money": s_money, "ask": s_ask, "grid": s_grid}.get(sc["type"])
-            if fn:
+            fn = {"hook": s_hook, "kpi": s_kpi, "money": s_money, "ask": s_ask, "grid": s_grid, "open": s_open, "level": s_level, "ladder": s_ladder, "translate": s_translate}.get(sc["type"])
+            if sc["type"] == "close":
+                s_close(img, sc, lt, dur, ctx)
+            elif fn:
                 fn(img, sc, lt, dur)
             else:
                 s_end(img, sc, lt, dur, ctx)
@@ -339,7 +478,7 @@ def main():
     if p.wait() != 0:
         sys.exit("ffmpeg a échoué")
     if "--cover" in opts:
-        sc = next(s for s in spec["scenes"] if s["type"] == "hook")
+        sc = spec["scenes"][0]
         frame(spec, ctx, sc["_start"] + sc["_dur"] - 0.4, total).save(opts["--cover"], quality=92)
     print(f"{out_path} : {total:.1f} s, {nframes} images")
 

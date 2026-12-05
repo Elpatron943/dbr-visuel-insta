@@ -1,0 +1,123 @@
+{
+  "slug": "objection-trop-cher",
+  "kicker": "L'OBJECTION EN 3 NIVEAUX",
+  "episode": "Épisode 1",
+  "voice": "fr-FR-DeniseNeural",
+  "voices": {
+    "narrateur": "fr-FR-DeniseNeural",
+    "commercial": "fr-CH-ArianeNeural",
+    "client": "fr-FR-HenriNeural"
+  },
+  "rate": "+4%",
+  "scenes": [
+    {
+      "type": "open",
+      "title": "Le client te dit :",
+      "card": "« C'est trop cher. »",
+      "punch": "Tu baisses ton prix ? Perdu.",
+      "next": "3 réponses, de 1 à 5 étoiles",
+      "punch_seg": 2,
+      "next_seg": 3,
+      "say": [
+        "Le client te dit :",
+        {
+          "who": "client",
+          "text": "C'est trop cher."
+        },
+        "Tu baisses ton prix ? Tu as déjà perdu.",
+        "Voici trois réponses, de une à cinq étoiles."
+      ]
+    },
+    {
+      "type": "level",
+      "stars": 1,
+      "label": "1 étoile",
+      "answer": "« Je comprends. Trop cher par rapport à quoi ? »",
+      "why": "Il te donne une référence. Pas sa vraie raison.",
+      "say": [
+        "Une étoile.",
+        {
+          "who": "commercial",
+          "text": "Je comprends. Trop cher par rapport à quoi ?"
+        }
+      ]
+    },
+    {
+      "type": "level",
+      "stars": 3,
+      "label": "3 étoiles",
+      "answer": "« Si le prix était à votre niveau, resterait-il autre chose qui vous retienne ? »",
+      "why": "Tu isoles le prix.",
+      "say": [
+        "Trois étoiles.",
+        {
+          "who": "commercial",
+          "text": "Si le prix était à votre niveau, resterait-il autre chose qui vous retienne ?"
+        }
+      ]
+    },
+    {
+      "type": "level",
+      "stars": 5,
+      "label": "5 étoiles",
+      "answer": "« Trop cher : le prix, le risque de signer, ou une valeur pas encore claire ? Je n'y répondrai pas de la même façon. »",
+      "why": "Tu trouves la vraie cause derrière le mot prix.",
+      "say": [
+        "Cinq étoiles.",
+        {
+          "who": "commercial",
+          "text": "Trop cher : le prix, le risque de signer, ou une valeur pas encore claire ? Je n'y répondrai pas de la même façon."
+        }
+      ]
+    },
+    {
+      "type": "ladder",
+      "title": "Les 5 niveaux",
+      "hidden": "Niveaux 2 et 4 : sous le lien",
+      "rows": [
+        [
+          1,
+          "Trop cher par rapport à quoi ?",
+          true
+        ],
+        [
+          2,
+          "Le montant dépasse ce que vous aviez en tête...",
+          false
+        ],
+        [
+          3,
+          "Resterait-il autre chose qui vous retienne ?",
+          true
+        ],
+        [
+          4,
+          "Qui valide ce montant chez vous ?",
+          false
+        ],
+        [
+          5,
+          "Le prix, le risque, ou la valeur ?",
+          true
+        ]
+      ],
+      "say": [
+        "Et les niveaux deux et quatre ?",
+        "Ils sont sous ce lien, avec toutes les autres objections."
+      ]
+    },
+    {
+      "type": "close",
+      "line": "Et toi, ta réponse vaut combien d'étoiles ?",
+      "sub": "Dis-le en commentaire",
+      "sub_seg": 1,
+      "site_seg": 1,
+      "site": "daily-business-review.com",
+      "cta": "Lien en bio",
+      "say": [
+        "Et toi, ta réponse vaut combien d'étoiles ?",
+        "Dis-le en commentaire."
+      ]
+    }
+  ]
+}
