@@ -1,0 +1,254 @@
+#!/usr/bin/env python3
+"""Réel DBR « Un KPI, un métier » : un métier, son KPI qui décide, la question à poser. 9:16, voix Azure.
+
+Usage :
+  python3 tools/reel-kpi/kpi.py spec.json sortie.mp4 [--cover cover.jpg] [--voices dossier] [--music piste.mp3]
+
+Sans --music, pas de musique (choix du fondateur, 05/12/2026 : une vraie musique signature ou rien).
+Avec --music, la piste est mise en fond, baissée sous la voix, avec fondu d'entrée et de sortie.
+Voix Azure Speech comme tools/reel-qcm (AZURE_SPEECH_KEY, AZURE_SPEECH_REGION). Voix gardées dans --voices.
+"""
+import json
+import os
+import subprocess
+import sys
+import tempfile
+
+import numpy as np
+from PIL import Image, ImageDraw, ImageFilter
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(HERE, "..", "reel-qcm"))
+import qcm  # noqa: E402  (polices, couleurs, voix Azure)
+
+W, H, FPS, SR = qcm.W, qcm.H, qcm.FPS, qcm.SR
+BG, CARD, LINE, EDGE = qcm.BG, qcm.CARD, qcm.LINE, qcm.EDGE
+GOLD, GOLD2, WHITE, GREY, RED = qcm.GOLD, qcm.GOLD2, qcm.WHITE, qcm.GREY, qcm.RED
+ORANGE = (245, 158, 66)
+M = 80
+font, ease, fade, wrap, ctext, clamp = qcm.font, qcm.ease, qcm.fade, qcm.wrap, qcm.ctext, qcm.clamp
+PAD_IN, PAD_OUT = 0.35, 0.75
+
+
+def fr_int(n):
+    s = f"{int(round(n)):,}".replace(",", " ")
+    return s
+
+
+def backdrop():
+    yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
+    d = np.sqrt(((xx - W * 0.5) / W) ** 2 + ((yy - H * 0.32) / H) ** 2)
+    glow = np.clip(1 - d * 1.9, 0, 1) ** 2
+    base = np.array(BG, np.float32)
+    col = base + glow[..., None] * (np.array([40, 33, 14], np.float32))
+    return Image.fromarray(col.clip(0, 255).astype(np.uint8))
+
+
+def rrect(d, box, r, fill, outline=None, width=0):
+    d.rounded_rectangle(box, r, fill=fill, outline=outline, width=width)
+
+
+def chrome(img, ctx, spec, t, total):
+    d = ImageDraw.Draw(img)
+    d.text((M, 150), "UN KPI, UN MÉTIER", font=font(34), fill=GOLD)
+    f = font(30, heavy=False)
+    d.text((M, 198), spec["episode"], font=f, fill=GREY)
+    img.paste(ctx["logo"], (W - M - 88, 140))
+    # barre de progression
+    d.rectangle((0, H - 10, W, H), fill=LINE)
+    d.rectangle((0, H - 10, int(W * t / total), H), fill=GOLD)
+
+
+def words_in(d, lines, y, fnt, color, lt, start=0.0, per=0.07, lh=None):
+    lh = lh or int(fnt.size * 1.18)
+    k = 0
+    for li, ln in enumerate(lines):
+        x = (W - d.textlength(ln, font=fnt)) / 2
+        for w in ln.split(" "):
+            a = ease((lt - start - k * per) / 0.35)
+            d.text((x, y + li * lh + (1 - a) * 18), w, font=fnt, fill=fade(color, a))
+            x += d.textlength(w + " ", font=fnt)
+            k += 1
+    return y + len(lines) * lh
+
+
+def s_hook(img, sc, lt, dur):
+    d = ImageDraw.Draw(img)
+    a = ease(lt / 0.45)
+    f = font(int(250 + 30 * (1 - a)))
+    ctext(d, 560 - f.size * 0.1, sc["metier"], f, fade(GOLD, a))
+    ctext(d, 880, sc["sub"], font(40, heavy=False), fade(GREY, ease((lt - 0.3) / 0.4)))
+    fl = font(72)
+    words_in(d, wrap(d, sc["line"], fl, W - 2 * M), 1080, fl, WHITE, lt, start=0.6)
+
+
+def s_kpi(img, sc, lt, dur):
+    d = ImageDraw.Draw(img)
+    a = ease(lt / 0.4)
+    top = 520 + (1 - a) * 60
+    rrect(d, (M, top, W - M, top + 820), 10, fade(CARD, a), outline=fade(EDGE, a), width=2)
+    x0 = M + 60
+    d.text((x0, top + 60), sc["name"], font=font(110), fill=fade(WHITE, a))
+    # pastille de statut
+    st = sc["status"]
+    fs = font(34)
+    sw = d.textlength(st, font=fs) + 48
+    rrect(d, (W - M - 60 - sw, top + 92, W - M - 60, top + 152), 30, fade(ORANGE, a))
+    d.text((W - M - 60 - sw + 24, top + 99), st, font=fs, fill=BG)
+    for i, ln in enumerate(wrap(d, sc["what"], font(40, heavy=False), W - 2 * M - 120)):
+        d.text((x0, top + 210 + i * 52), ln, font=font(40, heavy=False), fill=fade(GREY, a))
+    # valeur qui monte
+    p = ease((lt - 0.5) / 1.6)
+    val = fr_int(sc["value"] * p)
+    fv = font(200)
+    d.text((x0, top + 300), val, font=fv, fill=fade(GOLD, a))
+    d.text((x0 + d.textlength(val, font=fv) + 24, top + 410), sc["unit"], font=font(60), fill=fade(WHITE, a))
+    # barre vers l'objectif
+    by = top + 590
+    rrect(d, (x0, by, W - M - 60, by + 34), 17, fade(LINE, a))
+    fw = int((W - M - 60 - x0) * sc["fill"] * p)
+    if fw > 34:
+        rrect(d, (x0, by, x0 + fw, by + 34), 17, fade(ORANGE, a))
+    f2 = font(36, heavy=False)
+    d.text((x0, by + 66), sc["target"], font=font(36), fill=fade(WHITE, a))
+    d.text((x0, by + 120), sc["alert"], font=f2, fill=fade(GREY, ease((lt - 1.4) / 0.4)))
+
+
+def s_money(img, sc, lt, dur):
+    d = ImageDraw.Draw(img)
+    a = ease(lt / 0.4)
+    ctext(d, 620, sc["top"], font(80), fade(WHITE, a))
+    p = ease((lt - 0.8) / 2.2)
+    fa = font(176)
+    txt = fr_int(sc["amount"] * p) + sc["suffix"]
+    ctext(d, 790, txt, fa, fade(GOLD, ease((lt - 0.6) / 0.3)))
+    ctext(d, 1030, sc["label"], font(64), fade(WHITE, ease((lt - 1.2) / 0.4)))
+    ctext(d, 1180, sc["note"], font(32, heavy=False), fade(GREY, ease((lt - 1.6) / 0.4)))
+
+
+def s_ask(img, sc, lt, dur):
+    d = ImageDraw.Draw(img)
+    a = ease(lt / 0.4)
+    ctext(d, 560, sc["title"], font(62), fade(GOLD, a))
+    fq = font(76)
+    lines = wrap(d, sc["question"], fq, W - 2 * M - 100)
+    lh = int(fq.size * 1.2)
+    top = 700
+    b = ease((lt - 0.3) / 0.4)
+    rrect(d, (M, top, W - M, top + len(lines) * lh + 120), 10, fade(CARD, b), outline=fade(GOLD, b), width=3)
+    words_in(d, lines, top + 60, fq, WHITE, lt, start=0.5, per=0.09, lh=lh)
+
+
+def s_end(img, sc, lt, dur, ctx):
+    d = ImageDraw.Draw(img)
+    a = ease(lt / 0.4)
+    lb = ctx["logo_big"]
+    if a > 0:
+        img.paste(Image.blend(Image.new("RGB", lb.size, BG), lb, a), ((W - lb.size[0]) // 2, 480))
+    ctext(d, 720, sc["line"], font(60), fade(WHITE, a))
+    b = ease((lt - 0.4) / 0.4)
+    fs = font(64)
+    tw = d.textlength(sc["site"], font=fs)
+    rrect(d, ((W - tw) / 2 - 44, 850, (W + tw) / 2 + 44, 970), 10, fade(GOLD, b))
+    ctext(d, 872, sc["site"], fs, fade(BG, b, GOLD))
+    ctext(d, 1020, sc["cta"], font(44, heavy=False), fade(GREY, ease((lt - 0.8) / 0.4)))
+
+
+def build(spec, voices_dir):
+    os.makedirs(voices_dir, exist_ok=True)
+    t, clips = 0.0, []
+    for i, sc in enumerate(spec["scenes"]):
+        p = os.path.join(voices_dir, f"{i:02d}.wav")
+        if not os.path.exists(p):
+            qcm.tts(sc["say"], spec["voice"], p, spec.get("rate", "0%"))
+        x = qcm.read_wav(p)
+        vd = len(x) / SR
+        sc["_start"], sc["_dur"] = t, PAD_IN + vd + (PAD_OUT if i < len(spec["scenes"]) - 1 else 1.6)
+        clips.append((t + PAD_IN, x))
+        t += sc["_dur"]
+    return t, clips
+
+
+def load_music(path, n):
+    tmp = tempfile.mktemp(suffix=".raw")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", path, "-ac", "1", "-ar", str(SR), "-f", "f64le", tmp], check=True)
+    x = np.fromfile(tmp, dtype=np.float64)
+    if len(x) < n:
+        x = np.tile(x, n // max(len(x), 1) + 1)
+    return x[:n]
+
+
+def mixdown(total, clips, music):
+    n = int(total * SR)
+    vox = np.zeros(n)
+    for st, sig in clips:
+        a = int(st * SR)
+        b = min(n, a + len(sig))
+        vox[a:b] += sig[:b - a]
+    out = vox.copy()
+    if music:
+        mus = load_music(music, n)
+        mus = mus / max(1e-9, np.sqrt(np.mean(mus ** 2))) * 0.05
+        env = np.convolve(np.abs(vox), np.ones(int(0.3 * SR)) / (0.3 * SR), mode="same")
+        duck = 1 - 0.5 * np.clip(env / 0.02, 0, 1)
+        fi, fo = int(0.8 * SR), int(1.5 * SR)
+        mus[:fi] *= np.linspace(0, 1, fi)
+        mus[-fo:] *= np.linspace(1, 0, fo)
+        out += mus * duck
+    return out / max(1e-9, np.max(np.abs(out))) * 0.9
+
+
+def frame(spec, ctx, t, total):
+    img = ctx["bg"].copy()
+    for sc in spec["scenes"]:
+        if sc["_start"] <= t < sc["_start"] + sc["_dur"] or sc is spec["scenes"][-1] and t >= sc["_start"]:
+            lt, dur = t - sc["_start"], sc["_dur"]
+            fn = {"hook": s_hook, "kpi": s_kpi, "money": s_money, "ask": s_ask}.get(sc["type"])
+            if fn:
+                fn(img, sc, lt, dur)
+            else:
+                s_end(img, sc, lt, dur, ctx)
+            # fondu de sortie vers le fond
+            if sc is not spec["scenes"][-1] and dur - lt < 0.25:
+                img = Image.blend(img, ctx["bg"], clamp(1 - (dur - lt) / 0.25))
+            break
+    chrome(img, ctx, spec, t, total)
+    return img
+
+
+def main():
+    args = sys.argv[1:]
+    opts = {}
+    for flag in ("--cover", "--voices", "--music"):
+        if flag in args:
+            i = args.index(flag)
+            opts[flag] = args[i + 1]
+            del args[i:i + 2]
+    spec_path, out_path = args
+    spec = json.load(open(spec_path, encoding="utf-8"))
+    voices = opts.get("--voices") or os.path.join(os.path.dirname(os.path.abspath(out_path)), "voix")
+    total, clips = build(spec, voices)
+    logo = Image.open(os.path.join(HERE, "logo-dbr.png")).convert("RGB")
+    ctx = {"bg": backdrop(), "logo": logo.resize((88, 88), Image.LANCZOS), "logo_big": logo.resize((170, 170), Image.LANCZOS)}
+    tmp = tempfile.mkdtemp()
+    wav = os.path.join(tmp, "mix.wav")
+    qcm.write_wav(wav, mixdown(total, clips, opts.get("--music")))
+    nframes = int(round(total * FPS))
+    cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
+           "-r", str(FPS), "-i", "-", "-i", wav, "-af", "loudnorm=I=-14:TP=-1.5:LRA=11",
+           "-c:v", "libx264", "-pix_fmt", "yuv420p", "-preset", "medium", "-crf", "20",
+           "-c:a", "aac", "-b:a", "192k", "-ar", "44100", "-movflags", "+faststart", "-shortest", out_path]
+    p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
+    for f in range(nframes):
+        p.stdin.write(frame(spec, ctx, f / FPS, total).tobytes())
+    p.stdin.close()
+    if p.wait() != 0:
+        sys.exit("ffmpeg a échoué")
+    if "--cover" in opts:
+        sc = next(s for s in spec["scenes"] if s["type"] == "hook")
+        frame(spec, ctx, sc["_start"] + sc["_dur"] - 0.4, total).save(opts["--cover"], quality=92)
+    print(f"{out_path} : {total:.1f} s, {nframes} images")
+
+
+if __name__ == "__main__":
+    main()

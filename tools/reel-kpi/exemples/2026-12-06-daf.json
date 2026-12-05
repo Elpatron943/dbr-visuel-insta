@@ -1,0 +1,23 @@
+{
+  "slug": "daf",
+  "episode": "Métier 1/72",
+  "voice": "fr-CH-ArianeNeural",
+  "rate": "+4%",
+  "scenes": [
+    {"type": "hook", "metier": "DAF", "sub": "Directeur administratif et financier",
+     "line": "Un seul chiffre peut lui faire signer un projet.",
+     "say": "Le directeur financier. Un seul chiffre peut lui faire signer un projet."},
+    {"type": "kpi", "name": "DSO", "what": "Délai moyen d'encaissement client",
+     "value": 58, "unit": "jours", "target": "Objectif 50 jours", "alert": "Alerte au-delà de 60 jours",
+     "fill": 0.86, "status": "À surveiller",
+     "say": "Son délai d'encaissement client. Objectif : cinquante jours. Ce mois-ci : cinquante-huit."},
+    {"type": "money", "top": "8 jours de trop", "amount": 880000, "suffix": " €", "label": "de trésorerie bloquée",
+     "note": "Exemple fictif : PME de 40 M€ de chiffre d'affaires",
+     "say": "Huit jours de trop, sur quarante millions de chiffre d'affaires, c'est huit cent quatre-vingt mille euros de trésorerie bloquée."},
+    {"type": "ask", "title": "La question à lui poser",
+     "question": "« Combien de jours d'encaissement mon projet vous ferait-il gagner ? »",
+     "say": "La question à lui poser en rendez-vous : combien de jours d'encaissement mon projet vous ferait-il gagner ?"},
+    {"type": "end", "line": "Ses 8 KPI et son tableau de bord", "site": "daily-business-review.com", "cta": "Lien en bio",
+     "say": "Ses huit indicateurs sont sur daily business review point com."}
+  ]
+}
