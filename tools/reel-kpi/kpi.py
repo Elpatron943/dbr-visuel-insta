@@ -9,6 +9,7 @@ Avec --music, la piste est mise en fond, baissée sous la voix, avec fondu d'ent
 Voix Azure Speech comme tools/reel-qcm (AZURE_SPEECH_KEY, AZURE_SPEECH_REGION). Voix gardées dans --voices.
 """
 import json
+import math
 import os
 import subprocess
 import sys
@@ -74,12 +75,29 @@ def words_in(d, lines, y, fnt, color, lt, start=0.0, per=0.07, lh=None):
 
 def s_hook(img, sc, lt, dur):
     d = ImageDraw.Draw(img)
-    a = ease(lt / 0.45)
-    f = font(int(250 + 30 * (1 - a)))
-    ctext(d, 560 - f.size * 0.1, sc["metier"], f, fade(GOLD, a))
-    ctext(d, 880, sc["sub"], font(40, heavy=False), fade(GREY, ease((lt - 0.3) / 0.4)))
-    fl = font(72)
-    words_in(d, wrap(d, sc["line"], fl, W - 2 * M), 1080, fl, WHITE, lt, start=0.6)
+    ft = font(96)
+    words_in(d, wrap(d, sc["title"], ft, W - 2 * M), 430, ft, GOLD, lt, start=0.0, per=0.06)
+    # carte KPI masquée : la valeur est floutée, elle tremble légèrement
+    a = ease((lt - 0.25) / 0.4)
+    top = 800 + (1 - a) * 50
+    card = Image.new("RGB", (W - 2 * M, 560), BG)
+    cd = ImageDraw.Draw(card)
+    cd.rounded_rectangle((0, 0, W - 2 * M - 1, 559), 10, fill=CARD, outline=EDGE, width=2)
+    cd.rounded_rectangle((60, 70, 380, 120), 25, fill=LINE)
+    cd.rounded_rectangle((60, 150, 620, 185), 17, fill=LINE)
+    fv = font(200)
+    cd.text((60, 220), "58", font=fv, fill=GOLD)
+    cd.text((60 + cd.textlength("58", font=fv) + 24, 330), "jours", font=font(60), fill=WHITE)
+    blur = card.crop((40, 210, 600, 460)).filter(ImageFilter.GaussianBlur(float(28 - 6 * abs(math.sin(lt * 5)))))
+    card.paste(blur, (40, 210))
+    lock = "?"
+    cd = ImageDraw.Draw(card)
+    fq = font(150)
+    cd.text((W - 2 * M - 200, 220), lock, font=fq, fill=GOLD)
+    cd.rounded_rectangle((60, 480, W - 2 * M - 60, 500), 10, fill=LINE)
+    if a > 0:
+        img.paste(Image.blend(Image.new("RGB", card.size, BG), card, a), (M, int(top)))
+    ctext(d, int(top) + 600, sc["teaser_label"], font(40, heavy=False), fade(GREY, ease((lt - 0.8) / 0.4)))
 
 
 def s_kpi(img, sc, lt, dur):
