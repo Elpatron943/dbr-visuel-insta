@@ -1,0 +1,34 @@
+{
+ "format": "portrait",
+ "kicker": "QUALIFICATION MEDDIC · METRICS",
+ "slides": [
+  {"layout": "cover", "title": "« Ils vont gagner du temps. » Ce n'est pas un *Metrics*.", "subtitle": "MEDDIC, la lettre M. La méthode pour faire chiffrer le gain par le client."},
+  {"layout": "list", "title": "Un Metrics compte si le client donne *trois* choses", "subtitle": "Un gain calculé seulement par le commercial ne compte pas.", "items": [
+    {"title": "Le chiffre", "text": "Heures gagnées, coût évité, revenu en plus ou risque réduit."},
+    {"title": "Sa méthode de calcul", "text": "Comment il arrive à ce chiffre, avec ses propres données."},
+    {"title": "La personne qui le défend", "text": "Celle qui présentera le gain devant la direction."}
+  ]},
+  {"layout": "list", "title": "Les quatre familles de *gain*", "subtitle": "Et la question qui fait sortir le chiffre.", "items": [
+    {"title": "Temps gagné", "text": "« Combien de temps vos équipes passent-elles sur cette tâche aujourd'hui ? »"},
+    {"title": "Coût évité", "text": "« Que vous coûte ce problème sur un an, et qui l'a calculé ? »"},
+    {"title": "Revenu en plus", "text": "« Quel résultat commercial attendez-vous, et à quelle échéance ? »"},
+    {"title": "Risque réduit", "text": "« Que se passe-t-il si rien ne change dans les douze prochains mois ? »"}
+  ]},
+  {"layout": "list", "title": "Cinq étapes pour le faire *chiffrer*", "items": [
+    {"title": "1. Partir de la situation actuelle", "text": "Sans point de départ, aucun gain ne se calcule."},
+    {"title": "2. Demander la mesure de réussite", "text": "« Dans un an, comment saurez-vous que le projet a réussi ? »"},
+    {"title": "3. Faire expliquer le calcul", "text": "« Comment arrivez-vous à ce chiffre ? »"},
+    {"title": "4. Trouver qui porte le chiffre", "text": "« Qui présentera ce gain au comité ? »"},
+    {"title": "5. Faire valider par écrit", "text": "Chiffre, méthode et échéance dans le compte rendu, confirmés par le client."}
+  ]},
+  {"layout": "compare", "title": "Exemple fictif : le gain *repris* par le client",
+   "a": {"tag": "Avant", "title": "Le chiffre du commercial", "items": ["« ROI de 300 % selon notre calculateur »", "Calculé sans le client", "Personne pour le porter"]},
+   "b": {"tag": "Après", "title": "Le chiffre du client", "items": ["21 000 euros de pénalités évitées par an", "Calculé avec le responsable d'exploitation", "Présenté par lui au comité"]}},
+  {"layout": "list", "kicker": "EN REVUE DE PIPELINE", "title": "Trois questions pour tester le *M*", "subtitle": "Réponse vague ou chiffre de ton calculateur : le deal sort de la prévision du mois.", "items": [
+    {"title": "« Quel est le gain, en chiffre ? »", "text": "Un chiffre et une échéance, sinon c'est encore la douleur."},
+    {"title": "« Qui l'a calculé, et comment ? »", "text": "Le client, avec sa méthode."},
+    {"title": "« Qui le présentera au décideur ? »", "text": "Un nom, pas « ils »."}
+  ]},
+  {"layout": "cta", "title": "Pas de chiffre du client, pas de *Metrics*.", "subtitle": "L'article complet : daily-business-review.com/blog/meddic-metrics", "button": "Essayer DBR Sales"}
+ ]
+}
