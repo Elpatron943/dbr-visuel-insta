@@ -1,0 +1,108 @@
+{
+  "slug": "je-n-ai-pas-le-temps",
+  "kicker": "L'OBJECTION EN 5 NIVEAUX",
+  "episode": "Épisode 2",
+  "voice": "fr-FR-DeniseNeural",
+  "voices": {
+    "commercial": "fr-CH-ArianeNeural",
+    "client": "fr-FR-HenriNeural"
+  },
+  "rate": "+4%",
+  "scenes": [
+    {
+      "type": "open",
+      "title": "Le client te dit :",
+      "card": "« Je n'ai pas le temps. »",
+      "punch": "Tu pitches ? Il a raccroché.",
+      "next": "Les 2 premiers niveaux sur 5",
+      "punch_seg": 2,
+      "next_seg": 3,
+      "say": [
+        "Le client te dit :",
+        {
+          "who": "client",
+          "text": "Je n'ai pas le temps."
+        },
+        "Si tu enchaînes sur ton pitch, il a déjà raccroché.",
+        "Voici les deux premiers niveaux, sur cinq."
+      ]
+    },
+    {
+      "type": "level",
+      "stars": 1,
+      "label": "1 étoile",
+      "answer": "« Je comprends, je suis pris aussi. Quand auriez-vous deux minutes ? »",
+      "why": "Tu respectes son temps et tu obtiens un créneau.",
+      "say": [
+        "Une étoile.",
+        {
+          "who": "commercial",
+          "text": "Je comprends, je suis pris aussi. Quand auriez-vous deux minutes ?"
+        }
+      ]
+    },
+    {
+      "type": "level",
+      "stars": 2,
+      "label": "2 étoiles",
+      "answer": "« Pas le temps maintenant, ou pas le temps pour ce sujet ? »",
+      "why": "Tu sépares son agenda de son intérêt.",
+      "say": [
+        "Deux étoiles.",
+        {
+          "who": "commercial",
+          "text": "Pas le temps maintenant, ou pas le temps pour ce sujet ?"
+        }
+      ]
+    },
+    {
+      "type": "ladder",
+      "title": "Les 5 niveaux",
+      "hidden": "Niveaux 3, 4 et 5 : sous le lien",
+      "rows": [
+        [
+          1,
+          "Quand auriez-vous deux minutes ?",
+          true
+        ],
+        [
+          2,
+          "Pas le temps maintenant, ou pour ce sujet ?",
+          true
+        ],
+        [
+          3,
+          "Trente secondes : je vous dis pourquoi j'app",
+          false
+        ],
+        [
+          4,
+          "Qui porte ce sujet chez vous, et quand a-t-i",
+          false
+        ],
+        [
+          5,
+          "Manque de temps, sujet qui ne vous concerne ",
+          false
+        ]
+      ],
+      "say": [
+        "Et les niveaux trois, quatre et cinq ?",
+        "Ils sont sous ce lien, avec toutes les autres objections."
+      ]
+    },
+    {
+      "type": "close",
+      "line": "Et toi, ta réponse vaut combien d'étoiles ?",
+      "sub": "Dis-le en commentaire",
+      "sub_seg": 1,
+      "site_seg": 1,
+      "site": "daily-business-review.com",
+      "cta": "Lien en bio",
+      "say": [
+        "Et toi, ta réponse vaut combien d'étoiles ?",
+        "Dis-le en commentaire."
+      ]
+    }
+  ]
+}

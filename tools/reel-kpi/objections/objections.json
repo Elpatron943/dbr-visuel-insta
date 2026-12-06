@@ -1,0 +1,727 @@
+[
+ {
+  "slug": "je-n-ai-pas-le-temps",
+  "phase": "cold-call",
+  "objection": "Je n’ai pas le temps.",
+  "levelsId": "cc-temps",
+  "hidden": "Souvent un réflexe de protection contre un appel inconnu, rarement un vrai manque de temps.",
+  "levels": [
+   {
+    "say": "« Je comprends, je suis pris aussi. Quand auriez-vous deux minutes ? »",
+    "why": "Vous respectez son temps et vous obtenez un créneau, sans plaider."
+   },
+   {
+    "say": "« Pas le temps maintenant, ou pas le temps pour ce sujet ? »",
+    "why": "Vous séparez l’agenda de l’intérêt."
+   },
+   {
+    "say": "« Trente secondes : je vous dis pourquoi j’appelle, et vous décidez si cela vaut un rendez-vous. »",
+    "why": "Vous réduisez l’engagement au minimum pour obtenir la suite."
+   },
+   {
+    "say": "« Qui porte ce sujet chez vous, et quand a-t-il un créneau pour en parler sérieusement ? »",
+    "why": "Vous cherchez la personne et la date, pas la minute d’attention."
+   },
+   {
+    "say": "« Manque de temps, sujet qui ne vous concerne pas, ou méfiance envers un appel inconnu ? Dites-moi lequel, je raccroche dans dix secondes si c’est le deuxième. »",
+    "why": "Vous nommez les trois vraies raisons : sa franchise vous dit où vous en êtes."
+   }
+  ]
+ },
+ {
+  "slug": "envoyez-moi-un-mail",
+  "phase": "cold-call",
+  "objection": "Envoyez-moi un mail.",
+  "levelsId": "cc-mail",
+  "hidden": "Une façon polie de clore l’appel, ou une vraie envie de lire à son rythme : il faut savoir laquelle.",
+  "levels": [
+   {
+    "say": "« Volontiers. Qu’aimeriez-vous y trouver pour que cela vaille la lecture ? »",
+    "why": "Vous acceptez et vous faites préciser ce qui compte pour lui."
+   },
+   {
+    "say": "« Vous préférez lire à votre rythme, ou ce sujet ne vous parle pas vraiment ? »",
+    "why": "Vous faites dire s’il s’agit d’un choix de format ou d’un refus."
+   },
+   {
+    "say": "« Je l’envoie aujourd’hui. Si je ne vous lis pas d’ici jeudi, puis-je vous rappeler à quelle heure ? »",
+    "why": "Vous fixez la suite avant de raccrocher."
+   },
+   {
+    "say": "« Qui d’autre doit le recevoir pour que cela débouche sur une décision, et quand en parlez-vous ensemble ? »",
+    "why": "Vous élargissez à ceux qui décident et vous posez une date."
+   },
+   {
+    "say": "« Soyons francs : un e-mail d’un inconnu finit rarement lu. Voulez-vous vraiment le recevoir, ou est-ce une façon polie de clore l’appel ? Dans les deux cas, dites-le, je ne serai pas vexé. »",
+    "why": "Vous rendez le refus facile à dire, ce qui fait apparaître le vrai intérêt."
+   }
+  ]
+ },
+ {
+  "slug": "on-a-deja-un-prestataire",
+  "phase": "cold-call",
+  "objection": "On a déjà un prestataire.",
+  "levelsId": "cc-fournisseur",
+  "hidden": "Un fournisseur en place ne dit pas qu’il est satisfait : il dit qu’il est installé.",
+  "levels": [
+   {
+    "say": "« Très bien, c’est bon signe. Qu’est-ce qui marche le mieux avec eux ? »",
+    "why": "Vous valorisez l’existant et vous ouvrez la conversation."
+   },
+   {
+    "say": "« Il fait le travail. Qu’aimeriez-vous qu’il fasse mieux ? »",
+    "why": "Vous faites apparaître l’écart entre l’existant et l’idéal."
+   },
+   {
+    "say": "« Quelle note lui donnez-vous sur 10, et que lui manque-t-il pour le 10 ? »",
+    "why": "Vous mesurez l’insatisfaction avec les mots de l’acheteur."
+   },
+   {
+    "say": "« Quand son contrat se renégocie-t-il, et qui décide de le reconduire ? »",
+    "why": "Vous cherchez la fenêtre de décision et le décideur."
+   },
+   {
+    "say": "« Un fournisseur en place, c’est de la satisfaction ou de l’habitude ? S’il disparaissait demain, qu’est-ce qui vous manquerait vraiment, et de quoi seriez-vous soulagé ? »",
+    "why": "Vous séparez l’attachement réel de l’inertie."
+   }
+  ]
+ },
+ {
+  "slug": "ce-n-est-pas-le-moment",
+  "phase": "cold-call",
+  "objection": "Ce n’est pas le moment.",
+  "levelsId": "de-priorite",
+  "hidden": "Le sujet existe, mais rien ne l’oblige encore à passer devant les autres : il manque un événement déclencheur.",
+  "levels": [
+   {
+    "say": "« Je comprends. Quelles sont vos priorités en ce moment ? »",
+    "why": "Vous apprenez ce qui occupe l’agenda avant de plaider."
+   },
+   {
+    "say": "« Qu’est-ce qui passe devant ce sujet, et qu’est-ce qui le ferait remonter ? »",
+    "why": "Vous cherchez le déclencheur qui changerait l’ordre."
+   },
+   {
+    "say": "« Si vous ne vous en occupez pas ce trimestre, que cela coûte-t-il, et à qui ? »",
+    "why": "Vous rendez le coût du report visible."
+   },
+   {
+    "say": "« Quel événement ferait de ce sujet une priorité, et qui décide quand il arrive ? »",
+    "why": "Vous reliez le sujet au calendrier et au décideur."
+   },
+   {
+    "say": "« Pas prioritaire parce que cela ne coûte rien, parce que cela coûte mais que personne n’en répond, ou parce que vous n’y croyez pas ? Lequel des trois ? »",
+    "why": "Vous forcez le choix entre trois vraies raisons."
+   }
+  ]
+ },
+ {
+  "slug": "cela-ne-m-interesse-pas",
+  "phase": "cold-call",
+  "objection": "Cela ne m’intéresse pas.",
+  "levelsId": "cc-interet",
+  "hidden": "Un refus de principe vise souvent le démarchage, pas le sujet.",
+  "levels": [
+   {
+    "say": "« Merci d’être franc. Qu’est-ce qui ne vous intéresse pas, au juste ? »",
+    "why": "Vous faites préciser le refus au lieu de le subir."
+   },
+   {
+    "say": "« Vous ne voulez pas être démarché, ou le sujet ne vous concerne pas ? »",
+    "why": "Vous distinguez le refus du canal du refus du sujet."
+   },
+   {
+    "say": "« Dites-moi ce que vous avez déjà en place sur ce point, et je vous dis tout de suite si je vous laisse tranquille. »",
+    "why": "Vous offrez une sortie nette, ce qui baisse la défense."
+   },
+   {
+    "say": "« Si cela ne vous concerne pas, qui s’en occupe ? Je lui parle, vous n’avez rien à faire. »",
+    "why": "Vous repartez avec un nom sans demander d’effort."
+   },
+   {
+    "say": "« Pas intéressé par le sujet, par l’appel ou par moi ? Si c’est le sujet, dites-moi ce qui le rend sans enjeu chez vous : si je n’ai rien à répondre, je raccroche. »",
+    "why": "Vous faites nommer la vraie cause et vous vous engagez à partir si elle est solide."
+   }
+  ]
+ },
+ {
+  "slug": "quel-est-l-objet-de-votre-appel",
+  "phase": "cold-call",
+  "objection": "Quel est l’objet de votre appel ?",
+  "levelsId": "cc-barrage",
+  "hidden": "Le filtre protège l’agenda du décideur : il faut lui donner une raison de transmettre, pas un argumentaire.",
+  "levels": [
+   {
+    "say": "« Un sujet commercial précis, que j’aimerais aborder avec lui directement. Est-il disponible ? »",
+    "why": "Vous restez bref et précis, sans argumentaire."
+   },
+   {
+    "say": "« Qui s’occupe de ce sujet chez vous ? Je préfère parler à la bonne personne plutôt que de vous faire perdre du temps. »",
+    "why": "Vous faites du filtre un allié qui vous oriente."
+   },
+   {
+    "say": "« En une phrase : j’aide des équipes comme la sienne à voir où leurs ventes se bloquent. Quel est le meilleur moment pour le joindre ? »",
+    "why": "Vous donnez une raison de transmettre, pas un discours."
+   },
+   {
+    "say": "« Que me conseillez-vous pour qu’il prenne mon appel : son agenda, un e-mail avant, ou quelqu’un d’autre ? »",
+    "why": "Vous demandez la méthode au lieu de forcer le passage."
+   },
+   {
+    "say": "« Vous filtrez pour lui, donc vous savez ce qui mérite son attention et ce qui le dérange. Qu’est-ce qui le ferait décrocher, et qu’est-ce qui me ferait raccrocher à sa place ? »",
+    "why": "Vous transformez le gardien en conseiller et vous obtenez la règle d’accès."
+   }
+  ]
+ },
+ {
+  "slug": "on-n-a-pas-de-probleme",
+  "phase": "decouverte",
+  "objection": "On n’a pas de problème.",
+  "levelsId": "de-statu-quo",
+  "hidden": "Le statu quo rassure : il faut rendre visible ce qu’il coûte sans le dire à la place de l’acheteur.",
+  "levels": [
+   {
+    "say": "« Tant mieux. Comment cela se passe-t-il concrètement aujourd’hui ? »",
+    "why": "Vous faites décrire le réel avant de le questionner."
+   },
+   {
+    "say": "« Vous vous en sortez : sur quoi, et avec quel effort de vos équipes ? »",
+    "why": "Vous faites sortir l’effort caché derrière le résultat."
+   },
+   {
+    "say": "« Quand cela ne marche pas, que se passe-t-il, et combien de fois par mois ? »",
+    "why": "Vous quantifiez l’exception avec ses chiffres."
+   },
+   {
+    "say": "« Qui d’autre que vous dit que tout va bien, et sur quels chiffres ? »",
+    "why": "Vous testez si le constat est partagé et prouvé."
+   },
+   {
+    "say": "« S’en sortir et bien aller, ce sont deux choses différentes. Qu’est-ce qui vous coûte aujourd’hui sans que personne ne le chiffre : du temps, des deals perdus, ou des personnes qui compensent ? »",
+    "why": "Vous faites nommer le coût invisible du statu quo."
+   }
+  ]
+ },
+ {
+  "slug": "je-ne-peux-pas-vous-donner-ces-informations",
+  "phase": "decouverte",
+  "objection": "Je ne peux pas vous donner ces informations.",
+  "levelsId": "de-informations",
+  "hidden": "Une crainte de confidentialité ou de jugement : il faut baisser le risque perçu avant de poser la suite.",
+  "levels": [
+   {
+    "say": "« Je comprends. Quelle partie vous gêne le plus ? »",
+    "why": "Vous localisez la gêne au lieu de la contourner."
+   },
+   {
+    "say": "« Vous craignez pour la confidentialité, ou que ces données soient utilisées contre vous ? »",
+    "why": "Vous nommez les deux peurs possibles."
+   },
+   {
+    "say": "« Un ordre de grandeur me suffit. Que pouvez-vous me donner sans rien dévoiler de sensible ? »",
+    "why": "Vous baissez l’exigence pour obtenir quelque chose."
+   },
+   {
+    "say": "« Qui peut valider ce que vous partagez, et sous quelle forme ? Un accord de confidentialité vous aiderait-il ? »",
+    "why": "Vous proposez un cadre qui rassure."
+   },
+   {
+    "say": "« Sans vos chiffres, je ne peux rien vous proposer de juste. Qu’est-ce qui vous retient : la confidentialité, la peur d’être jugé, ou le doute sur ce que j’en ferais ? »",
+    "why": "Vous rendez le prix du silence visible et vous faites nommer la vraie peur."
+   }
+  ]
+ },
+ {
+  "slug": "votre-outil-a-l-air-complique",
+  "phase": "demonstration",
+  "objection": "Votre outil a l’air compliqué.",
+  "levelsId": "dm-complexe",
+  "hidden": "L’acheteur imagine l’effort pour ses équipes, pas l’outil lui-même.",
+  "levels": [
+   {
+    "say": "« Merci de me le dire. Qu’est-ce qui vous paraît le plus compliqué ? »",
+    "why": "Vous faites préciser l’écran ou le geste qui inquiète."
+   },
+   {
+    "say": "« Compliqué pour vous, ou pour vos équipes ? Quelle partie les perdrait ? »",
+    "why": "Vous distinguez la crainte personnelle de la crainte d’adoption."
+   },
+   {
+    "say": "« Combien d’actions vos équipes feraient-elles chaque jour ? Je ne montre que celles-là. »",
+    "why": "Vous ramènez la complexité à l’usage quotidien."
+   },
+   {
+    "say": "« Qui serait le plus à l’aise pour l’essayer en premier et entraîner les autres ? »",
+    "why": "Vous identifiez le relais interne."
+   },
+   {
+    "say": "« Compliqué, ou simplement différent de ce que vous faites aujourd’hui ? Si dans un mois vos équipes ne l’utilisent pas, qu’est-ce qui sera en cause : l’outil, la formation, ou personne pour le porter ? »",
+    "why": "Vous mettez l’échec possible sur la table pour le prévenir."
+   }
+  ]
+ },
+ {
+  "slug": "on-fait-deja-ca-avec-excel",
+  "phase": "demonstration",
+  "objection": "On fait déjà ça avec Excel.",
+  "levelsId": "dm-existant",
+  "hidden": "Un outil actuel imparfait mais familier : le vrai concurrent est l’habitude.",
+  "levels": [
+   {
+    "say": "« C’est une bonne base. Comment procédez-vous aujourd’hui ? »",
+    "why": "Vous valorisez l’existant et vous demandez le détail."
+   },
+   {
+    "say": "« Qu’est-ce qui marche bien dans ces fichiers, et quand vous font-ils perdre du temps ? »",
+    "why": "Vous faites ressortir les moments pénibles sans dénigrer."
+   },
+   {
+    "say": "« Combien de personnes les mettent à jour, et combien d’heures par semaine ? »",
+    "why": "Vous chiffrez l’effort réel."
+   },
+   {
+    "say": "« Qui s’appuie sur ces chiffres pour décider, et que se passe-t-il quand celui qui les tient est absent ? »",
+    "why": "Vous faites voir le risque derrière un fichier anodin."
+   },
+   {
+    "say": "« Si votre direction vous demandait demain de justifier un chiffre de ces fichiers devant un comité, le feriez-vous les yeux fermés, ou en espérant que personne ne creuse ? »",
+    "why": "Vous faites ressentir le manque de fiabilité par une situation concrète."
+   }
+  ]
+ },
+ {
+  "slug": "ca-ne-s-integrera-jamais-avec-notre-existant",
+  "phase": "demonstration",
+  "objection": "Ça ne s’intégrera jamais à notre existant.",
+  "levelsId": "dm-integration",
+  "hidden": "Une inquiétude technique, souvent portée par la DSI, qui cache parfois un manque de capacité à mener le projet.",
+  "levels": [
+   {
+    "say": "« Bonne question. Avec quels outils devrait-il se connecter ? »",
+    "why": "Vous faites lister avant de répondre."
+   },
+   {
+    "say": "« Qu’est-ce que l’intégration doit permettre, au minimum, pour que le projet ait du sens ? »",
+    "why": "Vous distinguez l’indispensable du confortable."
+   },
+   {
+    "say": "« Si l’intégration était réglée, resterait-il autre chose qui vous retient ? »",
+    "why": "Vous isolez l’objection."
+   },
+   {
+    "say": "« Qui valide ce type de connexion côté informatique ? Peut-on le rencontrer cette semaine ? »",
+    "why": "Vous faites entrer celui qui décide de la faisabilité."
+   },
+   {
+    "say": "« L’intégration est-elle le vrai blocage, ou la peur d’un projet que personne ne veut piloter ? Si on démarre sans elle sur un petit périmètre, qui s’y oppose, et pourquoi ? »",
+    "why": "Vous faites apparaître le frein humain derrière le frein technique."
+   }
+  ]
+ },
+ {
+  "slug": "mes-equipes-n-adopteront-jamais-ca",
+  "phase": "demonstration",
+  "objection": "Mes équipes n’adopteront jamais ça.",
+  "levelsId": "dm-adoption",
+  "hidden": "Une expérience passée d’outil abandonné : la peur de répéter l’échec pèse plus que l’outil.",
+  "levels": [
+   {
+    "say": "« Cela arrive. Qu’est-ce qui s’est passé avec le dernier outil ? »",
+    "why": "Vous laissez raconter l’échec précédent."
+   },
+   {
+    "say": "« Pourquoi n’a-t-il pas été utilisé : le temps, l’intérêt ou l’accompagnement ? »",
+    "why": "Vous faites nommer la cause réelle."
+   },
+   {
+    "say": "« Si trois personnes l’utilisaient chaque jour pendant un mois, qu’est-ce que cela changerait ? »",
+    "why": "Vous proposez un test limité et un bénéfice attendu."
+   },
+   {
+    "say": "« Qui a le plus d’influence sur vos équipes ? Si elle est convaincue, les autres suivent-ils ? »",
+    "why": "Vous cherchez le relais d’influence."
+   },
+   {
+    "say": "« Vos équipes refusent l’outil, ou refusent que leur activité soit visible ? Si c’est le second cas, qu’ont-elles à perdre à ce qu’on la voie ? »",
+    "why": "Vous faites sortir la vraie résistance : le contrôle, pas l’outil."
+   }
+  ]
+ },
+ {
+  "slug": "ce-n-est-pas-moi-qui-decide",
+  "phase": "qualification",
+  "objection": "Ce n’est pas moi qui décide.",
+  "levelsId": "de-interlocuteur",
+  "hidden": "Parfois vrai, parfois une sortie : dans les deux cas, il faut repartir avec un nom et une introduction.",
+  "levels": [
+   {
+    "say": "« Merci de me le dire. Qui serait la bonne personne ? »",
+    "why": "Vous prenez l’information sans insister."
+   },
+   {
+    "say": "« Qui s’en occupe, et comment le sujet arrive-t-il jusqu’à lui ? »",
+    "why": "Vous comprenez le circuit réel."
+   },
+   {
+    "say": "« Vous subissez pourtant les effets de ce sujet. Que voyez-vous de votre côté ? »",
+    "why": "Vous rendez sa voix légitime avant de passer la main."
+   },
+   {
+    "say": "« Pouvez-vous nous mettre en relation cette semaine, par un e-mail à trois ? Je prépare le texte. »",
+    "why": "Vous rendez l’introduction facile à faire."
+   },
+   {
+    "say": "« Pas la bonne personne, ou pas l’envie de vous engager ? Si le sujet n’est pas le vôtre, qui décide, et pourquoi préférez-vous ne pas me le présenter ? »",
+    "why": "Vous faites dire si c’est un fait ou une dérobade."
+   }
+  ]
+ },
+ {
+  "slug": "on-verra-l-annee-prochaine",
+  "phase": "qualification",
+  "objection": "On verra l’année prochaine.",
+  "levelsId": "cl-plus-tard",
+  "hidden": "Le report est souvent une manière de ne pas dire non : le vrai budget est rarement la raison.",
+  "levels": [
+   {
+    "say": "« Je comprends. À quelle date cela se décide-t-il ? »",
+    "why": "Vous cherchez la date réelle."
+   },
+   {
+    "say": "« Qu’est-ce qui change à ce moment-là pour que le sujet devienne possible ? »",
+    "why": "Vous faites apparaître la condition réelle."
+   },
+   {
+    "say": "« Que coûte le problème d’ici là ? »",
+    "why": "Vous rendez visible le coût du report."
+   },
+   {
+    "say": "« Qui prépare ce budget ? Peut-on inscrire ce projet maintenant, avec vous comme porteur ? »",
+    "why": "Vous cherchez à être dans le dossier avant l’arbitrage."
+   },
+   {
+    "say": "« Si je reviens dans trois mois, le problème sera intact et vous aurez perdu trois mois. Reportez-vous pour une question de budget, ou parce que vous n’êtes pas convaincu ? Dans le premier cas, signons maintenant avec un démarrage différé. »",
+    "why": "Vous séparez le vrai budget du faux et vous proposez la signature différée."
+   }
+  ]
+ },
+ {
+  "slug": "je-dois-en-parler-a-ma-direction",
+  "phase": "qualification",
+  "objection": "Je dois en parler à ma direction.",
+  "levelsId": "pr-direction",
+  "hidden": "Une validation légitime, ou un moyen de gagner du temps : tout dépend de ce que l’acheteur y dira.",
+  "levels": [
+   {
+    "say": "« Bien sûr. Qu’allez-vous lui présenter, et quand ? »",
+    "why": "Vous respectez le circuit et vous demandez une date."
+   },
+   {
+    "say": "« Comment le présenteriez-vous à votre direction, en deux phrases ? »",
+    "why": "Vous entendez sa synthèse : a-t-il compris, y croit-il ?"
+   },
+   {
+    "say": "« Quelles questions va-t-elle poser ? Préparons les réponses ensemble. »",
+    "why": "Vous anticipez et vous vous rendez utile."
+   },
+   {
+    "say": "« Puis-je participer à ce point, ou préparer avec vous une page de décision pour elle ? »",
+    "why": "Vous cherchez à atteindre celui qui décide."
+   },
+   {
+    "say": "« Vous allez la convaincre, ou simplement lui transmettre ? Si elle dit non, qu’aura-t-il manqué ? Dites-le-moi maintenant, on le règle avant votre rendez-vous. »",
+    "why": "Vous faites anticiper l’échec par l’acheteur lui-même."
+   }
+  ]
+ },
+ {
+  "slug": "c-est-trop-cher",
+  "phase": "negociation",
+  "objection": "C’est trop cher.",
+  "levelsId": "pr-cher",
+  "hidden": "Le prix est rarement le vrai sujet : c’est la valeur perçue qui n’est pas posée par l’acheteur.",
+  "levels": [
+   {
+    "say": "« Je comprends. Trop cher par rapport à quoi ? »",
+    "why": "Vous demandez la référence de comparaison."
+   },
+   {
+    "say": "« Le montant dépasse ce que vous aviez en tête. Quel chiffre aviez-vous, et sur quelle base ? »",
+    "why": "Vous obtenez le montant de référence et son origine."
+   },
+   {
+    "say": "« Si le prix était à votre niveau, resterait-il autre chose qui vous retienne ? »",
+    "why": "Vous isolez le prix."
+   },
+   {
+    "say": "« Qui valide ce montant chez vous, et à quoi le compare-t-il : ce que le problème vous coûte aujourd’hui ? »",
+    "why": "Vous replacez le prix dans la décision."
+   },
+   {
+    "say": "« Trop cher : est-ce le prix, le risque que vous prenez en signant, ou une valeur que vous n’avez pas encore bien perçue ? Dites-moi lequel, car je n’y répondrai pas de la même façon. »",
+    "why": "Vous extrayez la vraie cause derrière le mot prix."
+   }
+  ]
+ },
+ {
+  "slug": "votre-concurrent-est-moins-cher",
+  "phase": "negociation",
+  "objection": "Votre concurrent est moins cher.",
+  "levelsId": "pr-concurrent",
+  "hidden": "Une comparaison de prix cache souvent une comparaison que l’acheteur ne sait pas faire sur le fond.",
+  "levels": [
+   {
+    "say": "« Il est normal de comparer. Qu’est-ce qui vous plaît dans leur offre ? »",
+    "why": "Vous faites exprimer ce qui séduit, sans critiquer."
+   },
+   {
+    "say": "« Qu’est-ce que leur offre inclut, et qu’est-ce qu’elle n’inclut pas, selon vous ? »",
+    "why": "Vous ramènez la comparaison à une base commune."
+   },
+   {
+    "say": "« Au-delà du prix, quels trois critères comptent le plus, et lequel pèse le plus ? »",
+    "why": "Vous faites hiérarchiser les critères de décision."
+   },
+   {
+    "say": "« Qui tranche entre les deux offres, et comment devra-t-il justifier son choix ? »",
+    "why": "Vous cherchez le décideur et son besoin de justification."
+   },
+   {
+    "say": "« Si l’offre la moins chère ne couvre pas un besoin clé dans six mois, qui vous le reprochera ? Choisissez-vous un prix, ou prenez-vous un risque que vous n’avez pas chiffré ? »",
+    "why": "Vous faites porter le risque du choix sur l’acheteur, par des questions."
+   }
+  ]
+ },
+ {
+  "slug": "faites-un-effort-sur-le-prix",
+  "phase": "negociation",
+  "objection": "Faites un effort sur le prix.",
+  "levelsId": "ne-remise",
+  "hidden": "Une demande de geste est un test : l’acheteur veut savoir s’il a négocié, pas forcément payer moins.",
+  "levels": [
+   {
+    "say": "« Je comprends. Que souhaitez-vous améliorer dans l’offre ? »",
+    "why": "Vous faites préciser avant de parler chiffre."
+   },
+   {
+    "say": "« Quel montant vous permettrait de dire oui aujourd’hui ? »",
+    "why": "Vous obtenez la cible de l’acheteur."
+   },
+   {
+    "say": "« Je peux étudier un geste si la durée ou le volume augmente. Quelle durée êtes-vous prêt à engager ? »",
+    "why": "Vous reliez la remise à une contrepartie."
+   },
+   {
+    "say": "« Qui valide ce geste chez vous et chez nous, et à quelle date signe-t-on s’il est accordé ? »",
+    "why": "Vous faites apparaître circuit de validation et date."
+   },
+   {
+    "say": "« Si j’obtiens ce geste, signez-vous cette semaine et devenez-vous une référence ? Sinon je garde mon prix. La remise est-elle votre vrai frein, ou négociez-vous par réflexe ? »",
+    "why": "Vous conditionnez le geste et vous testez s’il bloque vraiment."
+   }
+  ]
+ },
+ {
+  "slug": "prouvez-moi-le-retour-sur-investissement",
+  "phase": "negociation",
+  "objection": "Prouvez-moi le retour sur investissement.",
+  "levelsId": "pr-roi",
+  "hidden": "L’acheteur a besoin d’un argument qu’il pourra défendre en interne, pas d’une démonstration de votre part.",
+  "levels": [
+   {
+    "say": "« Bonne question. Quel retour attendez-vous pour que ce soit un bon investissement ? »",
+    "why": "Vous faites définir l’objectif par l’acheteur."
+   },
+   {
+    "say": "« Quels indicateurs devraient bouger pour que vous disiez que cela a fonctionné ? »",
+    "why": "Vous rendez la preuve possible."
+   },
+   {
+    "say": "« Avec vos chiffres actuels, quel gain justifierait la dépense, et en combien de temps ? »",
+    "why": "Vous construisez le calcul avec ses chiffres, pas les vôtres."
+   },
+   {
+    "say": "« Qui valide ce calcul chez vous ? Construisons-le avec lui. »",
+    "why": "Vous associez le valideur au calcul."
+   },
+   {
+    "say": "« Une promesse de retour sans test, c’est du marketing. Fixez deux indicateurs, un seuil, un délai : si je n’y arrive pas, vous arrêtez. Vous signez cela ? »",
+    "why": "Vous retournez la demande de preuve en engagement mesuré."
+   }
+  ]
+ },
+ {
+  "slug": "je-veux-un-engagement-plus-court",
+  "phase": "negociation",
+  "objection": "Je veux un engagement plus court.",
+  "levelsId": "ne-engagement",
+  "hidden": "Une durée longue fait peur : l’acheteur redoute de se tromper et de ne plus pouvoir sortir.",
+  "levels": [
+   {
+    "say": "« Je comprends. Qu’est-ce qui vous inquiète dans un engagement plus long ? »",
+    "why": "Vous cherchez la crainte derrière la demande."
+   },
+   {
+    "say": "« Vous craignez de vous engager avant d’avoir vu les résultats, c’est cela ? »",
+    "why": "Vous reformulez la peur réelle."
+   },
+   {
+    "say": "« Que faudrait-il avoir constaté après trois mois pour prolonger ? »",
+    "why": "Vous faites définir les critères de réussite."
+   },
+   {
+    "say": "« Qui impose cette durée courte : vous, la finance ou les achats ? »",
+    "why": "Vous identifiez qui contraint."
+   },
+   {
+    "say": "« Une durée courte vous protège de quoi : d’un mauvais outil, d’une mauvaise décision, ou d’un échec qu’on vous reprocherait ? Posons des critères écrits : atteints, la durée longue s’applique, sinon vous partez. »",
+    "why": "Vous nommez la peur et vous la transformez en contrat conditionné."
+   }
+  ]
+ },
+ {
+  "slug": "les-achats-exigent-trois-offres",
+  "phase": "negociation",
+  "objection": "Les achats exigent trois offres.",
+  "levelsId": "ne-achats",
+  "hidden": "Une règle interne réelle, qui peut aussi servir à l’acheteur pour faire baisser le prix.",
+  "levels": [
+   {
+    "say": "« Je comprends. Comment se déroule votre procédure d’achat ? »",
+    "why": "Vous faites décrire avant de contourner."
+   },
+   {
+    "say": "« Y a-t-il un seuil au-dessous duquel cette règle ne s’applique pas ? »",
+    "why": "Vous cherchez l’exception."
+   },
+   {
+    "say": "« Sur quels critères comparent-ils les offres, et lesquels pèsent le plus ? »",
+    "why": "Vous apprenez les critères pour y répondre."
+   },
+   {
+    "say": "« Puis-je rencontrer l’acheteur avant qu’il lance la consultation ? »",
+    "why": "Vous influencez le cahier des charges quand c’est encore possible."
+   },
+   {
+    "say": "« Sans cette règle, quel fournisseur retiendriez-vous ? Si c’est nous, qu’est-ce qui vous empêche de nous défendre auprès des achats ? Sinon, qu’est-ce qui nous manque ? »",
+    "why": "Vous obtenez la préférence réelle puis vous aidez à la défendre."
+   }
+  ]
+ },
+ {
+  "slug": "ajoutez-des-options-gratuites-et-on-signe",
+  "phase": "negociation",
+  "objection": "Ajoutez des options gratuites et on signe.",
+  "levelsId": "ne-gratuit",
+  "hidden": "Une demande qui paraît petite pour l’acheteur mais qui peut grignoter la marge et le périmètre.",
+  "levels": [
+   {
+    "say": "« Avec plaisir. Quelles options vous intéressent le plus ? »",
+    "why": "Vous faites prioriser avant de vous engager."
+   },
+   {
+    "say": "« Qu’est-ce que cette option vous permettrait de faire que vous ne pouvez pas faire sans ? »",
+    "why": "Vous faites exprimer la valeur de l’option."
+   },
+   {
+    "say": "« Si j’inclus cette option, signez-vous sur la durée proposée ? »",
+    "why": "Vous associez chaque option à une contrepartie."
+   },
+   {
+    "say": "« Qui valide l’ajout côté interne, et la signature en dépend-elle ? »",
+    "why": "Vous vérifiez que votre geste débloque la décision."
+   },
+   {
+    "say": "« Si je l’inclus, signez-vous avant vendredi et me présentez-vous votre directeur ? Sinon elle reste payante. Est-ce un vrai besoin, ou un moyen de vérifier que vous avez bien négocié ? »",
+    "why": "Vous offrez contre deux engagements et vous testez le besoin réel."
+   }
+  ]
+ },
+ {
+  "slug": "on-doit-encore-reflechir",
+  "phase": "decision",
+  "objection": "On doit encore réfléchir.",
+  "levelsId": "cl-reflechir",
+  "hidden": "Il reste une réserve que l’acheteur n’a pas dite : il faut la faire apparaître plutôt que de le laisser partir avec.",
+  "levels": [
+   {
+    "say": "« Bien sûr. Qu’est-ce qui reste à réfléchir à vos yeux ? »",
+    "why": "Vous faites nommer la réserve."
+   },
+   {
+    "say": "« Quelque chose vous retient encore. Est-ce le contenu, le prix ou le moment ? »",
+    "why": "Vous proposez trois pistes pour la formuler."
+   },
+   {
+    "say": "« Si ce point était réglé, signeriez-vous aujourd’hui ? Y a-t-il autre chose ? »",
+    "why": "Vous isolez la réserve et vérifiez qu’elle est la dernière."
+   },
+   {
+    "say": "« Avec qui allez-vous en parler ? Fixons un point à trois cette semaine pour décider. »",
+    "why": "Vous faites apparaître les autres décideurs et une date."
+   },
+   {
+    "say": "« Réfléchir à quoi exactement : au prix, au risque, ou à un doute que vous ne m’avez pas encore dit ? Donnez-moi une date de réponse. Je préfère un non clair à un silence. »",
+    "why": "Vous acceptez le temps contre une date et un non assumé."
+   }
+  ]
+ },
+ {
+  "slug": "la-securite-et-le-juridique-doivent-valider",
+  "phase": "decision",
+  "objection": "La sécurité et le juridique doivent valider.",
+  "levelsId": "cl-validation",
+  "hidden": "Une étape normale, mais qui devient un point de rupture si elle n’a pas été anticipée.",
+  "levels": [
+   {
+    "say": "« C’est normal. Que doivent-ils vérifier exactement ? »",
+    "why": "Vous faites préciser le contenu de la validation."
+   },
+   {
+    "say": "« Un fournisseur est-il déjà passé par cette validation ? Combien de temps cela a-t-il pris ? »",
+    "why": "Vous apprenez comment elle se passe en pratique."
+   },
+   {
+    "say": "« Je vous remets aujourd’hui nos documents de sécurité et notre projet de contrat : pouvez-vous les envoyer demain ? »",
+    "why": "Vous fournissez tout sans attendre."
+   },
+   {
+    "say": "« Qui examine le dossier ? Peut-on les rencontrer cette semaine ? »",
+    "why": "Vous mettez des noms sur les validateurs."
+   },
+   {
+    "say": "« Quel a été leur dernier motif de refus sur un fournisseur comme nous ? Réglons-le avant l’examen. Ou cette validation est-elle une façon polie de ne pas avancer ? »",
+    "why": "Vous traitez le refus possible avant le dépôt et vous testez la sincérité."
+   }
+  ]
+ },
+ {
+  "slug": "on-reste-avec-la-solution-actuelle",
+  "phase": "decision",
+  "objection": "On reste avec la solution actuelle.",
+  "levelsId": "cl-existant",
+  "hidden": "Un retour en arrière de dernière minute : la peur du changement l’a emporté sur le bénéfice.",
+  "levels": [
+   {
+    "say": "« Je prends note. Qu’est-ce qui a changé depuis notre dernier échange ? »",
+    "why": "Vous faites raconter le basculement sans le contester."
+   },
+   {
+    "say": "« Qu’est-ce qui vous a fait hésiter au dernier moment : un risque, une personne, un chiffre ? »",
+    "why": "Vous cherchez l’événement précis."
+   },
+   {
+    "say": "« Rappelez-moi le problème de départ. La solution actuelle le résout-elle ? »",
+    "why": "Vous ramènez la discussion au problème initial."
+   },
+   {
+    "say": "« Qui a pris cette décision, et sur quelle information ? Puis-je lui présenter ce qui a été validé avec vous ? »",
+    "why": "Vous cherchez la personne qui a fait changer d’avis."
+   },
+   {
+    "say": "« Vous restez par choix, ou par peur du changement ? Dans douze mois, si le problème est toujours là, que direz-vous à votre direction ? Je ne ferme pas la porte. »",
+    "why": "Vous laissez l’acheteur porter la conséquence, sans claquer la porte."
+   }
+  ]
+ }
+]

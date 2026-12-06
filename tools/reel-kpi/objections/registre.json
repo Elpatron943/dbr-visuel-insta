@@ -1,0 +1,16 @@
+[
+ {
+  "date": "2026-12-06",
+  "slug": "c-est-trop-cher",
+  "accroche": "Tu baisses ton prix ? Perdu.",
+  "structure": "interdit",
+  "dossier": "a-publier/2026-12-06-objection-trop-cher"
+ },
+ {
+  "date": "2026-12-07",
+  "slug": "je-n-ai-pas-le-temps",
+  "accroche": "Tu pitches ? Il a raccroché.",
+  "structure": "erreur coûteuse",
+  "dossier": "a-publier/2026-12-07-objection-je-n-ai-pas-le-temps"
+ }
+]
