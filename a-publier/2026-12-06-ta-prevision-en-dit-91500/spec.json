@@ -1,0 +1,35 @@
+{
+ "format": "portrait",
+ "kicker": "PIPELINE · CHIFFRE D'AFFAIRES",
+ "slides": [
+  {"layout": "cover", "title": "Ton pipeline dit 215 000 euros. Ta prévision en dit *91 500*.", "subtitle": "Calculer le chiffre d'affaires à venir à partir du pipeline. Exemple fictif tiré de notre article."},
+  {"layout": "list", "title": "D'abord, la formule de *base*", "subtitle": "Le chiffre d'affaires se calcule hors taxes (définition de l'Insee).", "items": [
+    {"title": "Prix de vente HT x quantité", "text": "Pour chaque produit ou prestation vendu sur la période."},
+    {"title": "Additionner toutes les lignes", "text": "Tu obtiens le chiffre d'affaires brut."},
+    {"title": "Retirer rabais, remises et ristournes", "text": "Tu obtiens le chiffre d'affaires net."}
+  ]},
+  {"layout": "list", "title": "Signé, facturé, encaissé : trois *chiffres*", "subtitle": "Dis toujours lequel tu affiches.", "items": [
+    {"title": "Le chiffre signé", "text": "Les deals gagnés. Avons-nous vendu assez ?"},
+    {"title": "Le chiffre facturé", "text": "Les factures émises. Ce qui entre dans les comptes."},
+    {"title": "Le chiffre encaissé", "text": "Les paiements reçus. L'argent réellement rentré."}
+  ]},
+  {"layout": "list", "title": "Le pipeline pondéré en quatre *étapes*", "items": [
+    {"title": "1. Lister les deals ouverts", "text": "Ceux qui ont une date de closing dans la période."},
+    {"title": "2. Une probabilité par étape", "text": "Tirée de ton historique : la part des deals passés à cette étape gagnés."},
+    {"title": "3. Montant x probabilité", "text": "Pour chaque deal, puis tu additionnes."},
+    {"title": "4. Ajouter le chiffre déjà signé", "text": "Et tu compares le total à l'objectif."}
+  ]},
+  {"layout": "table", "title": "Exemple fictif : quatre deals *ouverts*", "subtitle": "Montants et probabilités de l'exemple de l'article.",
+   "highlight": 4, "head": ["Deal", "Montant", "Étape", "Proba.", "Pondéré"],
+   "rows": [["A", "60 000", "Négociation", "70 %", "42 000"], ["B", "45 000", "Proposition", "50 %", "22 500"], ["C", "80 000", "Démonstration", "30 %", "24 000"], ["D", "30 000", "Découverte", "10 %", "3 000"]]},
+  {"layout": "list", "title": "Le calcul face à l'*objectif*", "subtitle": "Objectif du trimestre : 300 000 euros. Déjà signé : 140 000 euros.", "items": [
+    {"title": "Pipeline pondéré : 91 500 euros", "text": "La somme des quatre montants pondérés."},
+    {"title": "Prévision : 231 500 euros", "text": "140 000 signés plus 91 500 pondérés."},
+    {"title": "Écart : 68 500 euros", "text": "Ajouter des opportunités ou faire avancer le deal C."}
+  ]},
+  {"layout": "compare", "title": "La limite de la *pondération*",
+   "a": {"tag": "L'étape seule", "title": "70 % pour tout deal en négociation", "items": ["Même chance pour chaque deal", "Décideur identifié ou non", "Prévision optimiste"]},
+   "b": {"tag": "Étape et qualification", "title": "Chaque deal lu à part", "items": ["Qui décide, et quand ?", "Le besoin est-il chiffré ?", "Prévision défendable"]}},
+  {"layout": "cta", "title": "Un pipeline gros mais peu qualifié donne une prévision *optimiste*.", "subtitle": "L'article complet : daily-business-review.com/blog/calcul-chiffre-d-affaires", "button": "Essayer DBR Sales"}
+ ]
+}
