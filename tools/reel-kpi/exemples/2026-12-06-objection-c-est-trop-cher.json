@@ -2,9 +2,9 @@
   "slug": "c-est-trop-cher",
   "kicker": "LES RÉPONSES QUI FONT BASCULER",
   "episode": "Épisode 1",
-  "voice": "fr-FR-DeniseNeural",
+  "voice": "fr-FR-Soleil:MAI-Voice-2-Flash",
   "voices": {
-    "commercial": "fr-CH-ArianeNeural",
+    "commercial": "fr-FR-Soleil:MAI-Voice-2-Flash",
     "client": "fr-FR-HenriNeural"
   },
   "rate": "+4%",

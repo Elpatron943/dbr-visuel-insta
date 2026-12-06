@@ -102,13 +102,13 @@ def main():
     obj = next(o for o in json.load(open(os.path.join(HERE, "objections", "objections.json"), encoding="utf-8")) if o["slug"] == slug)
     w = json.load(open(written, encoding="utf-8"))
     lv = obj["levels"]
-    V = {"commercial": "fr-CH-ArianeNeural", "client": "fr-FR-HenriNeural"}
+    V = {"commercial": "fr-FR-Soleil:MAI-Voice-2-Flash", "client": "fr-FR-HenriNeural"}
     n = sum(1 for c in cal if c["date"] <= date)
     o_bare = clean(obj["objection"]).rstrip(".")
     hidden_txt = [spoken(lv[k]["say"])[:44] for k in range(5)]
     spec = {
         "slug": slug, "kicker": "LES RÉPONSES QUI FONT BASCULER", "episode": f"Épisode {n}",
-        "voice": "fr-FR-DeniseNeural", "voices": V, "rate": "+4%",
+        "voice": "fr-FR-Soleil:MAI-Voice-2-Flash", "voices": V, "rate": "+4%",
         "scenes": [
             {"type": "open", "title": "Tu réponds encore :", "card": clean(lv[0]["say"]), "card_size": 66,
              "punch": "quand ton client te dit « " + o_bare + " » ?", "next": "Les plus avancés répondent autrement.",
