@@ -1,0 +1,74 @@
+{
+ "kicker": "DBR TRAINING, LE JEU",
+ "episode": "Simulateur de carrière commerciale",
+ "voice": "fr-FR-Soleil:MAI-Voice-2-Flash",
+ "rate": "+14%",
+ "voices": {
+  "cliente": "fr-FR-VivienneMultilingualNeural"
+ },
+ "scenes": [
+  {
+   "type": "home",
+   "say": [
+    "Tu crois faire partie du top un pour cent des commerciaux ?",
+    "Prouve-le."
+   ]
+  },
+  {
+   "type": "desk",
+   "say": [
+    "Tu commences commercial junior, avec vingt-huit mille euros à signer dans le mois.",
+    "Premier appel."
+   ]
+  },
+  {
+   "type": "call",
+   "initials": "IB",
+   "name": "Inès Bernard",
+   "role": "Directrice commerciale, Solveo",
+   "context": "Appel à froid. La personne décroche après trois sonneries.",
+   "line": "« Oui, c'est à quel sujet ? J'ai deux minutes. »",
+   "options": [
+    "« Je vous appelle parce que plusieurs directions commerciales de votre secteur peinent à fiabiliser leurs prévisions. Est-ce un sujet chez vous ? »",
+    "« Je voulais savoir si vous aviez un projet en ce moment. »",
+    "« Je vous présente rapidement notre solution. »"
+   ],
+   "good": 0,
+   "pick_seg": 3,
+   "say": [
+    "Elle décroche.",
+    {
+     "who": "cliente",
+     "text": "Oui, c'est à quel sujet ? J'ai deux minutes."
+    },
+    "Trois réponses, une seule vraiment bonne.",
+    "Toi, tu choisis laquelle ?"
+   ]
+  },
+  {
+   "type": "debrief",
+   "initials": "IB",
+   "title": "Bien joué",
+   "text": "Une raison d'appeler liée à son métier, puis une question : vous ouvrez la discussion sans réciter.",
+   "result": "Rendez-vous obtenu avec Solveo (22 000 €).",
+   "say": [
+    "Après chaque réponse, le débrief t'explique pourquoi."
+   ]
+  },
+  {
+   "type": "payslip",
+   "say": [
+    "Fin du mois : objectif dépassé.",
+    "Fixe, variable, et accélérateur au-dessus de cent pour cent."
+   ]
+  },
+  {
+   "type": "end",
+   "line": "Le jeu pour s'entraîner à vendre",
+   "say": [
+    "DBR Training. Gratuit sur iPhone et Android.",
+    "Lien en bio."
+   ]
+  }
+ ]
+}
