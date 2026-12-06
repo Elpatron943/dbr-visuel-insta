@@ -22,7 +22,7 @@ Voici les deux premiers niveaux de réponse, sur cinq.
 1 étoile : « Trop cher par rapport à quoi ? » Il te donne une référence, pas sa vraie raison.
 2 étoiles : « Le montant dépasse ce que vous aviez en tête. Quel chiffre aviez-vous, et sur quelle base ? » Tu obtiens son chiffre et d'où il vient.
 
-Les niveaux 3, 4 et 5 : https://daily-business-review.com/punchlines/c-est-trop-cher/#niveaux/punchlines/c-est-trop-cher/#niveaux
+Les niveaux 3, 4 et 5 : https://daily-business-review.com/punchlines/c-est-trop-cher/#niveaux
 
 ## X
 « C'est trop cher. » Tu baisses ton prix ? Perdu. Deux niveaux de réponse sur cinq ici, les trois meilleurs : https://daily-business-review.com/punchlines/c-est-trop-cher/#niveaux
