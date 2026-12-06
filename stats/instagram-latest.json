@@ -1,19 +1,34 @@
 {
- "at": "2026-12-05T14:24:08.209Z",
+ "at": "2026-12-06T14:26:34.531Z",
  "account": {
   "username": "aryanadbr",
   "followers": 550,
   "following": 1069,
-  "media_count": 29
+  "media_count": 30
  },
  "last_7_days": {
-  "reach": 199,
-  "views": 507,
-  "accounts_engaged": 0,
-  "total_interactions": 0,
+  "reach": 190,
+  "views": 548,
+  "accounts_engaged": 1,
+  "total_interactions": 1,
   "follows_and_unfollows": null
  },
  "media": [
+  {
+   "permalink": "https://www.instagram.com/reel/Dgme_U9MA2c/",
+   "type": "REELS",
+   "at": "2026-12-06T09:01:33+0000",
+   "first_line": "« C'est trop cher. » Tu baisses ton prix ? Tu as déjà perdu.",
+   "likes": 0,
+   "comments": 1,
+   "reach": 63,
+   "views": 77,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 7572,
+   "ig_reels_video_view_total_time": 477071
+  },
   {
    "permalink": "https://www.instagram.com/p/Dgj0nK9iGCd/",
    "type": "FEED",
@@ -21,8 +36,8 @@
    "first_line": "« Ils vont gagner du temps. » Ce n'est pas un Metrics.",
    "likes": 0,
    "comments": 0,
-   "reach": 1,
-   "views": 3,
+   "reach": 3,
+   "views": 6,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0
@@ -34,13 +49,13 @@
    "first_line": "Trois semaines sans nouvelles depuis la démo. Quatrième appel, encore la messagerie. Tu as 7 secondes pour choisir ton m",
    "likes": 0,
    "comments": 0,
-   "reach": 27,
-   "views": 31,
+   "reach": 56,
+   "views": 64,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 2599,
-   "ig_reels_video_view_total_time": 70196
+   "ig_reels_avg_watch_time": 1990,
+   "ig_reels_video_view_total_time": 115432
   },
   {
    "permalink": "https://www.instagram.com/reel/Dgh0348M9TV/",
@@ -49,13 +64,13 @@
    "first_line": "Le DAF : « Un geste sur les délais de paiement, à 60 jours, et on avance. » Tu as 7 secondes.",
    "likes": 0,
    "comments": 0,
-   "reach": 9,
-   "views": 11,
+   "reach": 10,
+   "views": 12,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 2242,
-   "ig_reels_video_view_total_time": 22428
+   "ig_reels_avg_watch_time": 2115,
+   "ig_reels_video_view_total_time": 23270
   },
   {
    "permalink": "https://www.instagram.com/reel/DghGJ2dI7-t/",
@@ -124,13 +139,13 @@
    "first_line": "Le client ne défend pas ton calcul. Il défend le sien.",
    "likes": 0,
    "comments": 0,
-   "reach": 14,
-   "views": 16,
+   "reach": 15,
+   "views": 17,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 5984,
-   "ig_reels_video_view_total_time": 89767
+   "ig_reels_avg_watch_time": 5903,
+   "ig_reels_video_view_total_time": 94460
   },
   {
    "permalink": "https://www.instagram.com/reel/DgUVqLMI-Lv/",
@@ -361,21 +376,6 @@
    "saved": 0,
    "shares": 0,
    "total_interactions": 2
-  },
-  {
-   "permalink": "https://www.instagram.com/reel/DfAvEIpEn6l/",
-   "type": "REELS",
-   "at": "2026-10-27T20:39:29+0000",
-   "first_line": "Commercial B2B : plus tu vises large, moins tu signes.",
-   "likes": 4,
-   "comments": 0,
-   "reach": 123,
-   "views": 153,
-   "saved": 2,
-   "shares": 1,
-   "total_interactions": 8,
-   "ig_reels_avg_watch_time": 4780,
-   "ig_reels_video_view_total_time": 635774
   }
  ],
  "errors": []
