@@ -1,0 +1,91 @@
+{
+  "slug": "kpi-directeur-de-la-transformation",
+  "kicker": "UN KPI, UN MÉTIER",
+  "episode": "Métier 5/72",
+  "voice": "fr-CH-ArianeNeural",
+  "rate": "+4%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Tu veux signer avec un directeur de la transformation ?",
+      "card": "Ta solution",
+      "punch": "Il s'en fout.",
+      "next": "Voici ce qui l'intéresse",
+      "say": [
+        "Tu veux signer avec un directeur de la transformation ?",
+        "Il se fout de ta solution.",
+        "Voici ce qui l'intéresse."
+      ]
+    },
+    {
+      "type": "kpi",
+      "name": "Adoption",
+      "what": "Équipes qui utilisent vraiment",
+      "value": 47.0,
+      "decimals": 0,
+      "unit": "% des cibles",
+      "target": "Objectif 80 %",
+      "alert": "Alerte sous 50 %",
+      "fill": 0.59,
+      "status": "En alerte",
+      "say": "L'adoption de ses outils : quarante-sept pour cent des équipes ciblées, pour un objectif de quatre-vingts."
+    },
+    {
+      "type": "ask",
+      "title": "La question à lui poser",
+      "question": "« Quel taux d'adoption atteignent vos derniers outils à trois mois, et qu'est-ce qui a manqué sur le moins utilisé ? »",
+      "say": "La question à lui poser : quel taux d'adoption atteignent vos derniers outils à trois mois ?"
+    },
+    {
+      "type": "grid",
+      "title": "Ses 6 KPI",
+      "tiles": [
+        [
+          "Adoption",
+          "47 % des cibles",
+          1
+        ],
+        [
+          "Gains de productivité",
+          "1,4 M€ par an",
+          2
+        ],
+        [
+          "Délai de retour",
+          "26 mois",
+          3
+        ],
+        [
+          "Projets livrés",
+          "64 % du portefeuille",
+          0
+        ],
+        [
+          "Retour des programmes",
+          "1,6 x",
+          0
+        ],
+        [
+          "Processus digitalisés",
+          "41 %",
+          0
+        ]
+      ],
+      "hidden": "Les 3 autres sont sous le lien",
+      "say": [
+        "Il en suit cinq autres.",
+        "Ses gains de productivité.",
+        "Le temps qu'il faut pour rembourser un projet."
+      ]
+    },
+    {
+      "type": "end",
+      "warn": "Ta solution ne touche aucun de ses KPI ?",
+      "warn2": "Aucune sensibilité.",
+      "line": "Ses priorités 2027 et ses KPI",
+      "site": "daily-business-review.com",
+      "cta": "Lien en bio",
+      "say": "Si ta solution ne touche aucun de ses indicateurs, il n'aura aucune sensibilité. Ses priorités 2027 sont sous ce lien."
+    }
+  ]
+}

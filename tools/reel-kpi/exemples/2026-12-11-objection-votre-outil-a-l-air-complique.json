@@ -1,0 +1,108 @@
+{
+  "slug": "votre-outil-a-l-air-complique",
+  "kicker": "L'OBJECTION EN 5 NIVEAUX",
+  "episode": "Épisode 4",
+  "voice": "fr-FR-DeniseNeural",
+  "voices": {
+    "commercial": "fr-CH-ArianeNeural",
+    "client": "fr-FR-HenriNeural"
+  },
+  "rate": "+4%",
+  "scenes": [
+    {
+      "type": "open",
+      "title": "Le client te dit :",
+      "card": "« Votre outil a l'air compliqué. »",
+      "punch": "Tu refais la démo ? Raté.",
+      "next": "Les 2 premiers niveaux sur 5",
+      "punch_seg": 2,
+      "next_seg": 3,
+      "say": [
+        "Le client te dit :",
+        {
+          "who": "client",
+          "text": "Votre outil a l'air compliqué."
+        },
+        "Si tu refais toute la démo, tu l'as perdu.",
+        "Voici les deux premiers niveaux, sur cinq."
+      ]
+    },
+    {
+      "type": "level",
+      "stars": 1,
+      "label": "1 étoile",
+      "answer": "« Merci de me le dire. Qu'est-ce qui vous paraît le plus compliqué ? »",
+      "why": "Tu fais préciser l'écran qui l'inquiète.",
+      "say": [
+        "Une étoile.",
+        {
+          "who": "commercial",
+          "text": "Merci de me le dire. Qu'est-ce qui vous paraît le plus compliqué ?"
+        }
+      ]
+    },
+    {
+      "type": "level",
+      "stars": 2,
+      "label": "2 étoiles",
+      "answer": "« Compliqué pour vous, ou pour vos équipes ? Quelle partie les perdrait ? »",
+      "why": "Tu sépares sa crainte de celle de ses équipes.",
+      "say": [
+        "Deux étoiles.",
+        {
+          "who": "commercial",
+          "text": "Compliqué pour vous, ou pour vos équipes ? Quelle partie les perdrait ?"
+        }
+      ]
+    },
+    {
+      "type": "ladder",
+      "title": "Les 5 niveaux",
+      "hidden": "Niveaux 3, 4 et 5 : sous le lien",
+      "rows": [
+        [
+          1,
+          "Qu'est-ce qui vous paraît compliqué ?",
+          true
+        ],
+        [
+          2,
+          "Compliqué pour vous, ou pour vos équipes ?",
+          true
+        ],
+        [
+          3,
+          "Combien d'actions vos équipes feraient-elles",
+          false
+        ],
+        [
+          4,
+          "Qui serait le plus à l'aise pour l'essayer e",
+          false
+        ],
+        [
+          5,
+          "Compliqué, ou simplement différent de ce que",
+          false
+        ]
+      ],
+      "say": [
+        "Et les niveaux trois, quatre et cinq ?",
+        "Ils sont sous ce lien, avec toutes les autres objections."
+      ]
+    },
+    {
+      "type": "close",
+      "line": "Et toi, ta réponse vaut combien d'étoiles ?",
+      "sub": "Dis-le en commentaire",
+      "sub_seg": 1,
+      "site_seg": 1,
+      "site": "daily-business-review.com",
+      "cta": "Lien en bio",
+      "say": [
+        "Et toi, ta réponse vaut combien d'étoiles ?",
+        "Dis-le en commentaire."
+      ]
+    }
+  ]
+}

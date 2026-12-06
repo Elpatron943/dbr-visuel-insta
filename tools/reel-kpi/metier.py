@@ -34,8 +34,18 @@ NUM = ["zéro", "un", "deux", "trois", "quatre", "cinq", "six", "sept", "huit", 
 def main():
     date, written = sys.argv[1], sys.argv[2]
     w = json.load(open(written, encoding="utf-8"))
+    plan = json.load(open(os.path.join(HERE, "metiers", "planning.json"), encoding="utf-8"))
+    ep = next(i for i, x in enumerate(plan) if x["date"] == date)
+    pe = plan[ep]
+    w.setdefault("slug", pe["article"])
+    w.setdefault("episode", ep + 1)
+    w.setdefault("question", "« " + pe["question_5_etoiles"].replace("\u2019", "'") + " »")
     dash = json.load(open(os.path.join(HERE, "metiers", "dash", w["slug"] + ".json"), encoding="utf-8"))
     tiles = dash["tiles"]
+    names = [x[0] for x in tiles]
+    if "kpi" not in w:
+        w["kpi"] = names.index(pe["kpi"]["nom"])
+    w["reveal"] = [names.index(r) if isinstance(r, str) else r for r in w["reveal"]]
     t = tiles[w["kpi"]]
     val, unit = (t[1].split("|") + [""])[:2]
     try:
@@ -52,9 +62,9 @@ def main():
     scenes = [
         {"type": "hook", "title": f"Tu veux signer avec un {w['metier']} ?", "card": "Ta solution", "punch": "Il s'en fout.",
          "next": "Voici ce qui l'intéresse",
-         "say": f"Tu veux signer avec {w['metier_say']} ? Il se fout de ta solution. Voici ce qui l'intéresse."},
+         "say": [f"Tu veux signer avec {w['metier_say']} ?", "Il se fout de ta solution.", "Voici ce qui l'intéresse."]},
         {"type": "kpi", "name": w.get("kpi_name", t[0]), "what": w.get("kpi_what", t[7]),
-         "value": num, "decimals": 1 if "," in val else 0, "unit": unit, "target": t[2], "alert": t[3],
+         "value": num, "decimals": len(val.split(",")[1]) if "," in val else 0, "unit": unit, "target": t[2], "alert": t[3],
          "fill": max(0.05, min(1.0, t[6] / 100)), "status": status, "say": w["kpi_say"]},
     ]
     if w.get("money"):
@@ -80,6 +90,48 @@ def main():
     if os.path.exists(os.path.join(HERE, "signature.mp3")):
         cmd += ["--music", os.path.join(HERE, "signature.mp3")]
     subprocess.run(cmd, check=True)
+    url = pe["lien_article"]
+    kv = f"{val} {unit}".strip()
+    q = w["question"]
+    m = w["metier_say"]
+    leg = f"""# Un KPI, un métier : {pe['metier']} (épisode {w['episode']})
+
+Article : {url}
+
+## Instagram
+Tu veux signer avec {m} ? Il se fout de ta solution. Voici ce qui l'intéresse.
+
+Son KPI du moment : {w.get('kpi_name', t[0])}, à {kv} ({t[2].lower()}). La question à lui poser en rendez-vous : {q}
+
+Si ta solution ne touche aucun de ses KPI, il n'aura aucune sensibilité. Ses {len(tiles)} KPI et ses priorités 2027 : daily-business-review.com, lien en bio.
+
+Valeurs d'exemple fictives.
+
+#vente #venteb2b #KPI #prospection #commercial #sales #businessdeveloper
+
+## TikTok
+Tu veux signer avec {m} ? Il se fout de ta solution. Voici ce qui l'intéresse. Ses {len(tiles)} KPI : lien en bio.
+#vente #venteb2b #KPI #commercial #sales
+
+## LinkedIn
+Tu veux signer avec {m} ? Il se fout de ta solution.
+Voici ce qui l'intéresse vraiment.
+
+Son KPI du moment : {w.get('kpi_name', t[0])}, à {kv} ({t[2].lower()}, exemple fictif).
+La question à lui poser : {q}
+
+Si ta solution ne touche aucun de ses KPI, il n'aura aucune sensibilité. Ses {len(tiles)} KPI et ses priorités 2027 :
+{url}
+
+## X
+Tu veux signer avec {m} ? Il se fout de ta solution. Lui, il regarde son {w.get('kpi_name', t[0]).lower()}. Ses {len(tiles)} KPI : {url}
+
+## YouTube Shorts
+Titre : Tu veux signer avec {m} ? Voici ce qui l'intéresse #shorts
+Description : Son KPI du moment et la question à lui poser en rendez-vous. Ses {len(tiles)} KPI et ses priorités 2027 : {url}
+#shorts #vente #KPI #commercial
+"""
+    open(os.path.join(folder, "legendes.md"), "w", encoding="utf-8").write(leg)
     print(folder)
     print(f"https://daily-business-review.com/blog/{w['slug']}")
 

@@ -1,0 +1,14 @@
+{
+ "metier": "acheteur catégorie",
+ "metier_say": "un acheteur catégorie",
+ "kpi_say": "Sa mise en concurrence : soixante-deux pour cent des dépenses, pour un objectif de quatre-vingts.",
+ "question_say": "La question à lui poser : quels critères pèsent le plus dans votre grille, et pouvons-nous les revoir avant la remise des offres ?",
+ "reveal": [
+  "Économies négociées",
+  "Délai de traitement"
+ ],
+ "reveal_say": [
+  "Ses économies négociées.",
+  "Son délai entre le besoin et la commande."
+ ]
+}

@@ -1,0 +1,108 @@
+{
+  "slug": "votre-concurrent-est-moins-cher",
+  "kicker": "L'OBJECTION EN 5 NIVEAUX",
+  "episode": "Épisode 6",
+  "voice": "fr-FR-DeniseNeural",
+  "voices": {
+    "commercial": "fr-CH-ArianeNeural",
+    "client": "fr-FR-HenriNeural"
+  },
+  "rate": "+4%",
+  "scenes": [
+    {
+      "type": "open",
+      "title": "Le client te dit :",
+      "card": "« Votre concurrent est moins cher. »",
+      "punch": "Tu t'alignes ? Marge perdue.",
+      "next": "Les 2 premiers niveaux sur 5",
+      "punch_seg": 2,
+      "next_seg": 3,
+      "say": [
+        "Le client te dit :",
+        {
+          "who": "client",
+          "text": "Votre concurrent est moins cher."
+        },
+        "Si tu t'alignes sur son prix, tu viens de brader ta marge.",
+        "Voici les deux premiers niveaux, sur cinq."
+      ]
+    },
+    {
+      "type": "level",
+      "stars": 1,
+      "label": "1 étoile",
+      "answer": "« Il est normal de comparer. Qu'est-ce qui vous plaît dans leur offre ? »",
+      "why": "Tu lui fais dire ce qui le séduit, sans critiquer.",
+      "say": [
+        "Une étoile.",
+        {
+          "who": "commercial",
+          "text": "Il est normal de comparer. Qu'est-ce qui vous plaît dans leur offre ?"
+        }
+      ]
+    },
+    {
+      "type": "level",
+      "stars": 2,
+      "label": "2 étoiles",
+      "answer": "« Qu'est-ce que leur offre inclut, et qu'est-ce qu'elle n'inclut pas, selon vous ? »",
+      "why": "Tu ramènes la comparaison sur une base commune.",
+      "say": [
+        "Deux étoiles.",
+        {
+          "who": "commercial",
+          "text": "Qu'est-ce que leur offre inclut, et qu'est-ce qu'elle n'inclut pas, selon vous ?"
+        }
+      ]
+    },
+    {
+      "type": "ladder",
+      "title": "Les 5 niveaux",
+      "hidden": "Niveaux 3, 4 et 5 : sous le lien",
+      "rows": [
+        [
+          1,
+          "Qu'est-ce qui vous plaît dans leur offre ?",
+          true
+        ],
+        [
+          2,
+          "Qu'inclut-elle, et que n'inclut-elle pas ?",
+          true
+        ],
+        [
+          3,
+          "Au-delà du prix, quels trois critères compte",
+          false
+        ],
+        [
+          4,
+          "Qui tranche entre les deux offres, et commen",
+          false
+        ],
+        [
+          5,
+          "Si l'offre la moins chère ne couvre pas un b",
+          false
+        ]
+      ],
+      "say": [
+        "Et les niveaux trois, quatre et cinq ?",
+        "Ils sont sous ce lien, avec toutes les autres objections."
+      ]
+    },
+    {
+      "type": "close",
+      "line": "Et toi, ta réponse vaut combien d'étoiles ?",
+      "sub": "Dis-le en commentaire",
+      "sub_seg": 1,
+      "site_seg": 1,
+      "site": "daily-business-review.com",
+      "cta": "Lien en bio",
+      "say": [
+        "Et toi, ta réponse vaut combien d'étoiles ?",
+        "Dis-le en commentaire."
+      ]
+    }
+  ]
+}

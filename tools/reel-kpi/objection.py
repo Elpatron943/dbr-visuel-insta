@@ -9,7 +9,9 @@ Usage (depuis la racine du dépôt) :
    "punch_say": "la même idée dite par la voix",
    "why1": "pourquoi la réponse 1 étoile, en une phrase, tutoiement",
    "why2": "pourquoi la réponse 2 étoiles, en une phrase, tutoiement",
-   "short": ["niveau 1 en 45 caractères au plus", "niveau 2 en 45 caractères au plus"]}
+   "short": ["niveau 1 en 45 caractères au plus", "niveau 2 en 45 caractères au plus"],
+   "structure": "structure d'accroche (dbr-hooks)", "score": 21}
+Écrit aussi legendes.md (5 réseaux) et ajoute la ligne du jour à objections/registre.json.
 L'objection et ses cinq réponses viennent de objections/objections.json (copie de src/data/objectionLevels.ts du
 site, base Skills de l'app). Le slug du jour vient de objections/calendrier.json. Musique : tools/reel-kpi/signature.mp3
 si le fichier existe, sinon aucune.
@@ -30,6 +32,62 @@ def clean(s):
 
 def spoken(s):
     return re.sub(r"[«»]", "", clean(s)).replace("  ", " ").strip()
+
+
+PHASES = {"cold-call": "du cold call", "decouverte": "de la découverte", "qualification": "de la qualification",
+          "demonstration": "de la démo", "negociation": "de la négociation", "decision": "de la décision",
+          "closing": "du closing"}
+TAGS = {"cold-call": "#coldcall #prospection", "decouverte": "#decouverte #questionnement",
+        "qualification": "#qualification #decideur", "demonstration": "#demo #avantvente",
+        "negociation": "#negociation #prix", "decision": "#closing #decision", "closing": "#closing #decision"}
+
+
+def legendes(obj, w):
+    o = clean(obj["objection"])
+    o_q = o.rstrip(".")
+    lv = obj["levels"]
+    url = f"https://daily-business-review.com/punchlines/{obj['slug']}/#niveaux"
+    ph = PHASES.get(obj.get("phase"), "de la vente")
+    tags = TAGS.get(obj.get("phase"), "#vente")
+    low = lambda t: t[0].lower() + t[1:]
+    return f"""# L'objection en 5 niveaux : « {o} »
+
+Page des 5 niveaux : {url}
+
+## Instagram
+« {o} » {w["punch_say"]}
+
+Voici les deux premiers niveaux de réponse, sur cinq. Au niveau 1, {low(w["why1"]).rstrip(".")}. Au niveau 2, {low(w["why2"])}
+
+Les niveaux 3, 4 et 5 sont sur daily-business-review.com, lien en bio.
+
+Et toi, ta réponse vaut combien d'étoiles ? Dis-le en commentaire.
+
+#vente #venteb2b {tags} #objection #commercial #sales #businessdeveloper
+
+## TikTok
+« {o} » {w["punch"]} Les niveaux 1 et 2 sont ici, les 3 meilleurs sont sous le lien en bio.
+#vente {tags} #commercial #sales
+
+## LinkedIn
+« {o} » {w["punch_say"]}
+Voici les deux premiers niveaux de réponse, sur cinq.
+
+1 étoile : {clean(lv[0]["say"])} {w["why1"]}
+2 étoiles : {clean(lv[1]["say"])} {w["why2"]}
+
+Les niveaux 3, 4 et 5 : {url}
+
+## X
+« {o} » {w["punch"]} Deux niveaux de réponse sur cinq ici, les trois meilleurs : {url}
+
+## YouTube Shorts
+Titre : « {o_q} » : les 2 premiers niveaux de réponse sur 5 #shorts
+Description : L'objection {ph}, niveaux 1 et 2. Les niveaux 3, 4 et 5 : {url}
+#shorts #vente #objection {tags.split()[0]}
+
+Accroche : {w.get("structure", "?")} · {w.get("score", "?")}/25
+"""
 
 
 def main():
@@ -74,6 +132,12 @@ def main():
     if os.path.exists(music):
         cmd += ["--music", music]
     subprocess.run(cmd, check=True)
+    open(os.path.join(folder, "legendes.md"), "w", encoding="utf-8").write(legendes(obj, w))
+    reg_p = os.path.join(HERE, "objections", "registre.json")
+    reg = [r for r in json.load(open(reg_p, encoding="utf-8")) if r["date"] != date]
+    reg.append({"date": date, "slug": slug, "accroche": w["punch"], "structure": w.get("structure", ""),
+                "dossier": f"a-publier/{date}-objection-{slug}"})
+    json.dump(sorted(reg, key=lambda r: r["date"]), open(reg_p, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(folder)
     print(f"https://daily-business-review.com/punchlines/{slug}/#niveaux")
 

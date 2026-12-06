@@ -1,0 +1,91 @@
+{
+  "slug": "kpi-directeur-de-la-strategie",
+  "kicker": "UN KPI, UN MÉTIER",
+  "episode": "Métier 1/72",
+  "voice": "fr-CH-ArianeNeural",
+  "rate": "+4%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Tu veux signer avec un directeur de la stratégie ?",
+      "card": "Ta solution",
+      "punch": "Il s'en fout.",
+      "next": "Voici ce qui l'intéresse",
+      "say": [
+        "Tu veux signer avec un directeur de la stratégie ?",
+        "Il se fout de ta solution.",
+        "Voici ce qui l'intéresse."
+      ]
+    },
+    {
+      "type": "kpi",
+      "name": "Délai de décision",
+      "what": "De l'étude à l'arbitrage",
+      "value": 11.0,
+      "decimals": 0,
+      "unit": "semaines",
+      "target": "Objectif 6 semaines",
+      "alert": "Alerte au-delà de 12",
+      "fill": 0.55,
+      "status": "À surveiller",
+      "say": "Son délai de décision : onze semaines entre l'étude et l'arbitrage, pour un objectif de six."
+    },
+    {
+      "type": "ask",
+      "title": "La question à lui poser",
+      "question": "« Ce benchmark doit déboucher sur quelle décision, et à quelle date votre comité l'attend-il ? »",
+      "say": "La question à lui poser : ce benchmark doit déboucher sur quelle décision, et à quelle date ?"
+    },
+    {
+      "type": "grid",
+      "title": "Ses 6 KPI",
+      "tiles": [
+        [
+          "Délai de décision",
+          "11 semaines",
+          1
+        ],
+        [
+          "Avancement des initiatives",
+          "58 % des jalons",
+          2
+        ],
+        [
+          "Synergies réalisées",
+          "1,2 M€ par an",
+          3
+        ],
+        [
+          "Croissance externe",
+          "1 opération",
+          0
+        ],
+        [
+          "CA nouvelles activités",
+          "6 % du CA",
+          0
+        ],
+        [
+          "Part de marché ciblée",
+          "14 %",
+          0
+        ]
+      ],
+      "hidden": "Les 3 autres sont sous le lien",
+      "say": [
+        "Il en suit cinq autres.",
+        "L'avancement de ses initiatives.",
+        "Les synergies de ses acquisitions."
+      ]
+    },
+    {
+      "type": "end",
+      "warn": "Ta solution ne touche aucun de ses KPI ?",
+      "warn2": "Aucune sensibilité.",
+      "line": "Ses priorités 2027 et ses KPI",
+      "site": "daily-business-review.com",
+      "cta": "Lien en bio",
+      "say": "Si ta solution ne touche aucun de ses indicateurs, il n'aura aucune sensibilité. Ses priorités 2027 sont sous ce lien."
+    }
+  ]
+}

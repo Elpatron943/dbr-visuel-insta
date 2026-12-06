@@ -1,0 +1,101 @@
+{
+  "slug": "kpi-charge-de-recrutement",
+  "kicker": "UN KPI, UN MÉTIER",
+  "episode": "Métier 4/72",
+  "voice": "fr-CH-ArianeNeural",
+  "rate": "+4%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Tu veux signer avec un chargé de recrutement ?",
+      "card": "Ta solution",
+      "punch": "Il s'en fout.",
+      "next": "Voici ce qui l'intéresse",
+      "say": [
+        "Tu veux signer avec un chargé de recrutement ?",
+        "Il se fout de ta solution.",
+        "Voici ce qui l'intéresse."
+      ]
+    },
+    {
+      "type": "kpi",
+      "name": "Postes ouverts depuis 60 jours",
+      "what": "Postes difficiles à pourvoir",
+      "value": 14.0,
+      "decimals": 0,
+      "unit": "postes",
+      "target": "Objectif moins de 5",
+      "alert": "Alerte au-delà de 15",
+      "fill": 0.36,
+      "status": "À surveiller",
+      "say": "Ses postes ouverts depuis plus de soixante jours : quatorze, pour un objectif de moins de cinq."
+    },
+    {
+      "type": "ask",
+      "title": "La question à lui poser",
+      "question": "« Justement : combien de ces postes sont ouverts depuis plus de soixante jours, et qu'est-ce qui les bloque ? »",
+      "say": "La question à lui poser : combien de postes sont ouverts depuis plus de soixante jours, et qu'est-ce qui les bloque ?"
+    },
+    {
+      "type": "grid",
+      "title": "Ses 8 KPI",
+      "tiles": [
+        [
+          "Postes ouverts depuis 60 jours",
+          "14 postes",
+          1
+        ],
+        [
+          "Délai de recrutement",
+          "58 jours",
+          2
+        ],
+        [
+          "Coût par recrutement",
+          "6 800 €",
+          3
+        ],
+        [
+          "Qualité des recrutements",
+          "82 %",
+          0
+        ],
+        [
+          "Acceptation des offres",
+          "71 %",
+          0
+        ],
+        [
+          "Expérience candidat",
+          "6,8 sur 10",
+          0
+        ],
+        [
+          "Candidatures par poste",
+          "24 candidatures",
+          0
+        ],
+        [
+          "Recrutés par cooptation",
+          "12 % des embauches",
+          0
+        ]
+      ],
+      "hidden": "Les 5 autres sont sous le lien",
+      "say": [
+        "Il en suit sept autres.",
+        "Son délai de recrutement.",
+        "Ce que lui coûte chaque embauche."
+      ]
+    },
+    {
+      "type": "end",
+      "warn": "Ta solution ne touche aucun de ses KPI ?",
+      "warn2": "Aucune sensibilité.",
+      "line": "Ses priorités 2027 et ses KPI",
+      "site": "daily-business-review.com",
+      "cta": "Lien en bio",
+      "say": "Si ta solution ne touche aucun de ses indicateurs, il n'aura aucune sensibilité. Ses priorités 2027 sont sous ce lien."
+    }
+  ]
+}

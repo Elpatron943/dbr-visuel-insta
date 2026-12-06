@@ -1,0 +1,12 @@
+{
+ "punch": "Réfléchir ? Souvent un non.",
+ "punch_say": "Souvent, ça veut dire non. Sauf si tu poses la bonne question.",
+ "why1": "Tu lui fais nommer sa réserve.",
+ "why2": "Tu lui donnes trois pistes pour la formuler.",
+ "short": [
+  "Qu'est-ce qui reste à réfléchir ?",
+  "Le contenu, le prix ou le moment ?"
+ ],
+ "structure": "vérité qui dérange",
+ "score": 21
+}

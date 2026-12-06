@@ -1,0 +1,101 @@
+{
+  "slug": "kpi-daf",
+  "kicker": "UN KPI, UN MÉTIER",
+  "episode": "Métier 2/72",
+  "voice": "fr-CH-ArianeNeural",
+  "rate": "+4%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Tu veux signer avec un DAF ?",
+      "card": "Ta solution",
+      "punch": "Il s'en fout.",
+      "next": "Voici ce qui l'intéresse",
+      "say": [
+        "Tu veux signer avec un DAF ?",
+        "Il se fout de ta solution.",
+        "Voici ce qui l'intéresse."
+      ]
+    },
+    {
+      "type": "kpi",
+      "name": "Trésorerie disponible",
+      "what": "Cash disponible sur les comptes",
+      "value": 3.2,
+      "decimals": 1,
+      "unit": "M€",
+      "target": "Objectif 3,0 M€",
+      "alert": "Alerte sous 2,0 M€",
+      "fill": 1.0,
+      "status": "Dans l'objectif",
+      "say": "Sa trésorerie disponible : trois virgule deux millions d'euros, et il la regarde tous les jours."
+    },
+    {
+      "type": "ask",
+      "title": "La question à lui poser",
+      "question": "« Comparé à quoi ? Combien de trésorerie dort aujourd'hui dans vos créances en retard ? »",
+      "say": "La question à lui poser : combien de trésorerie dort aujourd'hui dans vos créances en retard ?"
+    },
+    {
+      "type": "grid",
+      "title": "Ses 8 KPI",
+      "tiles": [
+        [
+          "Trésorerie disponible",
+          "3,2 M€",
+          1
+        ],
+        [
+          "DSO",
+          "58 jours",
+          2
+        ],
+        [
+          "Délai de clôture",
+          "8 jours ouvrés",
+          3
+        ],
+        [
+          "Free cash flow",
+          "1,1 M€",
+          0
+        ],
+        [
+          "BFR",
+          "47 jours de CA",
+          0
+        ],
+        [
+          "Marge brute",
+          "34 %",
+          0
+        ],
+        [
+          "Budget EBITDA atteint",
+          "92 %",
+          0
+        ],
+        [
+          "Écart du forecast",
+          "6 %",
+          0
+        ]
+      ],
+      "hidden": "Les 5 autres sont sous le lien",
+      "say": [
+        "Il en suit sept autres.",
+        "Son délai d'encaissement client.",
+        "Le délai de clôture de ses comptes."
+      ]
+    },
+    {
+      "type": "end",
+      "warn": "Ta solution ne touche aucun de ses KPI ?",
+      "warn2": "Aucune sensibilité.",
+      "line": "Ses priorités 2027 et ses KPI",
+      "site": "daily-business-review.com",
+      "cta": "Lien en bio",
+      "say": "Si ta solution ne touche aucun de ses indicateurs, il n'aura aucune sensibilité. Ses priorités 2027 sont sous ce lien."
+    }
+  ]
+}

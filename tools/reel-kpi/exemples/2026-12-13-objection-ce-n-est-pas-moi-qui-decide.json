@@ -1,0 +1,108 @@
+{
+  "slug": "ce-n-est-pas-moi-qui-decide",
+  "kicker": "L'OBJECTION EN 5 NIVEAUX",
+  "episode": "Épisode 5",
+  "voice": "fr-FR-DeniseNeural",
+  "voices": {
+    "commercial": "fr-CH-ArianeNeural",
+    "client": "fr-FR-HenriNeural"
+  },
+  "rate": "+4%",
+  "scenes": [
+    {
+      "type": "open",
+      "title": "Le client te dit :",
+      "card": "« Ce n'est pas moi qui décide. »",
+      "punch": "Pas décideur ? Tant mieux.",
+      "next": "Les 2 premiers niveaux sur 5",
+      "punch_seg": 2,
+      "next_seg": 3,
+      "say": [
+        "Le client te dit :",
+        {
+          "who": "client",
+          "text": "Ce n'est pas moi qui décide."
+        },
+        "Ne raccroche surtout pas : il peut t'ouvrir la bonne porte.",
+        "Voici les deux premiers niveaux, sur cinq."
+      ]
+    },
+    {
+      "type": "level",
+      "stars": 1,
+      "label": "1 étoile",
+      "answer": "« Merci de me le dire. Qui serait la bonne personne ? »",
+      "why": "Tu prends l'information sans insister.",
+      "say": [
+        "Une étoile.",
+        {
+          "who": "commercial",
+          "text": "Merci de me le dire. Qui serait la bonne personne ?"
+        }
+      ]
+    },
+    {
+      "type": "level",
+      "stars": 2,
+      "label": "2 étoiles",
+      "answer": "« Qui s'en occupe, et comment le sujet arrive-t-il jusqu'à lui ? »",
+      "why": "Tu comprends le vrai circuit de la décision.",
+      "say": [
+        "Deux étoiles.",
+        {
+          "who": "commercial",
+          "text": "Qui s'en occupe, et comment le sujet arrive-t-il jusqu'à lui ?"
+        }
+      ]
+    },
+    {
+      "type": "ladder",
+      "title": "Les 5 niveaux",
+      "hidden": "Niveaux 3, 4 et 5 : sous le lien",
+      "rows": [
+        [
+          1,
+          "Qui serait la bonne personne ?",
+          true
+        ],
+        [
+          2,
+          "Comment le sujet arrive-t-il jusqu'à lui ?",
+          true
+        ],
+        [
+          3,
+          "Vous subissez pourtant les effets de ce suje",
+          false
+        ],
+        [
+          4,
+          "Pouvez-vous nous mettre en relation cette se",
+          false
+        ],
+        [
+          5,
+          "Pas la bonne personne, ou pas l'envie de vou",
+          false
+        ]
+      ],
+      "say": [
+        "Et les niveaux trois, quatre et cinq ?",
+        "Ils sont sous ce lien, avec toutes les autres objections."
+      ]
+    },
+    {
+      "type": "close",
+      "line": "Et toi, ta réponse vaut combien d'étoiles ?",
+      "sub": "Dis-le en commentaire",
+      "sub_seg": 1,
+      "site_seg": 1,
+      "site": "daily-business-review.com",
+      "cta": "Lien en bio",
+      "say": [
+        "Et toi, ta réponse vaut combien d'étoiles ?",
+        "Dis-le en commentaire."
+      ]
+    }
+  ]
+}

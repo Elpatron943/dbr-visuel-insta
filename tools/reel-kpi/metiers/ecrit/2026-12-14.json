@@ -1,0 +1,14 @@
+{
+ "metier": "chargé de recrutement",
+ "metier_say": "un chargé de recrutement",
+ "kpi_say": "Ses postes ouverts depuis plus de soixante jours : quatorze, pour un objectif de moins de cinq.",
+ "question_say": "La question à lui poser : combien de postes sont ouverts depuis plus de soixante jours, et qu'est-ce qui les bloque ?",
+ "reveal": [
+  "Délai de recrutement",
+  "Coût par recrutement"
+ ],
+ "reveal_say": [
+  "Son délai de recrutement.",
+  "Ce que lui coûte chaque embauche."
+ ]
+}

@@ -12,5 +12,47 @@
   "accroche": "Tu pitches ? Il a raccroché.",
   "structure": "erreur coûteuse",
   "dossier": "a-publier/2026-12-07-objection-je-n-ai-pas-le-temps"
+ },
+ {
+  "date": "2026-12-09",
+  "slug": "on-n-a-pas-de-probleme",
+  "accroche": "Tout va bien ? Vraiment ?",
+  "structure": "question de doute",
+  "dossier": "a-publier/2026-12-09-objection-on-n-a-pas-de-probleme"
+ },
+ {
+  "date": "2026-12-11",
+  "slug": "votre-outil-a-l-air-complique",
+  "accroche": "Tu refais la démo ? Raté.",
+  "structure": "erreur coûteuse",
+  "dossier": "a-publier/2026-12-11-objection-votre-outil-a-l-air-complique"
+ },
+ {
+  "date": "2026-12-13",
+  "slug": "ce-n-est-pas-moi-qui-decide",
+  "accroche": "Pas décideur ? Tant mieux.",
+  "structure": "contre-intuitif",
+  "dossier": "a-publier/2026-12-13-objection-ce-n-est-pas-moi-qui-decide"
+ },
+ {
+  "date": "2026-12-15",
+  "slug": "votre-concurrent-est-moins-cher",
+  "accroche": "Tu t'alignes ? Marge perdue.",
+  "structure": "erreur coûteuse",
+  "dossier": "a-publier/2026-12-15-objection-votre-concurrent-est-moins-cher"
+ },
+ {
+  "date": "2026-12-17",
+  "slug": "on-doit-encore-reflechir",
+  "accroche": "Réfléchir ? Souvent un non.",
+  "structure": "vérité qui dérange",
+  "dossier": "a-publier/2026-12-17-objection-on-doit-encore-reflechir"
+ },
+ {
+  "date": "2026-12-19",
+  "slug": "envoyez-moi-un-mail",
+  "accroche": "Tu dis oui ? Mail jamais lu.",
+  "structure": "erreur coûteuse",
+  "dossier": "a-publier/2026-12-19-objection-envoyez-moi-un-mail"
  }
 ]

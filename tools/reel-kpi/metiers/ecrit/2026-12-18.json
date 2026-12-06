@@ -1,0 +1,14 @@
+{
+ "metier": "contrôleur de gestion",
+ "metier_say": "un contrôleur de gestion",
+ "kpi_say": "Le délai de son reporting : neuf jours ouvrés après la fin du mois, pour un objectif de quatre.",
+ "question_say": "La question à lui poser : combien de jours après la clôture votre reporting part-il, et qui attend pendant ce temps ?",
+ "reveal": [
+  "Précision du forecast",
+  "Adoption des tableaux"
+ ],
+ "reveal_say": [
+  "La précision de sa reprévision.",
+  "Les managers qui lisent vraiment ses tableaux."
+ ]
+}

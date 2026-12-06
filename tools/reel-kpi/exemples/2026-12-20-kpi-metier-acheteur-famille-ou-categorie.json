@@ -1,0 +1,96 @@
+{
+  "slug": "kpi-acheteur-famille-ou-categorie",
+  "kicker": "UN KPI, UN MÉTIER",
+  "episode": "Métier 7/72",
+  "voice": "fr-CH-ArianeNeural",
+  "rate": "+4%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Tu veux signer avec un acheteur catégorie ?",
+      "card": "Ta solution",
+      "punch": "Il s'en fout.",
+      "next": "Voici ce qui l'intéresse",
+      "say": [
+        "Tu veux signer avec un acheteur catégorie ?",
+        "Il se fout de ta solution.",
+        "Voici ce qui l'intéresse."
+      ]
+    },
+    {
+      "type": "kpi",
+      "name": "Mise en concurrence",
+      "what": "Achats passés après appel d'offres",
+      "value": 62.0,
+      "decimals": 0,
+      "unit": "% des dépenses",
+      "target": "Objectif 80 %",
+      "alert": "Alerte sous 60 %",
+      "fill": 0.78,
+      "status": "À surveiller",
+      "say": "Sa mise en concurrence : soixante-deux pour cent des dépenses, pour un objectif de quatre-vingts."
+    },
+    {
+      "type": "ask",
+      "title": "La question à lui poser",
+      "question": "« Quels critères pèsent le plus dans votre grille, et pouvons-nous les revoir ensemble avant la remise des offres ? »",
+      "say": "La question à lui poser : quels critères pèsent le plus dans votre grille, et pouvons-nous les revoir avant la remise des offres ?"
+    },
+    {
+      "type": "grid",
+      "title": "Ses 7 KPI",
+      "tiles": [
+        [
+          "Mise en concurrence",
+          "62 % des dépenses",
+          1
+        ],
+        [
+          "Économies négociées",
+          "640 k€",
+          2
+        ],
+        [
+          "Délai de traitement",
+          "9 jours",
+          3
+        ],
+        [
+          "Taille du panel",
+          "46 fournisseurs",
+          0
+        ],
+        [
+          "Contractualisation",
+          "71 %",
+          0
+        ],
+        [
+          "Hausses évitées",
+          "310 k€",
+          0
+        ],
+        [
+          "Délai de paiement négocié",
+          "52 jours",
+          0
+        ]
+      ],
+      "hidden": "Les 4 autres sont sous le lien",
+      "say": [
+        "Il en suit six autres.",
+        "Ses économies négociées.",
+        "Son délai entre le besoin et la commande."
+      ]
+    },
+    {
+      "type": "end",
+      "warn": "Ta solution ne touche aucun de ses KPI ?",
+      "warn2": "Aucune sensibilité.",
+      "line": "Ses priorités 2027 et ses KPI",
+      "site": "daily-business-review.com",
+      "cta": "Lien en bio",
+      "say": "Si ta solution ne touche aucun de ses indicateurs, il n'aura aucune sensibilité. Ses priorités 2027 sont sous ce lien."
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+ "punch": "Tout va bien ? Vraiment ?",
+ "punch_say": "Si tu le crois sur parole, tu repars sans rien.",
+ "why1": "Tu lui fais décrire le réel avant de le questionner.",
+ "why2": "Tu fais sortir l'effort caché derrière le résultat.",
+ "short": [
+  "Comment cela se passe-t-il aujourd'hui ?",
+  "Vous vous en sortez : avec quel effort ?"
+ ],
+ "structure": "question de doute",
+ "score": 20
+}

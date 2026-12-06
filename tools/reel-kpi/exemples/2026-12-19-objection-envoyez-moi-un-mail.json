@@ -1,0 +1,108 @@
+{
+  "slug": "envoyez-moi-un-mail",
+  "kicker": "L'OBJECTION EN 5 NIVEAUX",
+  "episode": "Épisode 8",
+  "voice": "fr-FR-DeniseNeural",
+  "voices": {
+    "commercial": "fr-CH-ArianeNeural",
+    "client": "fr-FR-HenriNeural"
+  },
+  "rate": "+4%",
+  "scenes": [
+    {
+      "type": "open",
+      "title": "Le client te dit :",
+      "card": "« Envoyez-moi un mail. »",
+      "punch": "Tu dis oui ? Mail jamais lu.",
+      "next": "Les 2 premiers niveaux sur 5",
+      "punch_seg": 2,
+      "next_seg": 3,
+      "say": [
+        "Le client te dit :",
+        {
+          "who": "client",
+          "text": "Envoyez-moi un mail."
+        },
+        "Si tu dis oui et que tu raccroches, ton mail ne sera jamais lu.",
+        "Voici les deux premiers niveaux, sur cinq."
+      ]
+    },
+    {
+      "type": "level",
+      "stars": 1,
+      "label": "1 étoile",
+      "answer": "« Volontiers. Qu'aimeriez-vous y trouver pour que cela vaille la lecture ? »",
+      "why": "Tu acceptes et tu lui fais dire ce qui compte.",
+      "say": [
+        "Une étoile.",
+        {
+          "who": "commercial",
+          "text": "Volontiers. Qu'aimeriez-vous y trouver pour que cela vaille la lecture ?"
+        }
+      ]
+    },
+    {
+      "type": "level",
+      "stars": 2,
+      "label": "2 étoiles",
+      "answer": "« Vous préférez lire à votre rythme, ou ce sujet ne vous parle pas vraiment ? »",
+      "why": "Tu lui fais dire si c'est le format ou un refus.",
+      "say": [
+        "Deux étoiles.",
+        {
+          "who": "commercial",
+          "text": "Vous préférez lire à votre rythme, ou ce sujet ne vous parle pas vraiment ?"
+        }
+      ]
+    },
+    {
+      "type": "ladder",
+      "title": "Les 5 niveaux",
+      "hidden": "Niveaux 3, 4 et 5 : sous le lien",
+      "rows": [
+        [
+          1,
+          "Qu'aimeriez-vous y trouver ?",
+          true
+        ],
+        [
+          2,
+          "Lire à votre rythme, ou pas intéressé ?",
+          true
+        ],
+        [
+          3,
+          "Je l'envoie aujourd'hui. Si je ne vous lis p",
+          false
+        ],
+        [
+          4,
+          "Qui d'autre doit le recevoir pour que cela d",
+          false
+        ],
+        [
+          5,
+          "Soyons francs : un e-mail d'un inconnu finit",
+          false
+        ]
+      ],
+      "say": [
+        "Et les niveaux trois, quatre et cinq ?",
+        "Ils sont sous ce lien, avec toutes les autres objections."
+      ]
+    },
+    {
+      "type": "close",
+      "line": "Et toi, ta réponse vaut combien d'étoiles ?",
+      "sub": "Dis-le en commentaire",
+      "sub_seg": 1,
+      "site_seg": 1,
+      "site": "daily-business-review.com",
+      "cta": "Lien en bio",
+      "say": [
+        "Et toi, ta réponse vaut combien d'étoiles ?",
+        "Dis-le en commentaire."
+      ]
+    }
+  ]
+}

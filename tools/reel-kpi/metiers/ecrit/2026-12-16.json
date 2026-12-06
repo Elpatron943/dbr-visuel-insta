@@ -1,0 +1,14 @@
+{
+ "metier": "directeur de la transformation",
+ "metier_say": "un directeur de la transformation",
+ "kpi_say": "L'adoption de ses outils : quarante-sept pour cent des équipes ciblées, pour un objectif de quatre-vingts.",
+ "question_say": "La question à lui poser : quel taux d'adoption atteignent vos derniers outils à trois mois ?",
+ "reveal": [
+  "Gains de productivité",
+  "Délai de retour"
+ ],
+ "reveal_say": [
+  "Ses gains de productivité.",
+  "Le temps qu'il faut pour rembourser un projet."
+ ]
+}

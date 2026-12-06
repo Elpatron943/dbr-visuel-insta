@@ -1,0 +1,91 @@
+{
+  "slug": "kpi-directeur-des-achats",
+  "kicker": "UN KPI, UN MÉTIER",
+  "episode": "Métier 3/72",
+  "voice": "fr-CH-ArianeNeural",
+  "rate": "+4%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Tu veux signer avec un directeur des achats ?",
+      "card": "Ta solution",
+      "punch": "Il s'en fout.",
+      "next": "Voici ce qui l'intéresse",
+      "say": [
+        "Tu veux signer avec un directeur des achats ?",
+        "Il se fout de ta solution.",
+        "Voici ce qui l'intéresse."
+      ]
+    },
+    {
+      "type": "kpi",
+      "name": "Économies au résultat",
+      "what": "Impact achats sur le résultat",
+      "value": 1.3,
+      "decimals": 1,
+      "unit": "M€",
+      "target": "Objectif 2,2 M€",
+      "alert": "Alerte sous 1 M€",
+      "fill": 0.59,
+      "status": "À surveiller",
+      "say": "Ses économies au résultat : un virgule trois million d'euros, pour un objectif de deux virgule deux."
+    },
+    {
+      "type": "ask",
+      "title": "La question à lui poser",
+      "question": "« Quelle économie votre DAF reconnaît-il au résultat : une baisse de prix ou une baisse du coût complet ? »",
+      "say": "La question à lui poser : quelle économie votre directeur financier reconnaît-il au résultat ?"
+    },
+    {
+      "type": "grid",
+      "title": "Ses 6 KPI",
+      "tiles": [
+        [
+          "Économies au résultat",
+          "1,3 M€",
+          1
+        ],
+        [
+          "Couverture des dépenses",
+          "68 %",
+          2
+        ],
+        [
+          "Satisfaction interne",
+          "6,4 sur 10",
+          3
+        ],
+        [
+          "Coût de la fonction",
+          "0,55 % des dépenses",
+          0
+        ],
+        [
+          "ROI des achats",
+          "4,2 x",
+          0
+        ],
+        [
+          "Fournisseurs sécurisés",
+          "55 % sous contrat",
+          0
+        ]
+      ],
+      "hidden": "Les 3 autres sont sous le lien",
+      "say": [
+        "Il en suit cinq autres.",
+        "La part des dépenses qu'il pilote.",
+        "La note que lui donnent les autres directions."
+      ]
+    },
+    {
+      "type": "end",
+      "warn": "Ta solution ne touche aucun de ses KPI ?",
+      "warn2": "Aucune sensibilité.",
+      "line": "Ses priorités 2027 et ses KPI",
+      "site": "daily-business-review.com",
+      "cta": "Lien en bio",
+      "say": "Si ta solution ne touche aucun de ses indicateurs, il n'aura aucune sensibilité. Ses priorités 2027 sont sous ce lien."
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+ "punch": "Tu dis oui ? Mail jamais lu.",
+ "punch_say": "Si tu dis oui et que tu raccroches, ton mail ne sera jamais lu.",
+ "why1": "Tu acceptes et tu lui fais dire ce qui compte.",
+ "why2": "Tu lui fais dire si c'est le format ou un refus.",
+ "short": [
+  "Qu'aimeriez-vous y trouver ?",
+  "Lire à votre rythme, ou pas intéressé ?"
+ ],
+ "structure": "erreur coûteuse",
+ "score": 21
+}

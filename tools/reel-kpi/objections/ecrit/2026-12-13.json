@@ -1,0 +1,12 @@
+{
+ "punch": "Pas décideur ? Tant mieux.",
+ "punch_say": "Ne raccroche surtout pas : il peut t'ouvrir la bonne porte.",
+ "why1": "Tu prends l'information sans insister.",
+ "why2": "Tu comprends le vrai circuit de la décision.",
+ "short": [
+  "Qui serait la bonne personne ?",
+  "Comment le sujet arrive-t-il jusqu'à lui ?"
+ ],
+ "structure": "contre-intuitif",
+ "score": 20
+}

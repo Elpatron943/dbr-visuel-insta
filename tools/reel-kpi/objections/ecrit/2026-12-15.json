@@ -1,0 +1,12 @@
+{
+ "punch": "Tu t'alignes ? Marge perdue.",
+ "punch_say": "Si tu t'alignes sur son prix, tu viens de brader ta marge.",
+ "why1": "Tu lui fais dire ce qui le séduit, sans critiquer.",
+ "why2": "Tu ramènes la comparaison sur une base commune.",
+ "short": [
+  "Qu'est-ce qui vous plaît dans leur offre ?",
+  "Qu'inclut-elle, et que n'inclut-elle pas ?"
+ ],
+ "structure": "erreur coûteuse",
+ "score": 22
+}

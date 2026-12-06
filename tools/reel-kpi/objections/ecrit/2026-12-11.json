@@ -1,0 +1,12 @@
+{
+ "punch": "Tu refais la démo ? Raté.",
+ "punch_say": "Si tu refais toute la démo, tu l'as perdu.",
+ "why1": "Tu fais préciser l'écran qui l'inquiète.",
+ "why2": "Tu sépares sa crainte de celle de ses équipes.",
+ "short": [
+  "Qu'est-ce qui vous paraît compliqué ?",
+  "Compliqué pour vous, ou pour vos équipes ?"
+ ],
+ "structure": "erreur coûteuse",
+ "score": 21
+}

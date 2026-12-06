@@ -77,26 +77,29 @@ def words_in(d, lines, y, fnt, color, lt, start=0.0, per=0.07, lh=None):
 def s_hook(img, sc, lt, dur):
     """Accroche provocatrice : la question, la carte « Ta solution » barrée, la relance."""
     d = ImageDraw.Draw(img)
+    multi = len(sc.get("_segs", [])) >= 3
+    t1 = sc["_segs"][1] - 0.05 if multi else 1.8
+    t2 = sc["_segs"][2] if multi else 3.2
     ft = font(92)
     words_in(d, wrap(d, sc["title"], ft, W - 2 * M), 400, ft, WHITE, lt, start=0.0, per=0.06)
     # carte « Ta solution » qui tombe puis se fait barrer
     a = ease((lt - 0.3) / 0.35)
     top = 760 + (1 - a) * -40
-    shake = 10 * math.sin(lt * 60) * clamp(1 - abs(lt - 2.05) / 0.25) if lt > 1.8 else 0
+    shake = 10 * math.sin(lt * 60) * clamp(1 - abs(lt - t1 - 0.25) / 0.25) if lt > t1 else 0
     x0, x1 = M + 60 + shake, W - M - 60 + shake
     rrect(d, (x0, top, x1, top + 240), 10, fade(CARD, a), outline=fade(EDGE, a), width=2)
     fc = font(90)
     tw = d.textlength(sc["card"], font=fc)
     d.text(((W - tw) / 2 + shake, top + 62), sc["card"], font=fc, fill=fade(GREY, a))
-    s = ease((lt - 1.8) / 0.3)
+    s = ease((lt - t1) / 0.3)
     if s > 0:
         cx0, cx1 = (W - tw) / 2 - 30 + shake, (W - tw) / 2 - 30 + (tw + 60) * s + shake
         d.line((cx0, top + 120, cx1, top + 120), fill=RED, width=14)
-    p = ease((lt - 1.95) / 0.25)
+    p = ease((lt - t1 - 0.15) / 0.25)
     if p > 0:
         fp = font(int(110 + 40 * (1 - p)))
         ctext(d, top + 300, sc["punch"], fp, fade(RED, p))
-    q = ease((lt - 3.2) / 0.35)
+    q = ease((lt - t2) / 0.35)
     if q > 0:
         ctext(d, top + 500, sc["next"], font(62), fade(GOLD, q))
 
@@ -107,11 +110,30 @@ def s_kpi(img, sc, lt, dur):
     top = 520 + (1 - a) * 60
     rrect(d, (M, top, W - M, top + 820), 10, fade(CARD, a), outline=fade(EDGE, a), width=2)
     x0 = M + 60
-    d.text((x0, top + 60), sc["name"], font=font(110), fill=fade(WHITE, a))
     # pastille de statut
     st = sc["status"]
     fs = font(34)
     sw = d.textlength(st, font=fs) + 48
+    # nom du KPI : la taille baisse tant qu'il touche la pastille
+    room = W - M - 60 - sw - 30 - x0
+    size = 110
+    while size > 80 and d.textlength(sc["name"], font=font(size)) > room:
+        size -= 4
+    if d.textlength(sc["name"], font=font(size)) <= room:
+        d.text((x0, top + 60 + (110 - size) * 0.6), sc["name"], font=font(size), fill=fade(WHITE, a))
+    else:  # trop long : deux lignes, la première s'arrête avant la pastille
+        size = 64
+        while True:
+            fn = font(size)
+            words, l1 = sc["name"].split(), ""
+            while words and d.textlength((l1 + " " + words[0]).strip(), font=fn) <= room:
+                l1 = (l1 + " " + words.pop(0)).strip()
+            l2 = " ".join(words)
+            if size <= 44 or d.textlength(l2, font=fn) <= W - M - 60 - x0:
+                break
+            size -= 4
+        d.text((x0, top + 50), l1, font=fn, fill=fade(WHITE, a))
+        d.text((x0, top + 50 + size * 1.12), l2, font=fn, fill=fade(WHITE, a))
     rrect(d, (W - M - 60 - sw, top + 92, W - M - 60, top + 152), 30, fade(ORANGE, a))
     d.text((W - M - 60 - sw + 24, top + 99), st, font=fs, fill=BG)
     for i, ln in enumerate(wrap(d, sc["what"], font(40, heavy=False), W - 2 * M - 120)):
@@ -386,8 +408,11 @@ def build(spec, voices_dir):
             if isinstance(txt, dict):
                 voice, txt = spec.get("voices", {}).get(txt["who"], spec["voice"]), txt["text"]
             p = os.path.join(voices_dir, f"{i:02d}.wav" if len(says) == 1 else f"{i:02d}-{j}.wav")
-            if not os.path.exists(p):
+            key = f"{voice}|{spec.get('rate', '0%')}|{txt}"
+            kp = p[:-4] + ".txt"
+            if not os.path.exists(p) or (os.path.exists(kp) and open(kp, encoding="utf-8").read() != key):
                 qcm.tts(txt, voice, p, spec.get("rate", "0%"))
+            open(kp, "w", encoding="utf-8").write(key)
             seg = tighten(qcm.read_wav(p))
             segs.append(PAD_IN + pos)
             parts += [seg, np.zeros(int(0.28 * SR))]

@@ -1,0 +1,14 @@
+{
+ "metier": "directeur de la stratégie",
+ "metier_say": "un directeur de la stratégie",
+ "kpi_say": "Son délai de décision : onze semaines entre l'étude et l'arbitrage, pour un objectif de six.",
+ "question_say": "La question à lui poser : ce benchmark doit déboucher sur quelle décision, et à quelle date ?",
+ "reveal": [
+  "Avancement des initiatives",
+  "Synergies réalisées"
+ ],
+ "reveal_say": [
+  "L'avancement de ses initiatives.",
+  "Les synergies de ses acquisitions."
+ ]
+}

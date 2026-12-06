@@ -1,0 +1,14 @@
+{
+ "metier": "directeur des achats",
+ "metier_say": "un directeur des achats",
+ "kpi_say": "Ses économies au résultat : un virgule trois million d'euros, pour un objectif de deux virgule deux.",
+ "question_say": "La question à lui poser : quelle économie votre directeur financier reconnaît-il au résultat ?",
+ "reveal": [
+  "Couverture des dépenses",
+  "Satisfaction interne"
+ ],
+ "reveal_say": [
+  "La part des dépenses qu'il pilote.",
+  "La note que lui donnent les autres directions."
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "metier": "DAF",
+ "metier_say": "un DAF",
+ "kpi_say": "Sa trésorerie disponible : trois virgule deux millions d'euros, et il la regarde tous les jours.",
+ "question_say": "La question à lui poser : combien de trésorerie dort aujourd'hui dans vos créances en retard ?",
+ "reveal": [
+  "DSO",
+  "Délai de clôture"
+ ],
+ "reveal_say": [
+  "Son délai d'encaissement client.",
+  "Le délai de clôture de ses comptes."
+ ]
+}

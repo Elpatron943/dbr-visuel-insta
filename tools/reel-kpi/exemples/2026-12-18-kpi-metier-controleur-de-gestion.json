@@ -1,0 +1,96 @@
+{
+  "slug": "kpi-controleur-de-gestion",
+  "kicker": "UN KPI, UN MÉTIER",
+  "episode": "Métier 6/72",
+  "voice": "fr-CH-ArianeNeural",
+  "rate": "+4%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Tu veux signer avec un contrôleur de gestion ?",
+      "card": "Ta solution",
+      "punch": "Il s'en fout.",
+      "next": "Voici ce qui l'intéresse",
+      "say": [
+        "Tu veux signer avec un contrôleur de gestion ?",
+        "Il se fout de ta solution.",
+        "Voici ce qui l'intéresse."
+      ]
+    },
+    {
+      "type": "kpi",
+      "name": "Délai du reporting",
+      "what": "Fin de mois au tableau diffusé",
+      "value": 9.0,
+      "decimals": 0,
+      "unit": "jours ouvrés",
+      "target": "Objectif 4 jours",
+      "alert": "Alerte au-delà de 10 jours",
+      "fill": 0.44,
+      "status": "À surveiller",
+      "say": "Le délai de son reporting : neuf jours ouvrés après la fin du mois, pour un objectif de quatre."
+    },
+    {
+      "type": "ask",
+      "title": "La question à lui poser",
+      "question": "« Combien de jours après la clôture votre reporting part-il, et qui attend ces chiffres pendant ce temps ? »",
+      "say": "La question à lui poser : combien de jours après la clôture votre reporting part-il, et qui attend pendant ce temps ?"
+    },
+    {
+      "type": "grid",
+      "title": "Ses 7 KPI",
+      "tiles": [
+        [
+          "Délai du reporting",
+          "9 jours ouvrés",
+          1
+        ],
+        [
+          "Précision du forecast",
+          "6 %",
+          2
+        ],
+        [
+          "Adoption des tableaux",
+          "45 % des managers",
+          3
+        ],
+        [
+          "Écart budget et réalisé",
+          "-4,2 %",
+          0
+        ],
+        [
+          "Coût de revient connu",
+          "60 % des produits",
+          0
+        ],
+        [
+          "Marge par client",
+          "22 %",
+          0
+        ],
+        [
+          "Frais généraux",
+          "14 % du CA",
+          0
+        ]
+      ],
+      "hidden": "Les 4 autres sont sous le lien",
+      "say": [
+        "Il en suit six autres.",
+        "La précision de sa reprévision.",
+        "Les managers qui lisent vraiment ses tableaux."
+      ]
+    },
+    {
+      "type": "end",
+      "warn": "Ta solution ne touche aucun de ses KPI ?",
+      "warn2": "Aucune sensibilité.",
+      "line": "Ses priorités 2027 et ses KPI",
+      "site": "daily-business-review.com",
+      "cta": "Lien en bio",
+      "say": "Si ta solution ne touche aucun de ses indicateurs, il n'aura aucune sensibilité. Ses priorités 2027 sont sous ce lien."
+    }
+  ]
+}
