@@ -1,6 +1,6 @@
 {
   "slug": "objection-trop-cher",
-  "kicker": "L'OBJECTION EN 3 NIVEAUX",
+  "kicker": "L'OBJECTION EN 5 NIVEAUX",
   "episode": "Épisode 1",
   "voice": "fr-FR-DeniseNeural",
   "voices": {
@@ -15,7 +15,7 @@
       "title": "Le client te dit :",
       "card": "« C'est trop cher. »",
       "punch": "Tu baisses ton prix ? Perdu.",
-      "next": "3 réponses, de 1 à 5 étoiles",
+      "next": "Les 2 premiers niveaux sur 5",
       "punch_seg": 2,
       "next_seg": 3,
       "say": [
@@ -25,7 +25,7 @@
           "text": "C'est trop cher."
         },
         "Tu baisses ton prix ? Tu as déjà perdu.",
-        "Voici trois réponses, de une à cinq étoiles."
+        "Voici les deux premiers niveaux, sur cinq."
       ]
     },
     {
@@ -44,36 +44,22 @@
     },
     {
       "type": "level",
-      "stars": 3,
-      "label": "3 étoiles",
-      "answer": "« Si le prix était à votre niveau, resterait-il autre chose qui vous retienne ? »",
-      "why": "Tu isoles le prix.",
+      "stars": 2,
+      "label": "2 étoiles",
+      "answer": "« Le montant dépasse ce que vous aviez en tête. Quel chiffre aviez-vous, et sur quelle base ? »",
+      "why": "Tu obtiens son chiffre de référence et d'où il vient.",
       "say": [
-        "Trois étoiles.",
+        "Deux étoiles.",
         {
           "who": "commercial",
-          "text": "Si le prix était à votre niveau, resterait-il autre chose qui vous retienne ?"
-        }
-      ]
-    },
-    {
-      "type": "level",
-      "stars": 5,
-      "label": "5 étoiles",
-      "answer": "« Trop cher : le prix, le risque de signer, ou une valeur pas encore claire ? Je n'y répondrai pas de la même façon. »",
-      "why": "Tu trouves la vraie cause derrière le mot prix.",
-      "say": [
-        "Cinq étoiles.",
-        {
-          "who": "commercial",
-          "text": "Trop cher : le prix, le risque de signer, ou une valeur pas encore claire ? Je n'y répondrai pas de la même façon."
+          "text": "Le montant dépasse ce que vous aviez en tête. Quel chiffre aviez-vous, et sur quelle base ?"
         }
       ]
     },
     {
       "type": "ladder",
       "title": "Les 5 niveaux",
-      "hidden": "Niveaux 2 et 4 : sous le lien",
+      "hidden": "Niveaux 3, 4 et 5 : sous le lien",
       "rows": [
         [
           1,
@@ -82,13 +68,13 @@
         ],
         [
           2,
-          "Le montant dépasse ce que vous aviez en tête...",
-          false
+          "Quel chiffre aviez-vous, et sur quelle base ?",
+          true
         ],
         [
           3,
           "Resterait-il autre chose qui vous retienne ?",
-          true
+          false
         ],
         [
           4,
@@ -98,11 +84,11 @@
         [
           5,
           "Le prix, le risque, ou la valeur ?",
-          true
+          false
         ]
       ],
       "say": [
-        "Et les niveaux deux et quatre ?",
+        "Et les niveaux trois, quatre et cinq ?",
         "Ils sont sous ce lien, avec toutes les autres objections."
       ]
     },

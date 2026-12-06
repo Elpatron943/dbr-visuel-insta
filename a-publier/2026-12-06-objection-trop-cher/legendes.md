@@ -1,34 +1,33 @@
-# L'objection en 3 niveaux : « C'est trop cher. » (pilote, à valider)
+# L'objection en 5 niveaux : « C'est trop cher. » (pilote v2, à valider)
 
 ## Instagram
 « C'est trop cher. » Tu baisses ton prix ? Tu as déjà perdu.
 
-Trois réponses à la même objection, notées de 1 à 5 étoiles. La 1 te donne une référence, la 3 isole le prix, la 5 trouve la vraie cause derrière le mot prix.
+Voici les deux premiers niveaux de réponse, sur cinq. Le niveau 1 te donne une référence, le niveau 2 son chiffre et d'où il vient.
 
-Les niveaux 2 et 4, et toutes les autres objections, sont dans DBR : daily-business-review.com, lien en bio.
+Les niveaux 3, 4 et 5, et toutes les autres objections, sont dans DBR : daily-business-review.com, lien en bio.
 
 Et toi, ta réponse vaut combien d'étoiles ? Dis-le en commentaire.
 
 #vente #venteb2b #objection #negociation #commercial #sales #prospection #businessdeveloper
 
 ## TikTok
-« C'est trop cher. » Tu baisses ton prix ? Perdu. Ta réponse vaut combien d'étoiles ? Dis-le en commentaire.
+« C'est trop cher. » Tu baisses ton prix ? Perdu. Les niveaux 1 et 2 sont ici, les 3 meilleurs sont sous le lien en bio.
 #vente #venteb2b #objection #commercial #sales
 
 ## LinkedIn
 « C'est trop cher. » Si tu baisses ton prix, tu as déjà perdu.
-Voici trois réponses à la même objection, de 1 à 5 étoiles.
+Voici les deux premiers niveaux de réponse, sur cinq.
 
 1 étoile : « Trop cher par rapport à quoi ? » Il te donne une référence, pas sa vraie raison.
-3 étoiles : « Si le prix était à votre niveau, resterait-il autre chose qui vous retienne ? » Tu isoles le prix.
-5 étoiles : « Le prix, le risque de signer, ou une valeur pas encore claire ? Je n'y répondrai pas de la même façon. » Tu trouves la vraie cause.
+2 étoiles : « Le montant dépasse ce que vous aviez en tête. Quel chiffre aviez-vous, et sur quelle base ? » Tu obtiens son chiffre et d'où il vient.
 
-Les niveaux 2 et 4, et les autres objections du cold call au closing : https://daily-business-review.com
+Les niveaux 3, 4 et 5, et les autres objections du cold call au closing : https://daily-business-review.com
 
 ## X
-« C'est trop cher. » Tu baisses ton prix ? Perdu. Trois réponses, de 1 à 5 étoiles. La tienne en vaut combien ? Les 5 niveaux : https://daily-business-review.com
+« C'est trop cher. » Tu baisses ton prix ? Perdu. Deux niveaux de réponse sur cinq ici, les trois meilleurs : https://daily-business-review.com
 
 ## YouTube Shorts
-Titre : « C'est trop cher » : ta réponse vaut combien d'étoiles ? #shorts
-Description : Trois réponses à l'objection prix, de 1 à 5 étoiles. Les 5 niveaux de chaque objection : https://daily-business-review.com
+Titre : « C'est trop cher » : les 2 premiers niveaux de réponse sur 5 #shorts
+Description : L'objection prix, niveaux 1 et 2. Les niveaux 3, 4 et 5 : https://daily-business-review.com
 #shorts #vente #objection #negociation

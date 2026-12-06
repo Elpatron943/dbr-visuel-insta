@@ -67,7 +67,8 @@ def words_in(d, lines, y, fnt, color, lt, start=0.0, per=0.07, lh=None):
         x = (W - d.textlength(ln, font=fnt)) / 2
         for w in ln.split(" "):
             a = ease((lt - start - k * per) / 0.35)
-            d.text((x, y + li * lh + (1 - a) * 18), w, font=fnt, fill=fade(color, a))
+            if a > 0.02:
+                d.text((x, y + li * lh + (1 - a) * 18), w, font=fnt, fill=fade(color, a))
             x += d.textlength(w + " ", font=fnt)
             k += 1
     return y + len(lines) * lh
