@@ -1,0 +1,6 @@
+{"kicker":"Les cinq KPI d'un responsable fiscal, tableau de bord","title":"Responsable fiscal","note":"Exemple fictif : groupe industriel, 300 M€ de chiffre d'affaires","tiles":[
+["Taux effectif d'impôt","27|%","Objectif 25 %","Alerte au-delà de 28 %","Annuelle","watch",93,"Impôt payé sur résultat avant impôt"],
+["Échéances respectées","96|%","Objectif 100 %","Alerte sous 95 %","Mensuelle","watch",96,"Déclarations déposées à temps"],
+["Redressements","180|k€","Objectif 0 €","Alerte au-delà de 100 k€","Annuelle","alert",10,"Montants réclamés après contrôle"],
+["Crédits d'impôt","1,2|M€","Objectif 1,6 M€","Alerte sous 1 M€","Annuelle","watch",75,"Recherche, innovation, autres"],
+["Crédit de TVA récupéré","2,1|M€ en 45 jours","Objectif 30 jours","Alerte au-delà de 60 jours","Trimestrielle","watch",67,"TVA remboursée et délai"]]}

@@ -1,0 +1,8 @@
+{"kicker":"Les sept KPI d'un contrôleur de gestion, tableau de bord mensuel","title":"Contrôleur de gestion","note":"Exemple fictif : PME industrielle, 40 M€ de chiffre d'affaires","tiles":[
+["Écart budget et réalisé","-4,2|%","Objectif ± 2 %","Alerte au-delà de ± 5 %","Mensuelle","watch",48,"Écart entre prévu et constaté"],
+["Précision du forecast","6|%","Objectif moins de 3 %","Alerte au-delà de 8 %","Trimestrielle","watch",50,"Écart entre reprévision et réalisé"],
+["Délai du reporting","9|jours ouvrés","Objectif 4 jours","Alerte au-delà de 10 jours","Mensuelle","watch",44,"Fin de mois au tableau diffusé"],
+["Coût de revient connu","60|% des produits","Objectif 100 %","Alerte sous 50 %","Trimestrielle","watch",60,"Produits au coût complet calculé"],
+["Marge par client","22|%","Objectif 25 %","Alerte sous 20 %","Mensuelle","watch",88,"Marge des dix plus gros clients"],
+["Frais généraux","14|% du CA","Objectif 12 %","Alerte au-delà de 15 %","Mensuelle","watch",86,"Coûts de structure sur le CA"],
+["Adoption des tableaux","45|% des managers","Objectif 80 %","Alerte sous 40 %","Mensuelle","watch",56,"Managers qui consultent le reporting"]]}

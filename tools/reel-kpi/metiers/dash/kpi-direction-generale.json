@@ -1,0 +1,9 @@
+{"kicker":"Les huit KPI de la direction générale, tableau de bord mensuel","title":"Direction générale","note":"Exemple fictif : ETI industrielle, 150 M€ de chiffre d'affaires","tiles":[
+["Croissance du CA","4,2|% sur un an","Objectif 6 %","Alerte sous 2 %","Trimestrielle","watch",70,"Ventes sur un an, périmètre constant"],
+["EBITDA","16,5|M€","Objectif 18 M€","Alerte sous 14 M€","Mensuelle","watch",92,"Résultat avant intérêts et amortissements"],
+["Marge opérationnelle","7,2|% du CA","Objectif 8,5 %","Alerte sous 6 %","Mensuelle","watch",85,"Résultat d'exploitation sur le CA"],
+["Résultat net","5,7|M€","Objectif 7 M€","Alerte sous 4 M€","Trimestrielle","watch",81,"Bénéfice après coûts et impôts"],
+["Free cash flow","6,1|M€","Objectif 8 M€","Alerte sous 4 M€","Trimestrielle","watch",76,"Cash dégagé après investissements"],
+["ROCE","11|%","Objectif 12 %","Alerte sous 9 %","Annuelle","ok",92,"Rendement des capitaux employés"],
+["Dette nette sur EBITDA","1,9|x","Objectif moins de 2 x","Alerte au-delà de 3 x","Trimestrielle","ok",100,"Années de résultat pour rembourser"],
+["Exécution du plan","62|% à l'heure","Objectif 80 %","Alerte sous 60 %","Trimestrielle","watch",78,"Grands projets livrés dans les délais"]]}

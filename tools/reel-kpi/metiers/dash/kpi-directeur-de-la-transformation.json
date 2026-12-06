@@ -1,0 +1,7 @@
+{"kicker":"Les six KPI d'un directeur de la transformation, tableau de bord mensuel","title":"Directeur de la transformation","note":"Exemple fictif : ETI industrielle, 150 M€ de chiffre d'affaires","tiles":[
+["Projets livrés","64|% du portefeuille","Objectif 80 %","Alerte sous 60 %","Trimestrielle","watch",80,"Projets livrés sur projets lancés"],
+["Gains de productivité","1,4|M€ par an","Objectif 2,5 M€","Alerte sous 1 M€","Trimestrielle","watch",56,"Économies récurrentes obtenues"],
+["Adoption","47|% des cibles","Objectif 80 %","Alerte sous 50 %","Mensuelle","alert",59,"Équipes qui utilisent vraiment"],
+["Retour des programmes","1,6|x","Objectif 2,5 x","Alerte sous 1,2 x","Annuelle","watch",64,"Gains comparés aux coûts"],
+["Délai de retour","26|mois","Objectif 18 mois","Alerte au-delà de 30","Annuelle","watch",69,"Temps pour rembourser"],
+["Processus digitalisés","41|%","Objectif 70 %","Alerte sous 35 %","Semestrielle","watch",59,"Sans papier ni ressaisie"]]}

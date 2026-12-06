@@ -1,0 +1,8 @@
+{"kicker":"Les sept KPI d'un credit manager, tableau de bord mensuel","title":"Credit manager","note":"Exemple fictif : ETI de services, 80 M€ de chiffre d'affaires","tiles":[
+["DSO","62|jours","Objectif 50 jours","Alerte au-delà de 60 jours","Mensuelle","alert",81,"Délai moyen de paiement client"],
+["Créances échues","18|% de l'encours","Objectif moins de 10 %","Alerte au-delà de 15 %","Hebdomadaire","alert",55,"Factures en retard de paiement"],
+["Retards de plus de 90 jours","1,1|M€","Objectif moins de 0,5 M€","Alerte au-delà de 1 M€","Mensuelle","alert",45,"Créances les plus anciennes"],
+["Pertes sur créances","0,4|% du CA","Objectif 0,2 %","Alerte au-delà de 0,5 %","Trimestrielle","watch",50,"Montant passé en perte"],
+["Recouvrement amiable","91|%","Objectif 95 %","Alerte sous 85 %","Mensuelle","watch",96,"Retards réglés sans contentieux"],
+["Litiges ouverts","85|factures","Objectif moins de 40","Alerte au-delà de 100","Hebdomadaire","watch",47,"Factures contestées"],
+["Encours hors limite","2,3|M€","Objectif 0 €","Alerte au-delà de 2 M€","Mensuelle","alert",10,"Risque client non autorisé"]]}

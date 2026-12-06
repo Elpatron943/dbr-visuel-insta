@@ -1,0 +1,8 @@
+{"kicker":"Les sept KPI d'un trésorier, tableau de bord mensuel","title":"Trésorier","note":"Exemple fictif : ETI industrielle, 150 M€ de chiffre d'affaires","tiles":[
+["Position de trésorerie","11,5|M€","Objectif 10 M€","Alerte sous 6 M€","Quotidienne","ok",100,"Cash disponible au jour près"],
+["Précision à 13 semaines","9|% d'écart","Objectif moins de 5 %","Alerte au-delà de 10 %","Hebdomadaire","watch",55,"Écart entre prévu et constaté"],
+["Coût de la dette","4,1|%","Objectif 3,8 %","Alerte au-delà de 4,5 %","Mensuelle","watch",93,"Taux moyen des financements"],
+["Rendement des placements","2,3|%","Objectif 2,8 %","Alerte sous 1,5 %","Mensuelle","watch",82,"Ce que rapportent les excédents"],
+["Frais bancaires","310|k€ par an","Objectif 220 k€","Alerte au-delà de 350 k€","Trimestrielle","watch",71,"Coût des services bancaires"],
+["Exposition non couverte","28|%","Objectif moins de 20 %","Alerte au-delà de 30 %","Mensuelle","watch",71,"Change et taux non couverts"],
+["Crédit disponible","25|M€","Objectif 30 M€","Alerte sous 15 M€","Mensuelle","watch",83,"Lignes confirmées non tirées"]]}

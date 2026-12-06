@@ -1,0 +1,7 @@
+{"kicker":"Les six KPI d'un directeur de la stratégie, tableau de bord mensuel","title":"Directeur de la stratégie","note":"Exemple fictif : ETI industrielle, 150 M€ de chiffre d'affaires","tiles":[
+["Avancement des initiatives","58|% des jalons","Objectif 80 %","Alerte sous 60 %","Mensuelle","alert",73,"Jalons atteints sur la feuille de route"],
+["Croissance externe","1|opération","Objectif 3 par an","Alerte si aucune en 12 mois","Annuelle","watch",33,"Acquisitions et partenariats conclus"],
+["CA nouvelles activités","6|% du CA","Objectif 10 %","Alerte sous 5 %","Trimestrielle","watch",60,"Poids des relais de croissance"],
+["Synergies réalisées","1,2|M€ par an","Objectif 2 M€","Alerte sous 1 M€","Trimestrielle","watch",60,"Gains obtenus après acquisition"],
+["Délai de décision","11|semaines","Objectif 6 semaines","Alerte au-delà de 12","Trimestrielle","watch",55,"De l'étude à l'arbitrage"],
+["Part de marché ciblée","14|%","Objectif 18 %","Alerte sous 12 %","Semestrielle","watch",78,"Position sur les segments visés"]]}

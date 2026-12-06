@@ -1,0 +1,9 @@
+{"kicker":"Les huit KPI de la direction des achats, tableau de bord mensuel","title":"Direction des achats","note":"Exemple fictif : ETI industrielle, 150 M€ de chiffre d'affaires, 90 M€ d'achats","tiles":[
+["Économies réalisées","2,1|M€","Objectif 3 M€","Alerte sous 1,5 M€","Mensuelle","watch",70,"Gains sur le prix de référence"],
+["Impact sur le résultat","1,3|M€","Objectif 2,2 M€","Alerte sous 1 M€","Trimestrielle","watch",59,"Économies visibles au résultat"],
+["Couverture des dépenses","68|% des dépenses","Objectif 85 %","Alerte sous 65 %","Trimestrielle","watch",80,"Dépenses pilotées par les achats"],
+["Performance fournisseurs","74|sur 100","Objectif 80","Alerte sous 70","Mensuelle","watch",93,"Délais, qualité et conformité"],
+["Risque fournisseurs","22|% des dépenses","Objectif moins de 15 %","Alerte au-delà de 25 %","Trimestrielle","watch",68,"Fournisseurs fragiles ou uniques"],
+["Achats responsables","38|% des dépenses","Objectif 50 %","Alerte sous 30 %","Semestrielle","watch",76,"Fournisseurs évalués RSE"],
+["Délai de paiement","58|jours","Objectif 60 jours au plus","Alerte au-delà de 60 jours","Mensuelle","ok",100,"Respect du délai légal"],
+["ROI des achats","4,2|x","Objectif 6 x","Alerte sous 3 x","Annuelle","watch",70,"Économies par euro de coût achats"]]}

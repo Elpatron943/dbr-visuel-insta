@@ -1,0 +1,8 @@
+{"kicker":"Les sept KPI d'un acheteur famille, tableau de bord mensuel","title":"Acheteur famille ou catégorie","note":"Exemple fictif : famille pièces usinées, 18 M€ de dépenses par an","tiles":[
+["Économies négociées","640|k€","Objectif 900 k€","Alerte sous 500 k€","Mensuelle","watch",71,"Gain sur l'historique ou le budget"],
+["Mise en concurrence","62|% des dépenses","Objectif 80 %","Alerte sous 60 %","Trimestrielle","watch",78,"Achats passés après appel d'offres"],
+["Taille du panel","46|fournisseurs","Objectif 30","Alerte au-delà de 50","Semestrielle","watch",65,"Fournisseurs de la catégorie"],
+["Délai de traitement","9|jours","Objectif 5 jours","Alerte au-delà de 10","Mensuelle","watch",56,"Du besoin exprimé à la commande"],
+["Contractualisation","71|%","Objectif 85 %","Alerte sous 65 %","Trimestrielle","watch",84,"Dépenses sous contrat cadre"],
+["Hausses évitées","310|k€","Objectif 400 k€","Alerte sous 200 k€","Trimestrielle","watch",78,"Hausses refusées ou réduites"],
+["Délai de paiement négocié","52|jours","Objectif 60 jours","Alerte sous 45 jours","Trimestrielle","watch",87,"Conditions obtenues"]]}

@@ -1,0 +1,6 @@
+{"kicker":"Les cinq KPI d'un responsable des achats indirects, tableau de bord mensuel","title":"Responsable des achats indirects","note":"Exemple fictif : ETI industrielle, 22 M€ d'achats indirects","tiles":[
+["Économies frais généraux","420|k€","Objectif 700 k€","Alerte sous 300 k€","Trimestrielle","watch",60,"Gains hors production"],
+["Dépenses hors contrat","27|% des dépenses","Objectif moins de 10 %","Alerte au-delà de 25 %","Mensuelle","alert",37,"Achats sans le circuit prévu"],
+["Commandes par catalogue","34|%","Objectif 70 %","Alerte sous 30 %","Mensuelle","watch",49,"Commandes dématérialisées"],
+["Coût d'une commande","85|€","Objectif 40 €","Alerte au-delà de 100 €","Annuelle","watch",47,"Coût administratif d'un bon"],
+["Achat à paiement","38|jours","Objectif 20 jours","Alerte au-delà de 45","Mensuelle","watch",53,"Du besoin au paiement"]]}

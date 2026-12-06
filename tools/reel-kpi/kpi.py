@@ -118,7 +118,7 @@ def s_kpi(img, sc, lt, dur):
         d.text((x0, top + 210 + i * 52), ln, font=font(40, heavy=False), fill=fade(GREY, a))
     # valeur qui monte
     p = ease((lt - 0.5) / 1.6)
-    val = fr_int(sc["value"] * p)
+    val = (f"{sc['value'] * p:.{sc['decimals']}f}".replace(".", ",") if sc.get("decimals") else fr_int(sc["value"] * p))
     fv = font(200)
     d.text((x0, top + 300), val, font=fv, fill=fade(GOLD, a))
     d.text((x0 + d.textlength(val, font=fv) + 24, top + 410), sc["unit"], font=font(60), fill=fade(WHITE, a))

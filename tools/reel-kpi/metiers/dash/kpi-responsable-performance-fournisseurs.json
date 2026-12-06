@@ -1,0 +1,7 @@
+{"kicker":"Les six KPI d'un responsable performance fournisseurs, tableau de bord mensuel","title":"Performance fournisseurs, sourcing","note":"Exemple fictif : ETI industrielle, 150 M€ de chiffre d'affaires, 90 M€ d'achats","tiles":[
+["Note fournisseur","72|sur 100","Objectif 80","Alerte sous 65","Trimestrielle","watch",90,"Qualité, délai, prix et RSE"],
+["Fournisseurs qualifiés","118|fournisseurs","Objectif 140","Alerte sous 100","Semestrielle","watch",84,"Panel validé par catégorie"],
+["Non-conformité","1 450|PPM","Objectif 500 PPM","Alerte au-delà de 1 500","Mensuelle","watch",34,"Livraisons refusées ou réclamées"],
+["Évalués sur la RSE","38|% des dépenses","Objectif 60 %","Alerte sous 30 %","Semestrielle","watch",63,"Part du panel audité"],
+["Fournisseurs à risque","9|fournisseurs","Objectif moins de 4","Alerte au-delà de 10","Trimestrielle","watch",44,"Fragilité financière ou géographique"],
+["Délai de référencement","74|jours","Objectif 45 jours","Alerte au-delà de 90","Trimestrielle","watch",61,"Pour qualifier un fournisseur"]]}

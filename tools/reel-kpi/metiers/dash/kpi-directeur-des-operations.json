@@ -1,0 +1,7 @@
+{"kicker":"Les six KPI d'un directeur des opérations, tableau de bord mensuel","title":"Directeur des opérations","note":"Exemple fictif : ETI industrielle, 150 M€ de chiffre d'affaires","tiles":[
+["Marge opérationnelle","7,2|% du CA","Objectif 8,5 %","Alerte sous 6 %","Mensuelle","watch",85,"Résultat d'exploitation sur le CA"],
+["Coût de revient unitaire","48,6|€ par unité","Objectif 45 €","Alerte au-delà de 50 €","Mensuelle","watch",93,"Coût complet d'une unité"],
+["Taux de service","91|%","Objectif 97 %","Alerte sous 92 %","Hebdomadaire","alert",94,"Livré complet et à l'heure"],
+["Productivité","214|k€ par ETP","Objectif 230 k€","Alerte sous 200 k€","Trimestrielle","watch",93,"CA par équivalent temps plein"],
+["Délai de bout en bout","12|jours","Objectif 8 jours","Alerte au-delà de 14","Hebdomadaire","watch",67,"De la commande à la livraison"],
+["Coût de la non-qualité","2,6|% du CA","Objectif 1,5 %","Alerte au-delà de 3 %","Mensuelle","watch",58,"Pertes liées aux défauts"]]}

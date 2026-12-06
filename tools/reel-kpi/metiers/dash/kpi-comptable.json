@@ -1,0 +1,8 @@
+{"kicker":"Les sept KPI d'un chef comptable, tableau de bord mensuel","title":"Comptable, chef comptable","note":"Exemple fictif : PME industrielle, 40 M€ de chiffre d'affaires","tiles":[
+["Délai de clôture","8|jours ouvrés","Objectif 5 jours","Alerte au-delà de 10 jours","Mensuelle","watch",63,"Jours pour arrêter les comptes"],
+["Écritures corrigées","4|%","Objectif moins de 1 %","Alerte au-delà de 5 %","Mensuelle","watch",25,"Qualité de la saisie"],
+["Factures par ETP","900|par mois","Objectif 1 500","Alerte sous 800","Mensuelle","watch",60,"Productivité de l'équipe"],
+["Coût d'une facture","9|€","Objectif 4 €","Alerte au-delà de 10 €","Trimestrielle","watch",44,"Coût complet de traitement"],
+["Rapprochement auto","55|%","Objectif 90 %","Alerte sous 50 %","Mensuelle","watch",61,"Lignes bancaires lettrées seules"],
+["Factures dématérialisées","40|%","Objectif 100 %","Alerte sous 60 %","Mensuelle","alert",40,"Factures traitées sans papier"],
+["Réserves du CAC","2|réserves","Objectif 0","Alerte dès 1","Annuelle","alert",0,"Remarques à l'audit annuel"]]}

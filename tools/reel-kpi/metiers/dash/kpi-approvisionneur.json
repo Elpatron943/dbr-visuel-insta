@@ -1,0 +1,7 @@
+{"kicker":"Les six KPI d'un approvisionneur, tableau de bord mensuel","title":"Approvisionneur","note":"Exemple fictif : site industriel, 4 200 références achetées","tiles":[
+["Taux de rupture","3,8|% des références","Objectif moins de 1 %","Alerte au-delà de 3 %","Hebdomadaire","alert",26,"Absentes au moment du besoin"],
+["Couverture de stock","41|jours","Objectif 30 jours","Alerte au-delà de 45","Hebdomadaire","watch",73,"Jours de consommation en stock"],
+["Service fournisseur","87|%","Objectif 95 %","Alerte sous 85 %","Hebdomadaire","watch",92,"Livré complet et à l'heure"],
+["Commandes urgentes","14|%","Objectif moins de 5 %","Alerte au-delà de 15 %","Mensuelle","watch",36,"Passées en urgence"],
+["Délai fournisseur","23|jours","Objectif 18 jours","Alerte au-delà de 28","Mensuelle","watch",78,"De la commande à la réception"],
+["Sous le stock de sécurité","37|références","Objectif moins de 10","Alerte au-delà de 40","Quotidienne","watch",27,"Références sous le seuil"]]}

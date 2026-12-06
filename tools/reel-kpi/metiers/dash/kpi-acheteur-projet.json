@@ -1,0 +1,5 @@
+{"kicker":"Les quatre KPI d'un acheteur projet, tableau de bord mensuel","title":"Acheteur projet","note":"Exemple fictif : nouvelle ligne de production, 12 M€ d'achats","tiles":[
+["Budget achats du projet","106|% du budget","Objectif 100 %","Alerte au-delà de 105 %","Mensuelle","alert",94,"Engagé comparé au prévu"],
+["Livraisons à temps","84|%","Objectif 95 %","Alerte sous 85 %","Hebdomadaire","alert",88,"Arrivées à temps pour le projet"],
+["Coût cible","4|% au-dessus","Objectif atteint","Alerte au-delà de 5 %","Mensuelle","watch",60,"Écart au coût visé"],
+["Fournisseurs qualifiés","70|% à temps","Objectif 100 %","Alerte sous 80 %","Mensuelle","alert",70,"Panel validé avant la date limite"]]}

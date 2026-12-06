@@ -1,0 +1,5 @@
+{"kicker":"Les quatre KPI d'un analyste FP&A, tableau de bord","title":"FP&A, analyste financier","note":"Exemple fictif : ETI de 200 M€ de chiffre d'affaires, 8 business units","tiles":[
+["Précision des prévisions","7|% d'écart","Objectif moins de 3 %","Alerte au-delà de 8 %","Trimestrielle","watch",43,"Écart entre plan et réalisé"],
+["Délai du budget","14|semaines","Objectif 8 semaines","Alerte au-delà de 16 semaines","Annuelle","watch",57,"Temps pour bâtir le budget"],
+["Reprévisions par an","2|reprévisions","Objectif 4","Alerte sous 2","Annuelle","watch",50,"Mises à jour du forecast"],
+["Analyses à temps","70|%","Objectif 95 %","Alerte sous 70 %","Mensuelle","alert",74,"Études rendues dans les délais"]]}

@@ -1,0 +1,6 @@
+{"kicker":"Les cinq KPI d'un comptable fournisseurs, tableau de bord mensuel","title":"Comptable fournisseurs","note":"Exemple fictif : PME industrielle, 40 M€ de chiffre d'affaires, 1 500 factures par mois","tiles":[
+["Délai de traitement","12|jours","Objectif 5 jours","Alerte au-delà de 15 jours","Mensuelle","watch",42,"De la réception à la validation"],
+["Payées à l'échéance","78|%","Objectif 95 %","Alerte sous 75 %","Mensuelle","watch",82,"Factures réglées dans les délais"],
+["Pénalités de retard","4 200|€","Objectif 0 €","Alerte au-delà de 3 000 €","Mensuelle","alert",10,"Intérêts et indemnités versés"],
+["Escomptes obtenus","1 800|€","Objectif 5 000 €","Alerte sous 1 000 €","Mensuelle","watch",36,"Remises pour paiement anticipé"],
+["Factures bloquées","140|factures","Objectif moins de 30","Alerte au-delà de 100","Hebdomadaire","alert",21,"En attente de validation"]]}

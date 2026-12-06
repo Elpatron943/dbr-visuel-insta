@@ -1,0 +1,9 @@
+{"kicker":"Les huit KPI d'un directeur général, tableau de bord mensuel","title":"Directeur général","note":"Exemple fictif : ETI industrielle détenue par un fonds, 150 M€ de chiffre d'affaires","tiles":[
+["Croissance du CA","4,2|% sur un an","Objectif 6 %","Alerte sous 2 %","Trimestrielle","watch",70,"Écart avec l'année précédente"],
+["Résultat net","5,7|M€","Objectif 7 M€","Alerte sous 4 M€","Trimestrielle","watch",81,"Bénéfice après coûts et impôts"],
+["Atteinte du budget","94|% du budget","Objectif 100 %","Alerte sous 95 %","Mensuelle","alert",94,"Réalisé comparé au budget voté"],
+["Respect de la guidance","1,5|point d'écart","Objectif moins de 0,5 point","Alerte au-delà de 2 points","Trimestrielle","watch",33,"Écart avec l'objectif annoncé"],
+["Valorisation","210|M€","Objectif 240 M€","Alerte sous 180 M€","Annuelle","watch",88,"Valeur estimée de l'entreprise"],
+["Rétention des dirigeants","2|départs par an","Objectif aucun","Alerte au-delà de 2","Annuelle","watch",40,"Départs non souhaités au comité"],
+["Satisfaction client","28|NPS","Objectif 40","Alerte sous 20","Semestrielle","watch",70,"Recommandation, de -100 à +100"],
+["Score de réputation","64|sur 100","Objectif 70","Alerte sous 55","Trimestrielle","watch",91,"Perception par ses publics"]]}

@@ -1,0 +1,7 @@
+{"kicker":"Les six KPI d'un directeur des achats, tableau de bord mensuel","title":"Directeur des achats","note":"Exemple fictif : ETI industrielle, 150 M€ de chiffre d'affaires, 90 M€ d'achats","tiles":[
+["Économies au résultat","1,3|M€","Objectif 2,2 M€","Alerte sous 1 M€","Trimestrielle","watch",59,"Impact achats sur le résultat"],
+["Couverture des dépenses","68|%","Objectif 85 %","Alerte sous 65 %","Trimestrielle","watch",80,"Dépenses pilotées par les achats"],
+["Coût de la fonction","0,55|% des dépenses","Objectif 0,5 %","Alerte au-delà de 0,7 %","Annuelle","watch",91,"Budget achats sur dépenses gérées"],
+["ROI des achats","4,2|x","Objectif 6 x","Alerte sous 3 x","Annuelle","watch",70,"Économies sur coût de la direction"],
+["Satisfaction interne","6,4|sur 10","Objectif 8","Alerte sous 6","Semestrielle","watch",80,"Note des directions servies"],
+["Fournisseurs sécurisés","55|% sous contrat","Objectif 80 %","Alerte sous 50 %","Trimestrielle","watch",69,"Stratégiques en contrat pluriannuel"]]}

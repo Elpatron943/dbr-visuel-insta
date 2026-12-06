@@ -1,0 +1,5 @@
+{"kicker":"Les quatre KPI d'un chief of staff, tableau de bord mensuel","title":"Chief of staff","note":"Exemple fictif : ETI industrielle, 150 M€ de chiffre d'affaires","tiles":[
+["Calendrier de gouvernance","88|% des instances","Objectif 100 %","Alerte sous 85 %","Trimestrielle","watch",88,"Comités tenus comme prévu"],
+["Décisions mises en œuvre","63|% à l'échéance","Objectif 85 %","Alerte sous 70 %","Mensuelle","alert",74,"Actions du comité réalisées à temps"],
+["Délai d'arbitrage","23|jours","Objectif 10 jours","Alerte au-delà de 30","Mensuelle","watch",43,"De la remontée à la décision"],
+["Sujets en retard","17|décisions","Objectif moins de 5","Alerte au-delà de 15","Hebdomadaire","alert",29,"Échéances dépassées"]]}

@@ -1,0 +1,9 @@
+{"kicker":"Les huit KPI de la direction financière, tableau de bord mensuel","title":"Direction financière","note":"Exemple fictif : ETI industrielle, 150 M€ de chiffre d'affaires","tiles":[
+["Marge brute","33|%","Objectif 35 %","Alerte sous 31 %","Mensuelle","watch",94,"CA moins coûts directs"],
+["Marge nette","3,8|%","Objectif 5 %","Alerte sous 3 %","Mensuelle","watch",76,"Résultat net sur le CA"],
+["BFR","52|jours de CA","Objectif 42 jours","Alerte au-delà de 55 jours","Mensuelle","watch",81,"Argent immobilisé dans le cycle"],
+["DSO","61|jours","Objectif 50 jours","Alerte au-delà de 60 jours","Mensuelle","alert",82,"Délai d'encaissement client"],
+["DPO","48|jours","Objectif 55 jours","Alerte sous 45 jours","Mensuelle","watch",87,"Délai de paiement fournisseur"],
+["Conversion de trésorerie","71|jours","Objectif 55 jours","Alerte au-delà de 75 jours","Mensuelle","watch",77,"Du décaissement à l'encaissement"],
+["Fiabilité du forecast","6|% d'écart","Objectif moins de 3 %","Alerte au-delà de 8 %","Trimestrielle","watch",50,"Écart entre prévision et réalisé"],
+["Délai de clôture","9|jours ouvrés","Objectif 5 jours","Alerte au-delà de 10 jours","Mensuelle","watch",56,"Jours pour arrêter les comptes"]]}
