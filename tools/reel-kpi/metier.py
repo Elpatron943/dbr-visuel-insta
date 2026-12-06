@@ -78,7 +78,7 @@ def main():
          "say": "Si ta solution ne touche aucun de ses indicateurs, il n'aura aucune sensibilité. Ses priorités 2027 sont sous ce lien."},
     ]
     spec = {"slug": w["slug"], "kicker": "UN KPI, UN MÉTIER", "episode": f"Métier {w['episode']}/72",
-            "voice": "fr-CH-ArianeNeural", "rate": "+4%", "scenes": scenes}
+            "voice": "fr-FR-Soleil:MAI-Voice-2-Flash", "rate": "+12%", "scenes": scenes}
     name = w["slug"].replace("kpi-", "")
     folder = os.path.join(ROOT, "a-publier", f"{date}-kpi-metier-{name}")
     os.makedirs(folder, exist_ok=True)

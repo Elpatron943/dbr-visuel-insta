@@ -1,1 +1,1 @@
-fr-CH-ArianeNeural|+4%|La précision de sa reprévision.
+fr-FR-Soleil:MAI-Voice-2-Flash|+12%|La précision de sa reprévision.
