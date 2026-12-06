@@ -252,7 +252,11 @@ def s_open(img, sc, lt, dur):
     if sc.get("next"):
         q = ease((lt - seg_t(sc, sc.get("next_seg", 2))) / 0.35)
         if q > 0:
-            ctext(d, top + 330, sc["next"], font(60), fade(GOLD, q))
+            ny = top + 330
+            if sc.get("punch"):
+                fp = font(96)
+                ny = max(ny, top + 60 + len(wrap(d, sc["punch"], fp, W - 2 * M)) * int(96 * 1.15) + 50)
+            ctext(d, ny, sc["next"], font(60), fade(GOLD, q))
 
 
 def s_level(img, sc, lt, dur):
@@ -266,7 +270,7 @@ def s_level(img, sc, lt, dur):
     top = 620
     b = ease((lt - 0.2) / 0.3)
     rrect(d, (M, top, W - M, top + len(lines) * lh + 110), 10, fade(CARD, b), outline=fade(GOLD if sc["stars"] >= 5 else EDGE, b), width=3)
-    words_in(d, lines, top + 55, fq, WHITE, lt, start=seg_t(sc, 1), per=0.12, lh=lh)
+    words_in(d, lines, top + 55, fq, WHITE, lt, start=sc.get("answer_start", seg_t(sc, 1)), per=0.12 if "answer_start" not in sc else 0.03, lh=lh)
     w = ease((lt - dur + 1.6) / 0.35)
     if w > 0:
         fw = font(44, heavy=False)

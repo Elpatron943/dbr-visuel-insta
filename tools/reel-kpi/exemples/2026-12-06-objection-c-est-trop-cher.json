@@ -1,0 +1,111 @@
+{
+  "slug": "c-est-trop-cher",
+  "kicker": "L'OBJECTION EN 5 NIVEAUX",
+  "episode": "Épisode 1",
+  "voice": "fr-FR-DeniseNeural",
+  "voices": {
+    "commercial": "fr-CH-ArianeNeural",
+    "client": "fr-FR-HenriNeural"
+  },
+  "rate": "+4%",
+  "scenes": [
+    {
+      "type": "open",
+      "title": "Tu réponds encore :",
+      "card": "« Je comprends. Trop cher par rapport à quoi ? »",
+      "card_size": 66,
+      "punch": "quand ton client te dit « C'est trop cher » ?",
+      "next": "Il y a 4 niveaux au-dessus.",
+      "punch_seg": 2,
+      "next_seg": 4,
+      "say": [
+        "Tu réponds encore :",
+        {
+          "who": "commercial",
+          "text": "Je comprends. Trop cher par rapport à quoi ?"
+        },
+        "quand ton client te dit :",
+        {
+          "who": "client",
+          "text": "C'est trop cher."
+        },
+        "Il y a quatre niveaux au-dessus."
+      ]
+    },
+    {
+      "type": "level",
+      "stars": 1,
+      "label": "1 étoile",
+      "answer": "« Je comprends. Trop cher par rapport à quoi ? »",
+      "why": "Tu demandes à quoi il compare, sans baisser ton prix.",
+      "answer_start": 0.2,
+      "say": [
+        "Ça, c'est le niveau un.",
+        "Tu demandes à quoi il compare, sans baisser ton prix."
+      ]
+    },
+    {
+      "type": "level",
+      "stars": 2,
+      "label": "2 étoiles",
+      "answer": "« Le montant dépasse ce que vous aviez en tête. Quel chiffre aviez-vous, et sur quelle base ? »",
+      "why": "Tu obtiens son chiffre de référence et d'où il vient.",
+      "say": [
+        "Deux étoiles.",
+        {
+          "who": "commercial",
+          "text": "Le montant dépasse ce que vous aviez en tête. Quel chiffre aviez-vous, et sur quelle base ?"
+        }
+      ]
+    },
+    {
+      "type": "ladder",
+      "title": "Les 5 niveaux",
+      "hidden": "Niveaux 3, 4 et 5 : sous le lien",
+      "rows": [
+        [
+          1,
+          "Trop cher par rapport à quoi ?",
+          true
+        ],
+        [
+          2,
+          "Quel chiffre aviez-vous, et sur quelle base ?",
+          true
+        ],
+        [
+          3,
+          "Si le prix était à votre niveau, resterait-i",
+          false
+        ],
+        [
+          4,
+          "Qui valide ce montant chez vous, et à quoi l",
+          false
+        ],
+        [
+          5,
+          "Trop cher : est-ce le prix, le risque que vo",
+          false
+        ]
+      ],
+      "say": [
+        "Et les niveaux trois, quatre et cinq ?",
+        "Ils sont sous ce lien, avec toutes les autres objections."
+      ]
+    },
+    {
+      "type": "close",
+      "line": "Et toi, ta réponse vaut combien d'étoiles ?",
+      "sub": "Dis-le en commentaire",
+      "sub_seg": 1,
+      "site_seg": 1,
+      "site": "daily-business-review.com",
+      "cta": "Lien en bio",
+      "say": [
+        "Et toi, ta réponse vaut combien d'étoiles ?",
+        "Dis-le en commentaire."
+      ]
+    }
+  ]
+}
