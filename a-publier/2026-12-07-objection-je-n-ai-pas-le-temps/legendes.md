@@ -1,35 +1,37 @@
-# L'objection en 5 niveaux : « Je n'ai pas le temps. »
+# Les réponses qui font basculer : « Je n'ai pas le temps. »
 
-Page des 5 niveaux : https://daily-business-review.com/punchlines/je-n-ai-pas-le-temps/#niveaux
+Page des réponses : https://daily-business-review.com/punchlines/je-n-ai-pas-le-temps/#niveaux
 
 ## Instagram
-« Je n'ai pas le temps. » Tu enchaînes sur ton pitch ? Il a déjà raccroché.
+Tu réponds encore « Je comprends, je suis pris aussi. Quand auriez-vous deux minutes ? » quand ton client te dit « Je n'ai pas le temps » ?
 
-Voici les deux premiers niveaux de réponse, sur cinq. Le niveau 1 respecte son temps et obtient un créneau, le niveau 2 sépare son agenda de son intérêt.
+Elle a un impact faible sur sa décision : tu respectes son temps et tu obtiens un créneau. La suivante change déjà sa trajectoire : tu sépares son agenda de son intérêt.
 
-Les niveaux 3, 4 et 5 sont sur daily-business-review.com, lien en bio.
+Les trois réponses qui font vraiment basculer sa décision, celles des commerciaux les plus avancés, sont sur daily-business-review.com, lien en bio.
 
-Et toi, ta réponse vaut combien d'étoiles ? Dis-le en commentaire.
+Et toi, ta réponse change-t-elle sa décision ? Dis-le en commentaire.
 
 #vente #venteb2b #coldcall #prospection #objection #commercial #sales #businessdeveloper
 
 ## TikTok
-« Je n'ai pas le temps. » Tu pitches ? Il a déjà raccroché. Les niveaux 1 et 2 sont ici, les 3 meilleurs sont sous le lien en bio.
-#vente #prospection #coldcall #commercial #sales
+Tu réponds encore « Je comprends, je suis pris aussi. Quand auriez-vous deux minutes ? » quand ton client te dit « Je n'ai pas le temps » ? Les plus avancés répondent autrement. Leurs trois réponses sont sous le lien en bio.
+#vente #coldcall #prospection #commercial #sales
 
 ## LinkedIn
-« Je n'ai pas le temps. » Si tu enchaînes sur ton pitch, il a déjà raccroché.
-Voici les deux premiers niveaux de réponse, sur cinq.
+Tu réponds encore « Je comprends, je suis pris aussi. Quand auriez-vous deux minutes ? » quand ton client te dit « Je n'ai pas le temps » ?
+Chaque réponse change un peu plus la trajectoire de sa décision.
 
-1 étoile : « Je comprends, je suis pris aussi. Quand auriez-vous deux minutes ? » Tu respectes son temps et tu obtiens un créneau.
-2 étoiles : « Pas le temps maintenant, ou pas le temps pour ce sujet ? » Tu sépares son agenda de son intérêt.
+Impact faible : « Je comprends, je suis pris aussi. Quand auriez-vous deux minutes ? » Tu respectes son temps et tu obtiens un créneau.
+Sa décision commence à bouger : « Pas le temps maintenant, ou pas le temps pour ce sujet ? » Tu sépares son agenda de son intérêt.
 
-Les niveaux 3, 4 et 5 : https://daily-business-review.com/punchlines/je-n-ai-pas-le-temps/#niveaux
+Les trois réponses qui la font basculer, celles des commerciaux les plus avancés : https://daily-business-review.com/punchlines/je-n-ai-pas-le-temps/#niveaux
 
 ## X
-« Je n'ai pas le temps. » Tu pitches ? Il a déjà raccroché. Deux niveaux de réponse sur cinq ici, les trois meilleurs : https://daily-business-review.com/punchlines/je-n-ai-pas-le-temps/#niveaux
+Tu réponds encore « Je comprends, je suis pris aussi. Quand auriez-vous deux minutes ? » quand ton client te dit « Je n'ai pas le temps » ? Les plus avancés répondent autrement : https://daily-business-review.com/punchlines/je-n-ai-pas-le-temps/#niveaux
 
 ## YouTube Shorts
-Titre : « Je n'ai pas le temps » : les 2 premiers niveaux de réponse sur 5 #shorts
-Description : L'objection du cold call, niveaux 1 et 2. Les niveaux 3, 4 et 5 : https://daily-business-review.com/punchlines/je-n-ai-pas-le-temps/#niveaux
-#shorts #vente #prospection #objection
+Titre : « Je n'ai pas le temps » : tu réponds encore comme ça ? #shorts
+Description : L'objection du cold call : deux réponses, de plus en plus d'impact sur la décision. Les trois des plus avancés : https://daily-business-review.com/punchlines/je-n-ai-pas-le-temps/#niveaux
+#shorts #vente #objection #coldcall
+
+Accroche : question qui pique (réponse faible puis objection), cadrage impact sur la décision, voulu par Tony le 06/12/2026

@@ -9,50 +9,50 @@
  {
   "date": "2026-12-07",
   "slug": "je-n-ai-pas-le-temps",
-  "accroche": "Tu pitches ? Il a raccroché.",
-  "structure": "erreur coûteuse",
+  "accroche": "Tu réponds encore « Je comprends, je suis pris aussi. Quand auriez-vous deux minutes ? » quand ton client te dit « Je n'ai pas le temps » ?",
+  "structure": "question qui pique",
   "dossier": "a-publier/2026-12-07-objection-je-n-ai-pas-le-temps"
  },
  {
   "date": "2026-12-09",
   "slug": "on-n-a-pas-de-probleme",
-  "accroche": "Tout va bien ? Vraiment ?",
-  "structure": "question de doute",
+  "accroche": "Tu réponds encore « Tant mieux. Comment cela se passe-t-il concrètement aujourd'hui ? » quand ton client te dit « On n'a pas de problème » ?",
+  "structure": "question qui pique",
   "dossier": "a-publier/2026-12-09-objection-on-n-a-pas-de-probleme"
  },
  {
   "date": "2026-12-11",
   "slug": "votre-outil-a-l-air-complique",
-  "accroche": "Tu refais la démo ? Raté.",
-  "structure": "erreur coûteuse",
+  "accroche": "Tu réponds encore « Merci de me le dire. Qu'est-ce qui vous paraît le plus compliqué ? » quand ton client te dit « Votre outil a l'air compliqué » ?",
+  "structure": "question qui pique",
   "dossier": "a-publier/2026-12-11-objection-votre-outil-a-l-air-complique"
  },
  {
   "date": "2026-12-13",
   "slug": "ce-n-est-pas-moi-qui-decide",
-  "accroche": "Pas décideur ? Tant mieux.",
-  "structure": "contre-intuitif",
+  "accroche": "Tu réponds encore « Merci de me le dire. Qui serait la bonne personne ? » quand ton client te dit « Ce n'est pas moi qui décide » ?",
+  "structure": "question qui pique",
   "dossier": "a-publier/2026-12-13-objection-ce-n-est-pas-moi-qui-decide"
  },
  {
   "date": "2026-12-15",
   "slug": "votre-concurrent-est-moins-cher",
-  "accroche": "Tu t'alignes ? Marge perdue.",
-  "structure": "erreur coûteuse",
+  "accroche": "Tu réponds encore « Il est normal de comparer. Qu'est-ce qui vous plaît dans leur offre ? » quand ton client te dit « Votre concurrent est moins cher » ?",
+  "structure": "question qui pique",
   "dossier": "a-publier/2026-12-15-objection-votre-concurrent-est-moins-cher"
  },
  {
   "date": "2026-12-17",
   "slug": "on-doit-encore-reflechir",
-  "accroche": "Réfléchir ? Souvent un non.",
-  "structure": "vérité qui dérange",
+  "accroche": "Tu réponds encore « Bien sûr. Qu'est-ce qui reste à réfléchir à vos yeux ? » quand ton client te dit « On doit encore réfléchir » ?",
+  "structure": "question qui pique",
   "dossier": "a-publier/2026-12-17-objection-on-doit-encore-reflechir"
  },
  {
   "date": "2026-12-19",
   "slug": "envoyez-moi-un-mail",
-  "accroche": "Tu dis oui ? Mail jamais lu.",
-  "structure": "erreur coûteuse",
+  "accroche": "Tu réponds encore « Volontiers. Qu'aimeriez-vous y trouver pour que cela vaille la lecture ? » quand ton client te dit « Envoyez-moi un mail » ?",
+  "structure": "question qui pique",
   "dossier": "a-publier/2026-12-19-objection-envoyez-moi-un-mail"
  }
 ]

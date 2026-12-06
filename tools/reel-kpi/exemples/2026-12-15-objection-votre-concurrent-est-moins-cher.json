@@ -1,54 +1,54 @@
 {
   "slug": "votre-concurrent-est-moins-cher",
-  "kicker": "L'OBJECTION EN 5 NIVEAUX",
+  "kicker": "LES RÉPONSES QUI FONT BASCULER",
   "episode": "Épisode 6",
-  "voice": "fr-FR-DeniseNeural",
+  "voice": "fr-FR-Soleil:MAI-Voice-2-Flash",
   "voices": {
-    "commercial": "fr-CH-ArianeNeural",
+    "commercial": "fr-FR-Soleil:MAI-Voice-2-Flash",
     "client": "fr-FR-HenriNeural"
   },
   "rate": "+4%",
   "scenes": [
     {
       "type": "open",
-      "title": "Le client te dit :",
-      "card": "« Votre concurrent est moins cher. »",
-      "punch": "Tu t'alignes ? Marge perdue.",
-      "next": "Les 2 premiers niveaux sur 5",
-      "punch_seg": 2,
-      "next_seg": 3,
+      "title": "Tu réponds encore :",
+      "card": "« Il est normal de comparer. Qu'est-ce qui vous plaît dans leur offre ? »",
+      "card_size": 66,
+      "punch": "quand ton client te dit « Votre concurrent est moins cher » ?",
+      "next": "Les plus avancés répondent autrement.",
+      "punch_seg": 1,
+      "next_seg": 2,
       "say": [
-        "Le client te dit :",
-        {
-          "who": "client",
-          "text": "Votre concurrent est moins cher."
-        },
-        "Si tu t'alignes sur son prix, tu viens de brader ta marge.",
-        "Voici les deux premiers niveaux, sur cinq."
-      ]
-    },
-    {
-      "type": "level",
-      "stars": 1,
-      "label": "1 étoile",
-      "answer": "« Il est normal de comparer. Qu'est-ce qui vous plaît dans leur offre ? »",
-      "why": "Tu lui fais dire ce qui le séduit, sans critiquer.",
-      "say": [
-        "Une étoile.",
+        "Tu réponds encore :",
         {
           "who": "commercial",
           "text": "Il est normal de comparer. Qu'est-ce qui vous plaît dans leur offre ?"
-        }
+        },
+        "Les plus avancés répondent autrement."
       ]
     },
     {
       "type": "level",
+      "gauge": true,
+      "stars": 1,
+      "label": "Impact faible",
+      "answer": "« Il est normal de comparer. Qu'est-ce qui vous plaît dans leur offre ? »",
+      "why": "Tu lui fais dire ce qui le séduit, sans critiquer.",
+      "answer_start": 0.2,
+      "say": [
+        "Impact faible.",
+        "Tu lui fais dire ce qui le séduit, sans critiquer."
+      ]
+    },
+    {
+      "type": "level",
+      "gauge": true,
       "stars": 2,
-      "label": "2 étoiles",
+      "label": "Sa décision commence à bouger",
       "answer": "« Qu'est-ce que leur offre inclut, et qu'est-ce qu'elle n'inclut pas, selon vous ? »",
       "why": "Tu ramènes la comparaison sur une base commune.",
       "say": [
-        "Deux étoiles.",
+        "Celle-ci change déjà sa trajectoire.",
         {
           "who": "commercial",
           "text": "Qu'est-ce que leur offre inclut, et qu'est-ce qu'elle n'inclut pas, selon vous ?"
@@ -57,8 +57,9 @@
     },
     {
       "type": "ladder",
-      "title": "Les 5 niveaux",
-      "hidden": "Niveaux 3, 4 et 5 : sous le lien",
+      "gauge": true,
+      "title": "De plus en plus d'impact",
+      "hidden": "Les 3 réponses des plus avancés : sous le lien",
       "rows": [
         [
           1,
@@ -87,20 +88,20 @@
         ]
       ],
       "say": [
-        "Et les niveaux trois, quatre et cinq ?",
-        "Ils sont sous ce lien, avec toutes les autres objections."
+        "Les trois qui font basculer sa décision,",
+        "celles des plus avancés, sont sous ce lien."
       ]
     },
     {
       "type": "close",
-      "line": "Et toi, ta réponse vaut combien d'étoiles ?",
+      "line": "Et toi, ta réponse change-t-elle sa décision ?",
       "sub": "Dis-le en commentaire",
       "sub_seg": 1,
       "site_seg": 1,
       "site": "daily-business-review.com",
       "cta": "Lien en bio",
       "say": [
-        "Et toi, ta réponse vaut combien d'étoiles ?",
+        "Et toi, ta réponse change-t-elle sa décision ?",
         "Dis-le en commentaire."
       ]
     }

@@ -1,37 +1,37 @@
-# L'objection en 5 niveaux : « Votre concurrent est moins cher. »
+# Les réponses qui font basculer : « Votre concurrent est moins cher. »
 
-Page des 5 niveaux : https://daily-business-review.com/punchlines/votre-concurrent-est-moins-cher/#niveaux
+Page des réponses : https://daily-business-review.com/punchlines/votre-concurrent-est-moins-cher/#niveaux
 
 ## Instagram
-« Votre concurrent est moins cher. » Si tu t'alignes sur son prix, tu viens de brader ta marge.
+Tu réponds encore « Il est normal de comparer. Qu'est-ce qui vous plaît dans leur offre ? » quand ton client te dit « Votre concurrent est moins cher » ?
 
-Voici les deux premiers niveaux de réponse, sur cinq. Au niveau 1, tu lui fais dire ce qui le séduit, sans critiquer. Au niveau 2, tu ramènes la comparaison sur une base commune.
+Elle a un impact faible sur sa décision : tu lui fais dire ce qui le séduit, sans critiquer. La suivante change déjà sa trajectoire : tu ramènes la comparaison sur une base commune.
 
-Les niveaux 3, 4 et 5 sont sur daily-business-review.com, lien en bio.
+Les trois réponses qui font vraiment basculer sa décision, celles des commerciaux les plus avancés, sont sur daily-business-review.com, lien en bio.
 
-Et toi, ta réponse vaut combien d'étoiles ? Dis-le en commentaire.
+Et toi, ta réponse change-t-elle sa décision ? Dis-le en commentaire.
 
 #vente #venteb2b #negociation #prix #objection #commercial #sales #businessdeveloper
 
 ## TikTok
-« Votre concurrent est moins cher. » Tu t'alignes ? Marge perdue. Les niveaux 1 et 2 sont ici, les 3 meilleurs sont sous le lien en bio.
+Tu réponds encore « Il est normal de comparer. Qu'est-ce qui vous plaît dans leur offre ? » quand ton client te dit « Votre concurrent est moins cher » ? Les plus avancés répondent autrement. Leurs trois réponses sont sous le lien en bio.
 #vente #negociation #prix #commercial #sales
 
 ## LinkedIn
-« Votre concurrent est moins cher. » Si tu t'alignes sur son prix, tu viens de brader ta marge.
-Voici les deux premiers niveaux de réponse, sur cinq.
+Tu réponds encore « Il est normal de comparer. Qu'est-ce qui vous plaît dans leur offre ? » quand ton client te dit « Votre concurrent est moins cher » ?
+Chaque réponse change un peu plus la trajectoire de sa décision.
 
-1 étoile : « Il est normal de comparer. Qu'est-ce qui vous plaît dans leur offre ? » Tu lui fais dire ce qui le séduit, sans critiquer.
-2 étoiles : « Qu'est-ce que leur offre inclut, et qu'est-ce qu'elle n'inclut pas, selon vous ? » Tu ramènes la comparaison sur une base commune.
+Impact faible : « Il est normal de comparer. Qu'est-ce qui vous plaît dans leur offre ? » Tu lui fais dire ce qui le séduit, sans critiquer.
+Sa décision commence à bouger : « Qu'est-ce que leur offre inclut, et qu'est-ce qu'elle n'inclut pas, selon vous ? » Tu ramènes la comparaison sur une base commune.
 
-Les niveaux 3, 4 et 5 : https://daily-business-review.com/punchlines/votre-concurrent-est-moins-cher/#niveaux
+Les trois réponses qui la font basculer, celles des commerciaux les plus avancés : https://daily-business-review.com/punchlines/votre-concurrent-est-moins-cher/#niveaux
 
 ## X
-« Votre concurrent est moins cher. » Tu t'alignes ? Marge perdue. Deux niveaux de réponse sur cinq ici, les trois meilleurs : https://daily-business-review.com/punchlines/votre-concurrent-est-moins-cher/#niveaux
+Tu réponds encore « Il est normal de comparer. Qu'est-ce qui vous plaît dans leur offre ? » quand ton client te dit « Votre concurrent est moins cher » ? Les plus avancés répondent autrement : https://daily-business-review.com/punchlines/votre-concurrent-est-moins-cher/#niveaux
 
 ## YouTube Shorts
-Titre : « Votre concurrent est moins cher » : les 2 premiers niveaux de réponse sur 5 #shorts
-Description : L'objection de la négociation, niveaux 1 et 2. Les niveaux 3, 4 et 5 : https://daily-business-review.com/punchlines/votre-concurrent-est-moins-cher/#niveaux
+Titre : « Votre concurrent est moins cher » : tu réponds encore comme ça ? #shorts
+Description : L'objection de la négociation : deux réponses, de plus en plus d'impact sur la décision. Les trois des plus avancés : https://daily-business-review.com/punchlines/votre-concurrent-est-moins-cher/#niveaux
 #shorts #vente #objection #negociation
 
-Accroche : erreur coûteuse · 22/25
+Accroche : question qui pique (réponse faible puis objection), cadrage impact sur la décision, voulu par Tony le 06/12/2026

@@ -1,37 +1,37 @@
-# L'objection en 5 niveaux : « Ce n'est pas moi qui décide. »
+# Les réponses qui font basculer : « Ce n'est pas moi qui décide. »
 
-Page des 5 niveaux : https://daily-business-review.com/punchlines/ce-n-est-pas-moi-qui-decide/#niveaux
+Page des réponses : https://daily-business-review.com/punchlines/ce-n-est-pas-moi-qui-decide/#niveaux
 
 ## Instagram
-« Ce n'est pas moi qui décide. » Ne raccroche surtout pas : il peut t'ouvrir la bonne porte.
+Tu réponds encore « Merci de me le dire. Qui serait la bonne personne ? » quand ton client te dit « Ce n'est pas moi qui décide » ?
 
-Voici les deux premiers niveaux de réponse, sur cinq. Au niveau 1, tu prends l'information sans insister. Au niveau 2, tu comprends le vrai circuit de la décision.
+Elle a un impact faible sur sa décision : tu prends l'information sans insister. La suivante change déjà sa trajectoire : tu comprends le vrai circuit de la décision.
 
-Les niveaux 3, 4 et 5 sont sur daily-business-review.com, lien en bio.
+Les trois réponses qui font vraiment basculer sa décision, celles des commerciaux les plus avancés, sont sur daily-business-review.com, lien en bio.
 
-Et toi, ta réponse vaut combien d'étoiles ? Dis-le en commentaire.
+Et toi, ta réponse change-t-elle sa décision ? Dis-le en commentaire.
 
 #vente #venteb2b #qualification #decideur #objection #commercial #sales #businessdeveloper
 
 ## TikTok
-« Ce n'est pas moi qui décide. » Pas décideur ? Tant mieux. Les niveaux 1 et 2 sont ici, les 3 meilleurs sont sous le lien en bio.
+Tu réponds encore « Merci de me le dire. Qui serait la bonne personne ? » quand ton client te dit « Ce n'est pas moi qui décide » ? Les plus avancés répondent autrement. Leurs trois réponses sont sous le lien en bio.
 #vente #qualification #decideur #commercial #sales
 
 ## LinkedIn
-« Ce n'est pas moi qui décide. » Ne raccroche surtout pas : il peut t'ouvrir la bonne porte.
-Voici les deux premiers niveaux de réponse, sur cinq.
+Tu réponds encore « Merci de me le dire. Qui serait la bonne personne ? » quand ton client te dit « Ce n'est pas moi qui décide » ?
+Chaque réponse change un peu plus la trajectoire de sa décision.
 
-1 étoile : « Merci de me le dire. Qui serait la bonne personne ? » Tu prends l'information sans insister.
-2 étoiles : « Qui s'en occupe, et comment le sujet arrive-t-il jusqu'à lui ? » Tu comprends le vrai circuit de la décision.
+Impact faible : « Merci de me le dire. Qui serait la bonne personne ? » Tu prends l'information sans insister.
+Sa décision commence à bouger : « Qui s'en occupe, et comment le sujet arrive-t-il jusqu'à lui ? » Tu comprends le vrai circuit de la décision.
 
-Les niveaux 3, 4 et 5 : https://daily-business-review.com/punchlines/ce-n-est-pas-moi-qui-decide/#niveaux
+Les trois réponses qui la font basculer, celles des commerciaux les plus avancés : https://daily-business-review.com/punchlines/ce-n-est-pas-moi-qui-decide/#niveaux
 
 ## X
-« Ce n'est pas moi qui décide. » Pas décideur ? Tant mieux. Deux niveaux de réponse sur cinq ici, les trois meilleurs : https://daily-business-review.com/punchlines/ce-n-est-pas-moi-qui-decide/#niveaux
+Tu réponds encore « Merci de me le dire. Qui serait la bonne personne ? » quand ton client te dit « Ce n'est pas moi qui décide » ? Les plus avancés répondent autrement : https://daily-business-review.com/punchlines/ce-n-est-pas-moi-qui-decide/#niveaux
 
 ## YouTube Shorts
-Titre : « Ce n'est pas moi qui décide » : les 2 premiers niveaux de réponse sur 5 #shorts
-Description : L'objection de la qualification, niveaux 1 et 2. Les niveaux 3, 4 et 5 : https://daily-business-review.com/punchlines/ce-n-est-pas-moi-qui-decide/#niveaux
+Titre : « Ce n'est pas moi qui décide » : tu réponds encore comme ça ? #shorts
+Description : L'objection de la qualification : deux réponses, de plus en plus d'impact sur la décision. Les trois des plus avancés : https://daily-business-review.com/punchlines/ce-n-est-pas-moi-qui-decide/#niveaux
 #shorts #vente #objection #qualification
 
-Accroche : contre-intuitif · 20/25
+Accroche : question qui pique (réponse faible puis objection), cadrage impact sur la décision, voulu par Tony le 06/12/2026
