@@ -1,6 +1,6 @@
 # DBR Training, le jeu : simulation (pilote)
 
-Page du jeu : https://daily-business-review.com/dbr-training
+Page du jeu : https://daily-business-review.com/dbr-training/
 Lien de bio (bon store selon le téléphone) : https://daily-business-review.com/app?src=instagram
 
 ## Instagram
@@ -26,12 +26,12 @@ Un appel à froid, une objection, un acheteur qui réclame une remise : trois r�
 Après chaque réponse, un débrief t'explique ce qui a marché, ou ce qui aurait mieux marché.
 En fin de mois : fixe, variable et accélérateur au-delà de 100 % de l'objectif.
 
-80 situations de vente, cinq niveaux de QCM, gratuit sur iPhone et Android : https://daily-business-review.com/dbr-training
+80 situations de vente, cinq niveaux de QCM, gratuit sur iPhone et Android : https://daily-business-review.com/dbr-training/
 
 ## X
-Tu crois faire partie du top 1 % des commerciaux ? DBR Training simule une carrière commerciale : 80 situations de vente, un débrief après chaque réponse. Gratuit sur iPhone et Android : https://daily-business-review.com/dbr-training
+Tu crois faire partie du top 1 % des commerciaux ? DBR Training simule une carrière commerciale : 80 situations de vente, un débrief après chaque réponse. Gratuit sur iPhone et Android : https://daily-business-review.com/dbr-training/
 
 ## YouTube Shorts
 Titre : Tu crois faire partie du top 1 % des commerciaux ? Le jeu gratuit pour le prouver #shorts
-Description : DBR Training simule une carrière commerciale : appels, objections, rendez-vous, débrief après chaque réponse et paie en fin de mois. Gratuit sur iPhone et Android : https://daily-business-review.com/dbr-training
+Description : DBR Training simule une carrière commerciale : appels, objections, rendez-vous, débrief après chaque réponse et paie en fin de mois. Gratuit sur iPhone et Android : https://daily-business-review.com/dbr-training/
 #shorts #vente #commercial #jeu
