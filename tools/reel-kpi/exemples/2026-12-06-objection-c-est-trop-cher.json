@@ -16,18 +16,13 @@
       "card_size": 66,
       "punch": "quand ton client te dit « C'est trop cher » ?",
       "next": "Les plus avancés répondent autrement.",
-      "punch_seg": 2,
-      "next_seg": 4,
+      "punch_seg": 1,
+      "next_seg": 2,
       "say": [
         "Tu réponds encore :",
         {
           "who": "commercial",
           "text": "Je comprends. Trop cher par rapport à quoi ?"
-        },
-        "quand ton client te dit :",
-        {
-          "who": "client",
-          "text": "C'est trop cher."
         },
         "Les plus avancés répondent autrement."
       ]

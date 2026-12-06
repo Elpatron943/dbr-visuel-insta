@@ -112,9 +112,8 @@ def main():
         "scenes": [
             {"type": "open", "title": "Tu réponds encore :", "card": clean(lv[0]["say"]), "card_size": 66,
              "punch": "quand ton client te dit « " + o_bare + " » ?", "next": "Les plus avancés répondent autrement.",
-             "punch_seg": 2, "next_seg": 4,
+             "punch_seg": 1, "next_seg": 2,
              "say": ["Tu réponds encore :", {"who": "commercial", "text": spoken(lv[0]["say"])},
-                     "quand ton client te dit :", {"who": "client", "text": spoken(obj["objection"])},
                      "Les plus avancés répondent autrement."]},
             {"type": "level", "gauge": True, "stars": 1, "label": "Impact faible", "answer": clean(lv[0]["say"]),
              "why": w["why1"], "answer_start": 0.2,
