@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Calendrier des réels DBR</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: planning de diffusion, direct, pour publier depuis le téléphone.
+   IDEA: la grille de programmation d'une chaîne : un créneau par jour, deux émissions qui alternent.
+   PICTURE: les vidéos elles-mêmes, jouables dans chaque créneau, avec les légendes prêtes à copier.
+   COLOUR and TYPE: charte DBR, fond #0A0A0D, cartes #1C1C22, or #F5C542 pour les étoiles, turquoise pâle pour les métiers ; Manrope.
+   LAYOUT: titre, chiffres du planning, filtres, puis une colonne de jours ; deux colonnes au-delà de 900 px. */
+:root{color-scheme:light dark;--bg:light-dark(#f6f5f1,#0a0a0d);--card:light-dark(#fff,#1c1c22);--line:light-dark(#e3e1da,#2e2e36);--row:light-dark(#f1efe8,#26262e);--ink:light-dark(#141416,#fafafa);--mut:light-dark(#5d5d66,#a1a1aa);--gold:#f5c542;--goldt:light-dark(#8a6400,#f5c542);--teal:light-dark(#0e6f73,#7fd6d2);--on:#141416}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1240px;margin:auto;padding:0 max(5vw,16px)}
+header{padding-top:28px}
+h1{font-size:clamp(28px,5vw,44px);line-height:1.05;margin:0 0 8px;font-weight:800;text-wrap:balance}
+.lede{color:var(--mut);margin:0 0 16px;max-width:70ch}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:0 0 18px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.stat b{display:block;font-size:clamp(24px,4vw,32px);line-height:1.1}
+.stat span{color:var(--mut);font-size:13px}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:10px 0}
+.chips{display:flex;gap:6px;overflow-x:auto}
+.chips button{flex:none;font:inherit;font-size:14px;font-weight:700;padding:9px 14px;min-height:44px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--gold);color:var(--on);border-color:var(--gold)}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+main{padding:16px 0 48px;display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(min(100%,560px),1fr))}
+.day{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;display:grid;grid-template-columns:4.6em minmax(0,1fr);gap:14px}
+.day.today{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold)}
+.date{text-align:center;line-height:1.1}
+.date b{display:block;font-size:30px}
+.date span{font-size:13px;color:var(--mut)}
+.kind{display:inline-block;font-size:12px;font-weight:800;border-radius:999px;padding:2px 10px;margin-bottom:6px}
+.k-etoiles{background:var(--gold);color:var(--on)}
+.k-metier{background:var(--teal);color:light-dark(#fff,#0a0a0d)}
+.st{font-size:12px;font-weight:700;color:var(--mut);margin-left:6px}
+h2{font-size:19px;line-height:1.25;margin:0 0 6px}
+.mut{color:var(--mut);font-size:14px;margin:0 0 8px}
+.say{font-weight:800;margin:0 0 6px}
+.kpi{display:inline-flex;flex-wrap:wrap;gap:2px 8px;background:var(--row);border-radius:8px;padding:4px 10px;font-size:13px;margin-bottom:8px}
+.kpi span{color:var(--mut)}
+.q{margin:0 0 8px;padding:8px 12px;border-left:3px solid var(--gold);background:var(--row);border-radius:0 8px 8px 0;font-size:15px}
+video{width:100%;max-width:300px;aspect-ratio:9/16;background:#000;border-radius:10px;display:block;margin:4px 0 10px}
+details{border-top:1px solid var(--line);margin-top:6px;padding-top:6px}
+summary{cursor:pointer;font-weight:700;min-height:40px;display:flex;align-items:center}
+.net{margin:8px 0;padding:10px;background:var(--row);border-radius:8px}
+.net h3{font-size:14px;margin:0 0 6px;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.net pre{white-space:pre-wrap;font:14px/1.5 Manrope,system-ui,sans-serif;margin:0;overflow-wrap:anywhere}
+.copy{font:inherit;font-size:13px;font-weight:700;padding:6px 12px;min-height:36px;border-radius:8px;border:0;background:var(--gold);color:var(--on);cursor:pointer;flex:none}
+a{color:var(--goldt);font-weight:700}
+.links{font-size:14px;display:flex;flex-wrap:wrap;gap:4px 14px}
+.empty{color:var(--mut);text-align:center;padding:30px}
+.foot{color:var(--mut);font-size:13px;padding-bottom:30px}
+@media(max-width:600px){.day{grid-template-columns:1fr;gap:6px}.date{text-align:left;display:flex;gap:8px;align-items:baseline}.date b{display:inline;font-size:22px}video{max-width:100%}}
+</style></head><body>
+<div class="wrap"><header>
+<h1>Un réel par jour : étoiles et métiers en alternance</h1>
+<p class="lede">Les jours impairs, une objection et ses niveaux de réponse en étoiles. Les jours pairs, un métier acheteur, son objection et le KPI qui la retourne. Les vidéos produites se lisent ici, avec leurs légendes prêtes à copier par réseau.</p>
+<div class="stats" id="stats"></div></header></div>
+<div class="bar"><div class="wrap chips" role="group" aria-label="Filtres">
+<button data-f="avenir" aria-pressed="true">À partir d’aujourd’hui</button><button data-f="pretes">Vidéos prêtes</button><button data-f="etoiles">Étoiles</button><button data-f="metier">Métiers</button><button data-f="tout">Tout le planning</button></div></div>
+<div class="wrap"><main id="main"></main><p class="foot" id="foot"></p></div>
+<script>
+{
+const DATA=/*DATA*/null;
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const now=new Date();const pad=n=>String(n).padStart(2,'0');
+const today=`${now.getFullYear()}-${pad(now.getMonth()+1)}-${pad(now.getDate())}`;
+const pd=s=>{const[y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
+let f='avenir';
+const NETS=['Instagram','TikTok','LinkedIn','X','YouTube Shorts'];
+function card(d,i){const dt=pd(d.date);const ready=!!d.video;
+ const nets=d.leg?Object.keys(d.leg).sort((a,b)=>(NETS.indexOf(a)+99)%99-(NETS.indexOf(b)+99)%99):[];
+ const body=d.kind==='etoiles'
+  ?`<h2>${d.pilot?esc(d.title):`« ${esc(d.title)} »`}</h2>${d.phase?`<p class="mut">${esc(d.phase)}${d.hidden?' · '+esc(d.hidden):''}</p>`:''}`
+  :`<h2>${esc(d.title)}</h2>${d.direction?`<p class="mut">${esc(d.direction)}</p>`:''}${d.say?`<p class="say">« ${esc(d.say)} »</p>`:''}${d.kpi?`<span class="kpi"><b>${esc(d.kpi)}</b><span>${esc(d.kv)} · ${esc(d.kt)}</span></span>`:''}${d.q?`<p class="q">${esc(d.q)}</p>`:''}`;
+ return `<article class="day${d.date===today?' today':''}" id="d-${esc(d.date)}-${esc(d.kind)}">
+<div class="date"><b>${dt.getDate()}</b><span>${esc(dt.toLocaleDateString('fr-FR',{weekday:'short',month:'short'}))}</span></div>
+<div><span class="kind k-${esc(d.kind)}">${d.kind==='etoiles'?'Étoiles':'Métier'}</span><span class="st">${ready?(d.pilot?'Pilote produit':'Vidéo prête'):'À produire'}</span>
+${body}
+${ready?`<video controls playsinline preload="none" src="${esc(d.video)}"${d.cover?` poster="${esc(d.cover)}"`:''}></video>`:''}
+<div class="links">${d.link?`<a href="${esc(d.link)}">Page des 5 niveaux</a>`:''}${d.article?`<a href="${esc(d.article)}">Article KPI</a>`:''}</div>
+${nets.length?`<details><summary>Légendes par réseau</summary>${nets.map(n=>`<div class="net"><h3>${esc(n)}<button class="copy" data-i="${i}" data-n="${esc(n)}">Copier</button></h3><pre>${esc(d.leg[n])}</pre></div>`).join('')}</details>`:''}
+</div></article>`}
+function render(){
+ let L=DATA.days.map((d,i)=>[d,i]);
+ const lim=new Date(pd(today));lim.setDate(lim.getDate()+DATA.jours);
+ if(f==='avenir')L=L.filter(([d])=>d.date>=today&&pd(d.date)<=lim||(d.video&&d.date>=today));
+ if(f==='pretes')L=L.filter(([d])=>d.video);
+ if(f==='etoiles'||f==='metier')L=L.filter(([d])=>d.kind===f);
+ document.getElementById('main').innerHTML=L.length?L.map(([d,i])=>card(d,i)).join(''):'<p class="empty">Rien à afficher pour ce filtre.</p>';
+ document.querySelectorAll('.chips button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===f))}
+const D=DATA.days,ready=D.filter(d=>d.video).length,last=D[D.length-1];
+document.getElementById('stats').innerHTML=[[ready,'vidéos prêtes'],[D.filter(d=>d.kind==='etoiles'&&!d.pilot).length,'réels étoiles prévus'],[D.filter(d=>d.kind==='metier'&&!d.pilot).length,'réels métier prévus'],[pd(last.date).toLocaleDateString('fr-FR',{day:'numeric',month:'short',year:'numeric'}),'dernier réel planifié']].map(([v,l])=>`<div class="stat"><b>${esc(v)}</b><span>${esc(l)}</span></div>`).join('');
+document.getElementById('foot').textContent=`Page reconstruite le ${DATA.built}. Valeurs des KPI : exemples fictifs des articles. Rien n’est publié automatiquement.`;
+document.querySelector('.chips').addEventListener('click',e=>{const b=e.target.closest('button');if(b){f=b.dataset.f;render()}});
+document.getElementById('main').addEventListener('click',e=>{const b=e.target.closest('.copy');if(!b)return;const t=D[+b.dataset.i].leg[b.dataset.n];
+ navigator.clipboard.writeText(t).then(()=>b.textContent='Copié',()=>b.textContent='Refusé');setTimeout(()=>b.textContent='Copier',1600)});
+render();
+}
+</script></body></html>

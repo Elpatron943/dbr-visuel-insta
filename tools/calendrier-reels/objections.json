@@ -1,0 +1,172 @@
+{
+"je-n-ai-pas-le-temps": {
+"t": "Je n’ai pas le temps.",
+"ph": "cold-call",
+"h": "Rarement un vrai manque de temps : plutôt aucune raison, pour l’instant, de vous en donner."
+},
+"envoyez-moi-un-mail": {
+"t": "Envoyez-moi un mail.",
+"ph": "cold-call",
+"h": "Souvent une sortie polie. Parfois un vrai intérêt qui manque d’éléments."
+},
+"on-a-deja-un-prestataire": {
+"t": "On a déjà un prestataire.",
+"ph": "cold-call",
+"h": "Une relation existante, plus ou moins satisfaisante, que personne n’a encore remise en question."
+},
+"ce-n-est-pas-le-moment": {
+"t": "Ce n’est pas le moment.",
+"ph": "cold-call",
+"h": "Soit une priorité plus urgente, soit aucun événement qui oblige à décider."
+},
+"cela-ne-m-interesse-pas": {
+"t": "Cela ne m’intéresse pas.",
+"ph": "cold-call",
+"h": "Un refus de principe vise souvent le démarchage, pas le sujet."
+},
+"quel-est-l-objet-de-votre-appel": {
+"t": "Quel est l’objet de votre appel ?",
+"ph": "cold-call",
+"h": "Le filtre protège l’agenda du décideur : il faut lui donner une raison de transmettre, pas un argumentaire."
+},
+"on-n-a-pas-de-probleme": {
+"t": "On n’a pas de problème.",
+"ph": "decouverte",
+"h": "Un sujet pas encore ressenti comme douloureux, ou que personne n’ose nommer."
+},
+"faites-moi-une-demo-d-abord": {
+"t": "Faites-moi une démo d’abord, on verra après.",
+"ph": "decouverte",
+"h": "L’envie de juger vite, sans s’engager à parler de ses enjeux."
+},
+"je-dois-en-parler-a-mon-equipe": {
+"t": "Je dois en parler à mon équipe.",
+"ph": "decouverte",
+"h": "Un comité d’achat que vous ne connaissez pas encore, et peut-être un opposant."
+},
+"vous-etes-tous-pareils": {
+"t": "Vous êtes tous pareils.",
+"ph": "decouverte",
+"h": "Une mauvaise expérience précédente, et la méfiance qui va avec."
+},
+"je-ne-peux-pas-vous-donner-ces-informations": {
+"t": "Je ne peux pas vous donner ces informations.",
+"ph": "decouverte",
+"h": "Une crainte de confidentialité ou de jugement : il faut baisser le risque perçu avant de poser la suite."
+},
+"votre-outil-a-l-air-complique": {
+"t": "Votre outil a l’air compliqué.",
+"ph": "demonstration",
+"h": "L’acheteur imagine l’effort pour ses équipes, pas l’outil lui-même."
+},
+"on-fait-deja-ca-avec-excel": {
+"t": "On fait déjà ça avec Excel.",
+"ph": "demonstration",
+"h": "Un outil actuel imparfait mais familier : le vrai concurrent est l’habitude."
+},
+"ca-ne-s-integrera-jamais-avec-notre-existant": {
+"t": "Ça ne s’intégrera jamais à notre existant.",
+"ph": "demonstration",
+"h": "Une inquiétude technique, souvent portée par la DSI, qui cache parfois un manque de capacité à mener le projet."
+},
+"mes-equipes-n-adopteront-jamais-ca": {
+"t": "Mes équipes n’adopteront jamais ça.",
+"ph": "demonstration",
+"h": "Une expérience passée d’outil abandonné : la peur de répéter l’échec pèse plus que l’outil."
+},
+"on-n-a-pas-de-budget": {
+"t": "On n’a pas de budget.",
+"ph": "qualification",
+"h": "Le sujet n’est pas assez prioritaire pour qu’on aille chercher de l’argent."
+},
+"ce-n-est-pas-moi-qui-decide": {
+"t": "Ce n’est pas moi qui décide.",
+"ph": "qualification",
+"h": "Un champion potentiel sans pouvoir, ou un filtre qui ne veut pas vous faire monter."
+},
+"on-regarde-juste-le-marche": {
+"t": "On regarde juste le marché.",
+"ph": "qualification",
+"h": "Toujours un déclencheur : un irritant, une échéance, un nouveau dirigeant."
+},
+"on-verra-l-annee-prochaine": {
+"t": "On verra l’année prochaine.",
+"ph": "qualification",
+"h": "Le coût de l’attente n’a jamais été chiffré, donc attendre paraît gratuit."
+},
+"je-dois-en-parler-a-ma-direction": {
+"t": "Je dois en parler à ma direction.",
+"ph": "qualification",
+"h": "Une validation légitime, ou un moyen de gagner du temps : tout dépend de ce que l’acheteur y dira."
+},
+"c-est-trop-cher": {
+"t": "C’est trop cher.",
+"ph": "negociation",
+"h": "Une référence implicite : un concurrent, un budget, ou la valeur perçue."
+},
+"votre-concurrent-est-moins-cher": {
+"t": "Votre concurrent est moins cher.",
+"ph": "negociation",
+"h": "Un comparatif où l’écart de périmètre n’a pas de prix."
+},
+"faites-un-effort-sur-le-prix": {
+"t": "Faites un effort sur le prix.",
+"ph": "negociation",
+"h": "Un test : la remise est-elle gratuite ?"
+},
+"les-achats-doivent-valider": {
+"t": "Il faut que les achats valident.",
+"ph": "negociation",
+"h": "Une étape que votre interlocuteur ne maîtrise pas et qu’il craint un peu."
+},
+"prouvez-moi-le-retour-sur-investissement": {
+"t": "Prouvez-moi le retour sur investissement.",
+"ph": "negociation",
+"h": "L’acheteur a besoin d’un argument qu’il pourra défendre en interne, pas d’une démonstration de votre part."
+},
+"je-veux-un-engagement-plus-court": {
+"t": "Je veux un engagement plus court.",
+"ph": "negociation",
+"h": "Une durée longue fait peur : l’acheteur redoute de se tromper et de ne plus pouvoir sortir."
+},
+"les-achats-exigent-trois-offres": {
+"t": "Les achats exigent trois offres.",
+"ph": "negociation",
+"h": "Une règle interne réelle, qui peut aussi servir à l’acheteur pour faire baisser le prix."
+},
+"ajoutez-des-options-gratuites-et-on-signe": {
+"t": "Ajoutez des options gratuites et on signe.",
+"ph": "negociation",
+"h": "Une demande qui paraît petite pour l’acheteur mais qui peut grignoter la marge et le périmètre."
+},
+"je-vous-rappelle": {
+"t": "Je vous rappelle.",
+"ph": "decision",
+"h": "Souvent un « non » qui ne veut pas se dire."
+},
+"on-doit-encore-reflechir": {
+"t": "On doit encore réfléchir.",
+"ph": "decision",
+"h": "Un doute précis qui n’a pas été dit."
+},
+"envoyez-moi-votre-meilleure-offre": {
+"t": "Envoyez-moi votre meilleure offre.",
+"ph": "decision",
+"h": "Une mise en concurrence finale, souvent sur le seul prix."
+},
+"on-a-choisi-quelqu-un-d-autre": {
+"t": "On a choisi quelqu’un d’autre.",
+"ph": "decision",
+"h": "Une décision prise, et une information précieuse pour le prochain deal."
+},
+"la-securite-et-le-juridique-doivent-valider": {
+"t": "La sécurité et le juridique doivent valider.",
+"ph": "decision",
+"h": "Une étape normale, mais qui devient un point de rupture si elle n’a pas été anticipée."
+},
+"on-reste-avec-la-solution-actuelle": {
+"t": "On reste avec la solution actuelle.",
+"ph": "decision",
+"h": "Un retour en arrière de dernière minute : la peur du changement l’a emporté sur le bénéfice."
+}
+}
