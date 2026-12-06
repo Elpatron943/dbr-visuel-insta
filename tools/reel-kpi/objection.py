@@ -55,43 +55,43 @@ def legendes(obj, w):
     tags = TAGS.get(obj.get("phase"), "#vente")
     low = lambda t: t[0].lower() + t[1:]
     h = hook(obj)
-    return f"""# L'objection en 5 niveaux : « {o} »
+    return f"""# Les réponses qui font basculer : « {o} »
 
-Page des 5 niveaux : {url}
+Page des réponses : {url}
 
 ## Instagram
 {h}
 
-Ça, c'est le niveau 1 sur 5 : {low(w["why1"])} Au niveau 2, {low(w["why2"])}
+Elle a un impact faible sur sa décision : {low(w["why1"])} La suivante change déjà sa trajectoire : {low(w["why2"])}
 
-Il y a encore trois niveaux au-dessus. Ils sont sur daily-business-review.com, lien en bio.
+Les trois réponses qui font vraiment basculer sa décision, celles des commerciaux les plus avancés, sont sur daily-business-review.com, lien en bio.
 
-Et toi, ta réponse vaut combien d'étoiles ? Dis-le en commentaire.
+Et toi, ta réponse change-t-elle sa décision ? Dis-le en commentaire.
 
 #vente #venteb2b {tags} #objection #commercial #sales #businessdeveloper
 
 ## TikTok
-{h} Il y a 4 niveaux au-dessus. Les niveaux 3, 4 et 5 sont sous le lien en bio.
+{h} Les plus avancés répondent autrement. Leurs trois réponses sont sous le lien en bio.
 #vente {tags} #commercial #sales
 
 ## LinkedIn
 {h}
-Ça, c'est le niveau 1 sur 5.
+Chaque réponse change un peu plus la trajectoire de sa décision.
 
-1 étoile : {clean(lv[0]["say"])} {w["why1"]}
-2 étoiles : {clean(lv[1]["say"])} {w["why2"]}
+Impact faible : {clean(lv[0]["say"])} {w["why1"]}
+Sa décision commence à bouger : {clean(lv[1]["say"])} {w["why2"]}
 
-Les niveaux 3, 4 et 5 : {url}
+Les trois réponses qui la font basculer, celles des commerciaux les plus avancés : {url}
 
 ## X
-{h} Il y a 4 niveaux au-dessus : {url}
+{h} Les plus avancés répondent autrement : {url}
 
 ## YouTube Shorts
-Titre : « {o_q} » : tu réponds encore au niveau 1 ? #shorts
-Description : L'objection {ph}, niveaux 1 et 2 sur 5. Les niveaux 3, 4 et 5 : {url}
+Titre : « {o_q} » : tu réponds encore comme ça ? #shorts
+Description : L'objection {ph} : deux réponses, de plus en plus d'impact sur la décision. Les trois des plus avancés : {url}
 #shorts #vente #objection {tags.split()[0]}
 
-Accroche : question qui pique (réponse 1 étoile puis objection), voulue par Tony le 06/12/2026
+Accroche : question qui pique (réponse faible puis objection), cadrage impact sur la décision, voulu par Tony le 06/12/2026
 """
 
 
@@ -107,26 +107,30 @@ def main():
     o_bare = clean(obj["objection"]).rstrip(".")
     hidden_txt = [spoken(lv[k]["say"])[:44] for k in range(5)]
     spec = {
-        "slug": slug, "kicker": "L'OBJECTION EN 5 NIVEAUX", "episode": f"Épisode {n}",
+        "slug": slug, "kicker": "LES RÉPONSES QUI FONT BASCULER", "episode": f"Épisode {n}",
         "voice": "fr-FR-DeniseNeural", "voices": V, "rate": "+4%",
         "scenes": [
             {"type": "open", "title": "Tu réponds encore :", "card": clean(lv[0]["say"]), "card_size": 66,
-             "punch": "quand ton client te dit « " + o_bare + " » ?", "next": "Il y a 4 niveaux au-dessus.",
+             "punch": "quand ton client te dit « " + o_bare + " » ?", "next": "Les plus avancés répondent autrement.",
              "punch_seg": 2, "next_seg": 4,
              "say": ["Tu réponds encore :", {"who": "commercial", "text": spoken(lv[0]["say"])},
                      "quand ton client te dit :", {"who": "client", "text": spoken(obj["objection"])},
-                     "Il y a quatre niveaux au-dessus."]},
-            {"type": "level", "stars": 1, "label": "1 étoile", "answer": clean(lv[0]["say"]), "why": w["why1"], "answer_start": 0.2,
-             "say": ["Ça, c'est le niveau un.", w["why1"]]},
-            {"type": "level", "stars": 2, "label": "2 étoiles", "answer": clean(lv[1]["say"]), "why": w["why2"],
-             "say": ["Deux étoiles.", {"who": "commercial", "text": spoken(lv[1]["say"])}]},
-            {"type": "ladder", "title": "Les 5 niveaux", "hidden": "Niveaux 3, 4 et 5 : sous le lien",
+                     "Les plus avancés répondent autrement."]},
+            {"type": "level", "gauge": True, "stars": 1, "label": "Impact faible", "answer": clean(lv[0]["say"]),
+             "why": w["why1"], "answer_start": 0.2,
+             "say": ["Impact faible.", w["why1"]]},
+            {"type": "level", "gauge": True, "stars": 2, "label": "Sa décision commence à bouger",
+             "answer": clean(lv[1]["say"]), "why": w["why2"],
+             "say": ["Celle-ci change déjà sa trajectoire.", {"who": "commercial", "text": spoken(lv[1]["say"])}]},
+            {"type": "ladder", "gauge": True, "title": "De plus en plus d'impact",
+             "hidden": "Les 3 réponses des plus avancés : sous le lien",
              "rows": [[1, w["short"][0], True], [2, w["short"][1], True], [3, hidden_txt[2], False],
                       [4, hidden_txt[3], False], [5, hidden_txt[4], False]],
-             "say": ["Et les niveaux trois, quatre et cinq ?", "Ils sont sous ce lien, avec toutes les autres objections."]},
-            {"type": "close", "line": "Et toi, ta réponse vaut combien d'étoiles ?", "sub": "Dis-le en commentaire",
+             "say": ["Les trois qui font basculer sa décision,",
+                     "celles des plus avancés, sont sous ce lien."]},
+            {"type": "close", "line": "Et toi, ta réponse change-t-elle sa décision ?", "sub": "Dis-le en commentaire",
              "sub_seg": 1, "site_seg": 1, "site": "daily-business-review.com", "cta": "Lien en bio",
-             "say": ["Et toi, ta réponse vaut combien d'étoiles ?", "Dis-le en commentaire."]},
+             "say": ["Et toi, ta réponse change-t-elle sa décision ?", "Dis-le en commentaire."]},
         ],
     }
     folder = os.path.join(ROOT, "a-publier", f"{date}-objection-{slug}")

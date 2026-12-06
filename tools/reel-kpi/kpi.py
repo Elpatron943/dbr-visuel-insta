@@ -228,6 +228,19 @@ def stars(d, x, y, n, total=5, size=44, a=1.0):
         d.polygon(pts, fill=fade(GOLD if k < n else EDGE, a))
 
 
+def gauge(d, x, y, n, total=5, size=44, a=1.0):
+    """Jauge d'impact : barres de plus en plus hautes, n remplies (or)."""
+    bw, gap = size * 0.55, size * 0.3
+    for k in range(total):
+        h = size * (0.35 + 0.65 * (k + 1) / total)
+        x0 = x + k * (bw + gap)
+        d.rounded_rectangle((x0, y + size - h, x0 + bw, y + size), max(2, int(bw / 4)), fill=fade(GOLD if k < n else EDGE, a))
+
+
+def gauge_w(size, total=5):
+    return total * size * 0.55 + (total - 1) * size * 0.3
+
+
 def s_open(img, sc, lt, dur):
     """Accroche générique : titre, carte (barrée ou non), chute en rouge, relance en or, calées sur la voix."""
     d = ImageDraw.Draw(img)
@@ -256,13 +269,17 @@ def s_open(img, sc, lt, dur):
             if sc.get("punch"):
                 fp = font(96)
                 ny = max(ny, top + 60 + len(wrap(d, sc["punch"], fp, W - 2 * M)) * int(96 * 1.15) + 50)
-            ctext(d, ny, sc["next"], font(60), fade(GOLD, q))
+            for i, ln in enumerate(wrap(d, sc["next"], font(60), W - 2 * M)):
+                ctext(d, ny + i * 72, ln, font(60), fade(GOLD, q))
 
 
 def s_level(img, sc, lt, dur):
     d = ImageDraw.Draw(img)
     a = ease(lt / 0.3)
-    stars(d, (W - (5 * 58 + 5 * 14)) / 2 + 20, 380, sc["stars"], size=72 if sc["stars"] else 72, a=a)
+    if sc.get("gauge"):
+        gauge(d, (W - gauge_w(84)) / 2, 370, sc["stars"], size=84, a=a)
+    else:
+        stars(d, (W - (5 * 58 + 5 * 14)) / 2 + 20, 380, sc["stars"], size=72 if sc["stars"] else 72, a=a)
     ctext(d, 480, sc["label"], font(56), fade(GOLD, a))
     fq = font(64)
     lines = wrap(d, sc["answer"], fq, W - 2 * M - 100)
@@ -289,18 +306,20 @@ def s_ladder(img, sc, lt, dur):
         tile = Image.new("RGB", (W - 2 * M, 165), BG)
         td = ImageDraw.Draw(tile)
         td.rounded_rectangle((0, 0, W - 2 * M - 1, 164), 10, fill=CARD, outline=GOLD if shown else EDGE, width=2)
-        stars(td, 28, 22, n, size=34)
+        mark = gauge if sc.get("gauge") else stars
+        mark(td, 28, 22, n, size=40 if sc.get("gauge") else 34)
         td.text((28, 78), txt, font=font(38, heavy=False), fill=WHITE)
         if not shown:
             tile = tile.filter(ImageFilter.GaussianBlur(14))
             td = ImageDraw.Draw(tile)
-            stars(td, 28, 22, n, size=34)
+            mark(td, 28, 22, n, size=40 if sc.get("gauge") else 34)
             fq = font(70)
             td.text((W - 2 * M - 110, 40), "?", font=fq, fill=GOLD)
         img.paste(Image.blend(Image.new("RGB", tile.size, BG), tile, a), (M, y))
     e = ease((lt - seg_t(sc, 1)) / 0.35)
     if e > 0:
-        ctext(d, 500 + len(sc["rows"]) * 190 + 30, sc["hidden"], font(54), fade(GOLD, e))
+        for i, ln in enumerate(wrap(d, sc["hidden"], font(54), W - 2 * M)):
+            ctext(d, 500 + len(sc["rows"]) * 190 + 30 + i * 66, ln, font(54), fade(GOLD, e))
 
 
 def s_translate(img, sc, lt, dur):

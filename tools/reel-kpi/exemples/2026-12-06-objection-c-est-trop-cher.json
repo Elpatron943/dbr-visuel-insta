@@ -1,6 +1,6 @@
 {
   "slug": "c-est-trop-cher",
-  "kicker": "L'OBJECTION EN 5 NIVEAUX",
+  "kicker": "LES RÉPONSES QUI FONT BASCULER",
   "episode": "Épisode 1",
   "voice": "fr-FR-DeniseNeural",
   "voices": {
@@ -15,7 +15,7 @@
       "card": "« Je comprends. Trop cher par rapport à quoi ? »",
       "card_size": 66,
       "punch": "quand ton client te dit « C'est trop cher » ?",
-      "next": "Il y a 4 niveaux au-dessus.",
+      "next": "Les plus avancés répondent autrement.",
       "punch_seg": 2,
       "next_seg": 4,
       "say": [
@@ -29,29 +29,31 @@
           "who": "client",
           "text": "C'est trop cher."
         },
-        "Il y a quatre niveaux au-dessus."
+        "Les plus avancés répondent autrement."
       ]
     },
     {
       "type": "level",
+      "gauge": true,
       "stars": 1,
-      "label": "1 étoile",
+      "label": "Impact faible",
       "answer": "« Je comprends. Trop cher par rapport à quoi ? »",
       "why": "Tu demandes à quoi il compare, sans baisser ton prix.",
       "answer_start": 0.2,
       "say": [
-        "Ça, c'est le niveau un.",
+        "Impact faible.",
         "Tu demandes à quoi il compare, sans baisser ton prix."
       ]
     },
     {
       "type": "level",
+      "gauge": true,
       "stars": 2,
-      "label": "2 étoiles",
+      "label": "Sa décision commence à bouger",
       "answer": "« Le montant dépasse ce que vous aviez en tête. Quel chiffre aviez-vous, et sur quelle base ? »",
       "why": "Tu obtiens son chiffre de référence et d'où il vient.",
       "say": [
-        "Deux étoiles.",
+        "Celle-ci change déjà sa trajectoire.",
         {
           "who": "commercial",
           "text": "Le montant dépasse ce que vous aviez en tête. Quel chiffre aviez-vous, et sur quelle base ?"
@@ -60,8 +62,9 @@
     },
     {
       "type": "ladder",
-      "title": "Les 5 niveaux",
-      "hidden": "Niveaux 3, 4 et 5 : sous le lien",
+      "gauge": true,
+      "title": "De plus en plus d'impact",
+      "hidden": "Les 3 réponses des plus avancés : sous le lien",
       "rows": [
         [
           1,
@@ -90,20 +93,20 @@
         ]
       ],
       "say": [
-        "Et les niveaux trois, quatre et cinq ?",
-        "Ils sont sous ce lien, avec toutes les autres objections."
+        "Les trois qui font basculer sa décision,",
+        "celles des plus avancés, sont sous ce lien."
       ]
     },
     {
       "type": "close",
-      "line": "Et toi, ta réponse vaut combien d'étoiles ?",
+      "line": "Et toi, ta réponse change-t-elle sa décision ?",
       "sub": "Dis-le en commentaire",
       "sub_seg": 1,
       "site_seg": 1,
       "site": "daily-business-review.com",
       "cta": "Lien en bio",
       "say": [
-        "Et toi, ta réponse vaut combien d'étoiles ?",
+        "Et toi, ta réponse change-t-elle sa décision ?",
         "Dis-le en commentaire."
       ]
     }
