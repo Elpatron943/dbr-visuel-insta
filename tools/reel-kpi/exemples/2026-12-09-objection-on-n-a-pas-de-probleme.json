@@ -47,12 +47,16 @@
       "label": "Sa décision commence à bouger",
       "answer": "« Vous vous en sortez : sur quoi, et avec quel effort de vos équipes ? »",
       "why": "Tu fais sortir l'effort caché derrière le résultat.",
+      "plus": "Tu fais sortir l'effort caché derrière le résultat.",
+      "minus": "Le coût n'est pas chiffré : il peut encore dire que ça lui va.",
       "say": [
         "Celle-ci change déjà sa trajectoire.",
         {
           "who": "commercial",
           "text": "Vous vous en sortez : sur quoi, et avec quel effort de vos équipes ?"
-        }
+        },
+        "Ce qu'elle t'apporte : tu fais sortir l'effort caché derrière le résultat.",
+        "Ce qu'il lui manque : le coût n'est pas chiffré : il peut encore dire que ça lui va."
       ]
     },
     {

@@ -8,5 +8,7 @@
   "Compliqué pour vous, ou pour vos équipes ?"
  ],
  "structure": "erreur coûteuse",
- "score": 21
+ "score": 21,
+ "plus2": "Tu sais qui porte la crainte : lui ou ses équipes.",
+ "manque2": "Tu ne sais pas encore qui portera l'outil en interne."
 }

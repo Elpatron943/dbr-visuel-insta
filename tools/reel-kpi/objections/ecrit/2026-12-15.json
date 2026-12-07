@@ -8,5 +8,7 @@
   "Qu'inclut-elle, et que n'inclut-elle pas ?"
  ],
  "structure": "erreur coûteuse",
- "score": 22
+ "score": 22,
+ "plus2": "Tu ramènes la comparaison sur une base commune.",
+ "manque2": "Tu ne sais pas quel critère pèse le plus, ni qui tranche."
 }

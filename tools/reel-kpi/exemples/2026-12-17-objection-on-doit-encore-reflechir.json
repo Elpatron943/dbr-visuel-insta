@@ -47,12 +47,16 @@
       "label": "Sa décision commence à bouger",
       "answer": "« Quelque chose vous retient encore. Est-ce le contenu, le prix ou le moment ? »",
       "why": "Tu lui donnes trois pistes pour la formuler.",
+      "plus": "Tu l'aides à nommer sa réserve.",
+      "minus": "Pas de date de décision, et tu ignores qui d'autre décide.",
       "say": [
         "Celle-ci change déjà sa trajectoire.",
         {
           "who": "commercial",
           "text": "Quelque chose vous retient encore. Est-ce le contenu, le prix ou le moment ?"
-        }
+        },
+        "Ce qu'elle t'apporte : tu l'aides à nommer sa réserve.",
+        "Ce qu'il lui manque : pas de date de décision, et tu ignores qui d'autre décide."
       ]
     },
     {

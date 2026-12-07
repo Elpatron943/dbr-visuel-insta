@@ -26,6 +26,7 @@ W, H, FPS, SR = qcm.W, qcm.H, qcm.FPS, qcm.SR
 BG, CARD, LINE, EDGE = qcm.BG, qcm.CARD, qcm.LINE, qcm.EDGE
 GOLD, GOLD2, WHITE, GREY, RED = qcm.GOLD, qcm.GOLD2, qcm.WHITE, qcm.GREY, qcm.RED
 ORANGE = (245, 158, 66)
+GREEN = (74, 222, 128)
 M = 80
 font, ease, fade, wrap, ctext, clamp = qcm.font, qcm.ease, qcm.fade, qcm.wrap, qcm.ctext, qcm.clamp
 PAD_IN, PAD_OUT = 0.3, 0.45
@@ -288,6 +289,21 @@ def s_level(img, sc, lt, dur):
     b = ease((lt - 0.2) / 0.3)
     rrect(d, (M, top, W - M, top + len(lines) * lh + 110), 10, fade(CARD, b), outline=fade(GOLD if sc["stars"] >= 5 else EDGE, b), width=3)
     words_in(d, lines, top + 55, fq, WHITE, lt, start=sc.get("answer_start", seg_t(sc, 1)), per=0.12 if "answer_start" not in sc else 0.03, lh=lh)
+    if sc.get("plus"):  # puces : ce que la réponse apporte, ce qu'il lui manque
+        y = top + len(lines) * lh + 150
+        for k, (lab, txt, col) in enumerate([("Ce qu'elle apporte", sc["plus"], GREEN), ("Ce qu'il lui manque", sc["minus"], RED)]):
+            e = ease((lt - seg_t(sc, 2 + k)) / 0.3)
+            if e <= 0:
+                break
+            d.text((M, y), lab, font=font(40), fill=fade(col, e))
+            y += 60
+            fb = font(46, heavy=False)
+            bl = wrap(d, txt, fb, W - 2 * M - 50)
+            d.ellipse((M + 4, y + 20, M + 22, y + 38), fill=fade(col, e))
+            for i, ln in enumerate(bl):
+                d.text((M + 50, y + i * 60), ln, font=fb, fill=fade(WHITE, e))
+            y += len(bl) * 60 + 40
+        return
     w = ease((lt - dur + 1.6) / 0.35)
     if w > 0:
         fw = font(44, heavy=False)

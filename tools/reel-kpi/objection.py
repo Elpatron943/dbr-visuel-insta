@@ -7,7 +7,9 @@ Usage (depuis la racine du dépôt) :
 <ecrit.json> contient ce que la session écrit chaque jour (tutoiement, style DBR) :
   {"why1": "pourquoi la réponse 1 étoile, en une phrase, tutoiement",
    "why2": "pourquoi la réponse 2 étoiles, en une phrase, tutoiement",
-   "short": ["niveau 1 en 45 caractères au plus", "niveau 2 en 45 caractères au plus"]}
+   "short": ["niveau 1 en 45 caractères au plus", "niveau 2 en 45 caractères au plus"],
+   "plus2": "ce que la réponse 2 apporte, une phrase courte, tutoiement (Tony 07/12)",
+   "manque2": "ce qu'il manque encore à la réponse 2, une phrase courte, qui annonce les niveaux du dessus"}
 Accroche fixe voulue par Tony (06/12/2026) : « Tu réponds encore <réponse 1 étoile> quand ton client te dit <objection> ? »
 Écrit aussi legendes.md (5 réseaux) et ajoute la ligne du jour à objections/registre.json.
 L'objection et ses cinq réponses viennent de objections/objections.json (copie de src/data/objectionLevels.ts du
@@ -22,6 +24,10 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, "..", ".."))
+
+
+def low1(t):
+    return t[0].lower() + t[1:]
 
 
 def clean(s):
@@ -120,7 +126,9 @@ def main():
              "say": ["Impact faible.", w["why1"]]},
             {"type": "level", "gauge": True, "stars": 2, "label": "Sa décision commence à bouger",
              "answer": clean(lv[1]["say"]), "why": w["why2"],
-             "say": ["Celle-ci change déjà sa trajectoire.", {"who": "commercial", "text": spoken(lv[1]["say"])}]},
+             "plus": w.get("plus2"), "minus": w.get("manque2"),
+             "say": ["Celle-ci change déjà sa trajectoire.", {"who": "commercial", "text": spoken(lv[1]["say"])}]
+                    + (["Ce qu'elle t'apporte : " + low1(w["plus2"]), "Ce qu'il lui manque : " + low1(w["manque2"])] if w.get("plus2") else [])},
             {"type": "ladder", "gauge": True, "title": "De plus en plus d'impact",
              "hidden": "Les 3 réponses des plus avancés : sous le lien",
              "rows": [[1, w["short"][0], True], [2, w["short"][1], True], [3, hidden_txt[2], False],

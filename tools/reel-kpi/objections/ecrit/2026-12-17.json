@@ -8,5 +8,7 @@
   "Le contenu, le prix ou le moment ?"
  ],
  "structure": "vérité qui dérange",
- "score": 21
+ "score": 21,
+ "plus2": "Tu l'aides à nommer sa réserve.",
+ "manque2": "Pas de date de décision, et tu ignores qui d'autre décide."
 }

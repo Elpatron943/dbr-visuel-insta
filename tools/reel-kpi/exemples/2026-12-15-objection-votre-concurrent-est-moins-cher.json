@@ -47,12 +47,16 @@
       "label": "Sa décision commence à bouger",
       "answer": "« Qu'est-ce que leur offre inclut, et qu'est-ce qu'elle n'inclut pas, selon vous ? »",
       "why": "Tu ramènes la comparaison sur une base commune.",
+      "plus": "Tu ramènes la comparaison sur une base commune.",
+      "minus": "Tu ne sais pas quel critère pèse le plus, ni qui tranche.",
       "say": [
         "Celle-ci change déjà sa trajectoire.",
         {
           "who": "commercial",
           "text": "Qu'est-ce que leur offre inclut, et qu'est-ce qu'elle n'inclut pas, selon vous ?"
-        }
+        },
+        "Ce qu'elle t'apporte : tu ramènes la comparaison sur une base commune.",
+        "Ce qu'il lui manque : tu ne sais pas quel critère pèse le plus, ni qui tranche."
       ]
     },
     {

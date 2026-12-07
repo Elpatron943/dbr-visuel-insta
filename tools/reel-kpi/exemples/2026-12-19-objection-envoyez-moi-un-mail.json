@@ -47,12 +47,16 @@
       "label": "Sa décision commence à bouger",
       "answer": "« Vous préférez lire à votre rythme, ou ce sujet ne vous parle pas vraiment ? »",
       "why": "Tu lui fais dire si c'est le format ou un refus.",
+      "plus": "Tu sais si c'est un choix de format ou un refus poli.",
+      "minus": "Aucune suite datée avant de raccrocher.",
       "say": [
         "Celle-ci change déjà sa trajectoire.",
         {
           "who": "commercial",
           "text": "Vous préférez lire à votre rythme, ou ce sujet ne vous parle pas vraiment ?"
-        }
+        },
+        "Ce qu'elle t'apporte : tu sais si c'est un choix de format ou un refus poli.",
+        "Ce qu'il lui manque : aucune suite datée avant de raccrocher."
       ]
     },
     {

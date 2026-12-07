@@ -8,5 +8,7 @@
   "Lire à votre rythme, ou pas intéressé ?"
  ],
  "structure": "erreur coûteuse",
- "score": 21
+ "score": 21,
+ "plus2": "Tu sais si c'est un choix de format ou un refus poli.",
+ "manque2": "Aucune suite datée avant de raccrocher."
 }

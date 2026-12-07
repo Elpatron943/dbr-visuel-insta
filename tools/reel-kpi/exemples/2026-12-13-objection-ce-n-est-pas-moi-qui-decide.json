@@ -47,12 +47,16 @@
       "label": "Sa décision commence à bouger",
       "answer": "« Qui s'en occupe, et comment le sujet arrive-t-il jusqu'à lui ? »",
       "why": "Tu comprends le vrai circuit de la décision.",
+      "plus": "Tu comprends le circuit réel de la décision.",
+      "minus": "Tu n'as ni introduction, ni date pour voir le décideur.",
       "say": [
         "Celle-ci change déjà sa trajectoire.",
         {
           "who": "commercial",
           "text": "Qui s'en occupe, et comment le sujet arrive-t-il jusqu'à lui ?"
-        }
+        },
+        "Ce qu'elle t'apporte : tu comprends le circuit réel de la décision.",
+        "Ce qu'il lui manque : tu n'as ni introduction, ni date pour voir le décideur."
       ]
     },
     {

@@ -47,12 +47,16 @@
       "label": "Sa décision commence à bouger",
       "answer": "« Compliqué pour vous, ou pour vos équipes ? Quelle partie les perdrait ? »",
       "why": "Tu sépares sa crainte de celle de ses équipes.",
+      "plus": "Tu sais qui porte la crainte : lui ou ses équipes.",
+      "minus": "Tu ne sais pas encore qui portera l'outil en interne.",
       "say": [
         "Celle-ci change déjà sa trajectoire.",
         {
           "who": "commercial",
           "text": "Compliqué pour vous, ou pour vos équipes ? Quelle partie les perdrait ?"
-        }
+        },
+        "Ce qu'elle t'apporte : tu sais qui porte la crainte : lui ou ses équipes.",
+        "Ce qu'il lui manque : tu ne sais pas encore qui portera l'outil en interne."
       ]
     },
     {

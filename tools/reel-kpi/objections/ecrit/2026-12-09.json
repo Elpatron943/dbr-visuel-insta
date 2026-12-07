@@ -8,5 +8,7 @@
   "Vous vous en sortez : avec quel effort ?"
  ],
  "structure": "question de doute",
- "score": 20
+ "score": 20,
+ "plus2": "Tu fais sortir l'effort caché derrière le résultat.",
+ "manque2": "Le coût n'est pas chiffré : il peut encore dire que ça lui va."
 }

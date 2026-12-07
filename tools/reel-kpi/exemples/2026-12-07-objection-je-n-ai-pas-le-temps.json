@@ -47,12 +47,16 @@
       "label": "Sa décision commence à bouger",
       "answer": "« Pas le temps maintenant, ou pas le temps pour ce sujet ? »",
       "why": "Tu sépares son agenda de son intérêt.",
+      "plus": "Tu sépares son agenda de son intérêt pour le sujet.",
+      "minus": "Tu ne sais pas encore pourquoi le sujet compterait pour lui.",
       "say": [
         "Celle-ci change déjà sa trajectoire.",
         {
           "who": "commercial",
           "text": "Pas le temps maintenant, ou pas le temps pour ce sujet ?"
-        }
+        },
+        "Ce qu'elle t'apporte : tu sépares son agenda de son intérêt pour le sujet.",
+        "Ce qu'il lui manque : tu ne sais pas encore pourquoi le sujet compterait pour lui."
       ]
     },
     {
