@@ -1,0 +1,32 @@
+{
+ "format": "portrait",
+ "kicker": "NÉGOCIATION · OBJECTIONS PRIX",
+ "slides": [
+  {"layout": "cover", "title": "10 % de remise. 25 % de *marge* en moins.", "subtitle": "Traiter une objection prix sans lâcher la remise. Exemple fictif tiré de notre article."},
+  {"layout": "list", "title": "« Trop cher » cache une *référence*", "subtitle": "Tant que tu ne sais pas laquelle, tu réponds au hasard.", "items": [
+    {"title": "Un budget", "text": "L'enveloppe prévue est plus basse, ou n'existe pas encore."},
+    {"title": "Un concurrent", "text": "Une offre moins chère, avec un périmètre souvent différent."},
+    {"title": "La valeur perçue", "text": "Le client ne voit pas encore ce que ton offre lui rapporte."}
+  ]},
+  {"layout": "list", "title": "Quatre objections, quatre *questions*", "items": [
+    {"title": "« C'est trop cher. »", "text": "« Trop cher par rapport à quoi ? »"},
+    {"title": "« Votre concurrent est moins cher. »", "text": "« Qu'est-ce qu'il ne fait pas, et qui paiera la différence ? »"},
+    {"title": "« On n'a pas de budget. »", "text": "« Pas de budget pour ça, ou pas de budget pour ce problème ? »"},
+    {"title": "« On verra l'an prochain. »", "text": "« Que vous coûte le fait d'attendre six mois ? »"}
+  ]},
+  {"layout": "list", "title": "La méthode en cinq *étapes*", "subtitle": "L'ordre compte : la remise vient en dernier.", "items": [
+    {"title": "1. Accueillir sans défendre", "text": "« Je comprends que le montant pose question. »"},
+    {"title": "2. Faire nommer la référence", "text": "Puis attendre la réponse sans la remplir à sa place."},
+    {"title": "3. Remettre le coût du problème en face", "text": "Avec les chiffres de ta découverte."},
+    {"title": "4. Comparer des périmètres équivalents", "text": "Ligne par ligne, face au concurrent."},
+    {"title": "5. Échanger, jamais donner", "text": "Une concession contre une contrepartie écrite."}
+  ]},
+  {"layout": "table", "title": "Ce que coûte une remise de *10 %*", "highlight": 2,
+   "head": ["Exemple fictif", "Sans remise", "Avec 10 %"],
+   "rows": [["Prix de vente HT", "48 000 €", "43 200 €"], ["Coût de revient", "28 800 €", "28 800 €"], ["Marge brute", "19 200 €", "14 400 €"], ["Baisse de la marge", "", "25 %"]]},
+  {"layout": "compare", "title": "Donner ou *échanger*",
+   "a": {"tag": "Donner", "title": "10 % pour conclure vite", "items": ["4 800 € de marge perdus", "Aucun engagement en plus", "Ton premier prix paraît gonflé"]},
+   "b": {"tag": "Échanger", "title": "5 % contre deux engagements", "items": ["Un contrat de deux ans au lieu d'un", "Une signature avant le 20 décembre", "Une date ferme pour ta prévision"]}},
+  {"layout": "cta", "title": "La remise vient en dernier, et jamais *gratuite*.", "subtitle": "L'article complet : daily-business-review.com/blog/objections-prix-b2b", "button": "Essayer DBR Sales"}
+ ]
+}
