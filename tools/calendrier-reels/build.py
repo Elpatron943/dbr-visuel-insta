@@ -20,6 +20,9 @@ SITE = 'https://daily-business-review.com/punchlines/'
 START = datetime.date(2026, 12, 7)  # premier jour de l'alternance (étoiles)
 
 
+RAW = 'https://raw.githubusercontent.com/elpatron943/dbr-visuel-insta/claude/project-thread-1iuah9'
+
+
 def load(p, default=None):
     try:
         return json.load(open(p, encoding='utf-8'))
@@ -58,7 +61,7 @@ def produced(apub, date, kind):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--out', required=True)
-    ap.add_argument('--apublier', default='/mnt/project-files/a-publier')
+    ap.add_argument('--apublier', default=os.path.join(HERE, '..', '..', 'a-publier'))  # dossier du dépôt : les boutons Télécharger pointent vers ces fichiers
     ap.add_argument('--jours', type=int, default=42, help='jours affichés en détail après aujourd’hui')
     a = ap.parse_args()
     objs = load(os.path.join(HERE, 'objections.json'), {})
@@ -103,6 +106,9 @@ def main():
             continue
         folder, mp4, cov, leg = res
         tag = f"{d['date']}-{d['kind']}"
+        k = 2
+        while os.path.exists(os.path.join(out, 'videos', tag + '.mp4')):  # deux dossiers le même jour
+            tag, k = f"{d['date']}-{d['kind']}-{k}", k + 1
         shutil.copy(mp4, os.path.join(out, 'videos', tag + '.mp4')); d['video'] = f'videos/{tag}.mp4'
         files.append(d['video'])
         if cov:
@@ -110,6 +116,11 @@ def main():
             files.append(d['cover'])
         d['leg'] = leg
         d['folder'] = os.path.basename(folder)
+        # liens de téléchargement directs (fichiers du dépôt, servis en pièce jointe par GitHub)
+        base = f"{RAW}/a-publier/{d['folder']}/"
+        d['dl_video'] = base + os.path.basename(mp4)
+        if cov:
+            d['dl_cover'] = base + os.path.basename(cov)
     days.sort(key=lambda d: (d['date'], d['kind']))
     tpl = open(os.path.join(HERE, 'page.html'), encoding='utf-8').read()
     data = json.dumps({'days': days, 'jours': a.jours, 'built': datetime.datetime.now().strftime('%d/%m/%Y %H:%M')},

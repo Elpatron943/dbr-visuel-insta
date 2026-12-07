@@ -49,6 +49,7 @@ summary{cursor:pointer;font-weight:700;min-height:40px;display:flex;align-items:
 .net pre{white-space:pre-wrap;font:14px/1.5 Manrope,system-ui,sans-serif;margin:0;overflow-wrap:anywhere}
 .copy{font:inherit;font-size:13px;font-weight:700;padding:6px 12px;min-height:36px;border-radius:8px;border:0;background:var(--gold);color:var(--on);cursor:pointer;flex:none}
 a{color:var(--goldt);font-weight:700}
+.dl{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px}.dl a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:10px;background:var(--gold);color:var(--on);text-decoration:none;font-size:15px}.dl a.alt{background:var(--row);color:var(--ink);border:1px solid var(--line)}
 .links{font-size:14px;display:flex;flex-wrap:wrap;gap:4px 14px}
 .empty{color:var(--mut);text-align:center;padding:30px}
 .foot{color:var(--mut);font-size:13px;padding-bottom:30px}
@@ -79,7 +80,7 @@ function card(d,i){const dt=pd(d.date);const ready=!!d.video;
 <div class="date"><b>${dt.getDate()}</b><span>${esc(dt.toLocaleDateString('fr-FR',{weekday:'short',month:'short'}))}</span></div>
 <div><span class="kind k-${esc(d.kind)}">${d.kind==='etoiles'?'Étoiles':'Métier'}</span><span class="st">${ready?(d.pilot?'Pilote produit':'Vidéo prête'):'À produire'}</span>
 ${body}
-${ready?`<video controls playsinline preload="none" src="${esc(d.video)}"${d.cover?` poster="${esc(d.cover)}"`:''}></video>`:''}
+${ready?`<video controls playsinline preload="none" src="${esc(d.video)}"${d.cover?` poster="${esc(d.cover)}"`:''}></video>`:''}${d.dl_video?`<div class="dl"><a href="${esc(d.dl_video)}" download target="_blank" rel="noopener">Télécharger la vidéo</a>${d.dl_cover?`<a class="alt" href="${esc(d.dl_cover)}" download target="_blank" rel="noopener">Télécharger la couverture</a>`:''}</div>`:''}
 <div class="links">${d.link?`<a href="${esc(d.link)}">Page des 5 niveaux</a>`:''}${d.article?`<a href="${esc(d.article)}">Article KPI</a>`:''}</div>
 ${nets.length?`<details><summary>Légendes par réseau</summary>${nets.map(n=>`<div class="net"><h3>${esc(n)}<button class="copy" data-i="${i}" data-n="${esc(n)}">Copier</button></h3><pre>${esc(d.leg[n])}</pre></div>`).join('')}</details>`:''}
 </div></article>`}
