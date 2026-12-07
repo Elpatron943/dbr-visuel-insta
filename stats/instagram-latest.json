@@ -1,19 +1,49 @@
 {
- "at": "2026-12-06T14:26:34.531Z",
+ "at": "2026-12-07T17:02:19.164Z",
  "account": {
   "username": "aryanadbr",
-  "followers": 550,
-  "following": 1069,
-  "media_count": 30
+  "followers": 551,
+  "following": 1068,
+  "media_count": 32
  },
  "last_7_days": {
-  "reach": 190,
-  "views": 548,
+  "reach": 248,
+  "views": 642,
   "accounts_engaged": 1,
-  "total_interactions": 1,
+  "total_interactions": 2,
   "follows_and_unfollows": null
  },
  "media": [
+  {
+   "permalink": "https://www.instagram.com/reel/Dgo_sf_Mxn5/",
+   "type": "REELS",
+   "at": "2026-12-07T08:25:45+0000",
+   "first_line": "Appel à froid. Le prospect : « Envoyez-moi une plaquette par mail, je regarderai. » Tu as 7 secondes.",
+   "likes": 0,
+   "comments": 1,
+   "reach": 26,
+   "views": 28,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 1225,
+   "ig_reels_video_view_total_time": 31862
+  },
+  {
+   "permalink": "https://www.instagram.com/reel/DgnScaosqdJ/",
+   "type": "REELS",
+   "at": "2026-12-06T16:31:48+0000",
+   "first_line": "Tu crois faire partie du top 1 % des commerciaux ? Prouve-le.",
+   "likes": 0,
+   "comments": 0,
+   "reach": 11,
+   "views": 14,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 1827,
+   "ig_reels_video_view_total_time": 23757
+  },
   {
    "permalink": "https://www.instagram.com/reel/Dgme_U9MA2c/",
    "type": "REELS",
@@ -21,13 +51,13 @@
    "first_line": "« C'est trop cher. » Tu baisses ton prix ? Tu as déjà perdu.",
    "likes": 0,
    "comments": 1,
-   "reach": 63,
-   "views": 77,
+   "reach": 102,
+   "views": 122,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 7572,
-   "ig_reels_video_view_total_time": 477071
+   "ig_reels_avg_watch_time": 6436,
+   "ig_reels_video_view_total_time": 682315
   },
   {
    "permalink": "https://www.instagram.com/p/Dgj0nK9iGCd/",
@@ -36,8 +66,8 @@
    "first_line": "« Ils vont gagner du temps. » Ce n'est pas un Metrics.",
    "likes": 0,
    "comments": 0,
-   "reach": 3,
-   "views": 6,
+   "reach": 5,
+   "views": 9,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0
@@ -94,7 +124,7 @@
    "first_line": "Fin de démo. Le DG te dit : « Envoyez-moi une proposition, je regarde. » Tu as 7 secondes.",
    "likes": 0,
    "comments": 0,
-   "reach": 49,
+   "reach": 50,
    "views": 54,
    "saved": 0,
    "shares": 0,
@@ -109,13 +139,13 @@
    "first_line": "Le client te met le prix du concurrent sous le nez. Tu as 7 secondes.",
    "likes": 0,
    "comments": 0,
-   "reach": 53,
-   "views": 54,
+   "reach": 55,
+   "views": 55,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 7419,
-   "ig_reels_video_view_total_time": 378379
+   "ig_reels_avg_watch_time": 7379,
+   "ig_reels_video_view_total_time": 383719
   },
   {
    "permalink": "https://www.instagram.com/reel/DgcFvxLo5y9/",
@@ -124,13 +154,13 @@
    "first_line": "Le risque que tu ne poses pas, le comité le pose sans toi.",
    "likes": 0,
    "comments": 0,
-   "reach": 12,
-   "views": 17,
+   "reach": 13,
+   "views": 18,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 2628,
-   "ig_reels_video_view_total_time": 31546
+   "ig_reels_avg_watch_time": 4091,
+   "ig_reels_video_view_total_time": 53189
   },
   {
    "permalink": "https://www.instagram.com/reel/DgaZffKol6B/",
@@ -348,34 +378,6 @@
    "saved": 0,
    "shares": 0,
    "total_interactions": 7
-  },
-  {
-   "permalink": "https://www.instagram.com/reel/DfE40uQgo4v/",
-   "type": "REELS",
-   "at": "2026-10-29T11:21:56+0000",
-   "first_line": "Arrête de compter tes rendez-vous.",
-   "likes": 2,
-   "comments": 0,
-   "reach": 155,
-   "views": 180,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 3,
-   "ig_reels_avg_watch_time": 5047,
-   "ig_reels_video_view_total_time": 863038
-  },
-  {
-   "permalink": "https://www.instagram.com/p/DfCUeZZFZXI/",
-   "type": "FEED",
-   "at": "2026-10-28T11:25:25+0000",
-   "first_line": "Commercial B2B : qu'a décidé ton client depuis ta démo ?",
-   "likes": 2,
-   "comments": 0,
-   "reach": 35,
-   "views": 60,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 2
   }
  ],
  "errors": []
