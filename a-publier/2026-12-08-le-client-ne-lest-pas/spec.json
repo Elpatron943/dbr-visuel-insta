@@ -1,0 +1,29 @@
+{
+ "format": "portrait",
+ "kicker": "QUALIFICATION MEDDIC · PIPELINE",
+ "slides": [
+  {"layout": "cover", "title": "Ton deal est en négociation. Le client, lui, ne l'est *pas*.", "subtitle": "MEDDIC dans le processus de vente : quel critère valider à chaque étape du pipeline."},
+  {"layout": "quote", "title": "Une étape n'avance que si le client a *confirmé*.", "subtitle": "Sinon, ta prévision repose sur des deals qui semblent mûrs et ne le sont pas."},
+  {"layout": "table", "title": "Le critère à valider pour *sortir* de chaque étape", "highlight": 1,
+   "head": ["Étape", "Critères à valider"],
+   "rows": [["1. Découverte", "Identify pain"], ["2. Qualification", "Metrics, champion pressenti"], ["3. Démonstration", "Decision criteria"], ["4. Proposition", "Economic buyer, decision process"], ["5. Négociation", "Champion testé, Metrics validés"], ["6. Signature", "Toutes les lettres à jour"]]},
+  {"layout": "list", "title": "La preuve attendue à chaque *passage*", "items": [
+    {"title": "Découverte", "text": "Le client a décrit le problème, qui le subit et depuis quand."},
+    {"title": "Qualification", "text": "Un gain chiffré par le client, un interlocuteur qui t'ouvre des portes."},
+    {"title": "Proposition", "text": "Un échange direct avec le décideur, les étapes et dates de la décision."},
+    {"title": "Négociation", "text": "Le champion a obtenu une action, le décideur a repris le gain."}
+  ]},
+  {"layout": "list", "title": "Le mettre en place en six *étapes*", "items": [
+    {"title": "1. Écrire les critères de sortie", "text": "Une phrase par étape : sa définition officielle."},
+    {"title": "2. Traduire chaque critère en questions", "text": "Deux ou trois par lettre, et la réponse qui suffit."},
+    {"title": "3. Choisir le format de réponse", "text": "Une date, un montant, un nom. Pas de champ libre."},
+    {"title": "4. Commencer par les deals de la prévision", "text": "Ceux attendus ce trimestre passent en premier."},
+    {"title": "5. Contrôler en revue de pipeline", "text": "Un critère manquant devient une action datée."},
+    {"title": "6. Revoir après un trimestre", "text": "Regarde où le critère manquait sur les deals perdus."}
+  ]},
+  {"layout": "compare", "title": "Exemple fictif : le deal *recule*",
+   "a": {"tag": "Noté", "title": "En négociation", "items": ["Décideur financier jamais rencontré", "« Validation en comité », sans date", "Gain jamais présenté au décideur"]},
+   "b": {"tag": "Après la revue", "title": "Retour en proposition", "items": ["Échange demandé avec le décideur", "Date et composition du comité", "Il revient avec une date réaliste"]}},
+  {"layout": "cta", "title": "Un deal qui recule rend ta prévision plus *juste*.", "subtitle": "L'article complet : daily-business-review.com/blog/meddic-processus-de-vente", "button": "Essayer DBR Sales"}
+ ]
+}
