@@ -1,19 +1,49 @@
 {
- "at": "2026-12-07T17:02:19.164Z",
+ "at": "2026-12-08T16:45:20.043Z",
  "account": {
   "username": "aryanadbr",
-  "followers": 551,
-  "following": 1068,
-  "media_count": 32
+  "followers": 548,
+  "following": 1067,
+  "media_count": 34
  },
  "last_7_days": {
-  "reach": 248,
-  "views": 642,
-  "accounts_engaged": 1,
-  "total_interactions": 2,
+  "reach": 271,
+  "views": 712,
+  "accounts_engaged": 3,
+  "total_interactions": 6,
   "follows_and_unfollows": null
  },
  "media": [
+  {
+   "permalink": "https://www.instagram.com/reel/Dgr4P8CMb7U/",
+   "type": "REELS",
+   "at": "2026-12-08T11:18:35+0000",
+   "first_line": "Tu veux signer avec un directeur de la stratégie ? Il se fout de ta solution. Voici ce qui l'intéresse.",
+   "likes": 0,
+   "comments": 0,
+   "reach": 6,
+   "views": 10,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 2863,
+   "ig_reels_video_view_total_time": 17178
+  },
+  {
+   "permalink": "https://www.instagram.com/reel/DgqEHAcMV9f/",
+   "type": "REELS",
+   "at": "2026-12-07T18:23:36+0000",
+   "first_line": "Tu réponds encore « Je comprends, je suis pris aussi. Quand auriez-vous deux minutes ? » quand ton client te dit « Je n'",
+   "likes": 1,
+   "comments": 0,
+   "reach": 34,
+   "views": 41,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 3319,
+   "ig_reels_video_view_total_time": 119488
+  },
   {
    "permalink": "https://www.instagram.com/reel/Dgo_sf_Mxn5/",
    "type": "REELS",
@@ -21,28 +51,28 @@
    "first_line": "Appel à froid. Le prospect : « Envoyez-moi une plaquette par mail, je regarderai. » Tu as 7 secondes.",
    "likes": 0,
    "comments": 1,
-   "reach": 26,
-   "views": 28,
+   "reach": 34,
+   "views": 36,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 1225,
-   "ig_reels_video_view_total_time": 31862
+   "ig_reels_avg_watch_time": 1278,
+   "ig_reels_video_view_total_time": 43469
   },
   {
    "permalink": "https://www.instagram.com/reel/DgnScaosqdJ/",
    "type": "REELS",
    "at": "2026-12-06T16:31:48+0000",
    "first_line": "Tu crois faire partie du top 1 % des commerciaux ? Prouve-le.",
-   "likes": 0,
+   "likes": 1,
    "comments": 0,
-   "reach": 11,
-   "views": 14,
+   "reach": 12,
+   "views": 15,
    "saved": 0,
    "shares": 0,
-   "total_interactions": 0,
-   "ig_reels_avg_watch_time": 1827,
-   "ig_reels_video_view_total_time": 23757
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 2118,
+   "ig_reels_video_view_total_time": 29664
   },
   {
    "permalink": "https://www.instagram.com/reel/Dgme_U9MA2c/",
@@ -350,34 +380,6 @@
    "total_interactions": 4,
    "ig_reels_avg_watch_time": 7859,
    "ig_reels_video_view_total_time": 1249643
-  },
-  {
-   "permalink": "https://www.instagram.com/reel/DfQSn8ImT9t/",
-   "type": "REELS",
-   "at": "2026-11-02T21:38:55+0000",
-   "first_line": "Ta prévision du trimestre, tu la construis comment ?",
-   "likes": 3,
-   "comments": 0,
-   "reach": 57,
-   "views": 63,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 3,
-   "ig_reels_avg_watch_time": 5398,
-   "ig_reels_video_view_total_time": 329316
-  },
-  {
-   "permalink": "https://www.instagram.com/p/DfKvge0GsUh/",
-   "type": "FEED",
-   "at": "2026-10-31T17:55:30+0000",
-   "first_line": "Ton deal n'est pas en retard. Il est mal classé.",
-   "likes": 5,
-   "comments": 1,
-   "reach": 29,
-   "views": 55,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 7
   }
  ],
  "errors": []
