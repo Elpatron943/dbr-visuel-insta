@@ -1,0 +1,15 @@
+{
+ "punch": "Il se ferme ? Il a peur.",
+ "punch_say": "Quand il refuse de te donner ses chiffres, c'est souvent qu'il a peur.",
+ "why1": "Tu cherches ce qui le gêne au lieu de passer outre.",
+ "why2": "Tu nommes à voix haute ses deux peurs possibles.",
+ "short": [
+  "Quelle partie vous gêne le plus ?",
+  "Confidentialité, ou peur d'être jugé ?"
+ ],
+ "structure": "vérité cachée",
+ "score": 21,
+ "variantes_ecartees": ["Pas de chiffres ? Bon signe. (contre-intuitif, 19)", "Tu insistes ? Il se ferme. (erreur coûteuse, 20, même structure que le 19/12)", "Il cache quoi, à ton avis ? (question, 17)", "Tu lâches ? Deal à l'aveugle. (conséquence, 18)"],
+ "plus2": "Il peut enfin dire quelle crainte le bloque.",
+ "manque2": "Aucun cadre ne le rassure encore assez pour qu'il partage."
+}
