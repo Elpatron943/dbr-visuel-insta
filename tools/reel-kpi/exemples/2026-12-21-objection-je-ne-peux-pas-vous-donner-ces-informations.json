@@ -1,0 +1,113 @@
+{
+  "slug": "je-ne-peux-pas-vous-donner-ces-informations",
+  "kicker": "LES RÉPONSES QUI FONT BASCULER",
+  "episode": "Épisode 9",
+  "voice": "fr-FR-Soleil:MAI-Voice-2-Flash",
+  "voices": {
+    "commercial": "fr-FR-Soleil:MAI-Voice-2-Flash",
+    "client": "fr-FR-HenriNeural"
+  },
+  "rate": "+4%",
+  "scenes": [
+    {
+      "type": "open",
+      "title": "Tu réponds encore :",
+      "card": "« Je comprends. Quelle partie vous gêne le plus ? »",
+      "card_size": 66,
+      "punch": "quand ton client te dit « Je ne peux pas vous donner ces informations » ?",
+      "next": "Les plus avancés répondent autrement.",
+      "punch_seg": 1,
+      "next_seg": 2,
+      "say": [
+        "Tu réponds encore :",
+        {
+          "who": "commercial",
+          "text": "Je comprends. Quelle partie vous gêne le plus ?"
+        },
+        "Les plus avancés répondent autrement."
+      ]
+    },
+    {
+      "type": "level",
+      "gauge": true,
+      "stars": 1,
+      "label": "Impact faible",
+      "answer": "« Je comprends. Quelle partie vous gêne le plus ? »",
+      "why": "Tu cherches ce qui le gêne au lieu de passer outre.",
+      "answer_start": 0.2,
+      "say": [
+        "Impact faible.",
+        "Tu cherches ce qui le gêne au lieu de passer outre."
+      ]
+    },
+    {
+      "type": "level",
+      "gauge": true,
+      "stars": 2,
+      "label": "Sa décision commence à bouger",
+      "answer": "« Vous craignez pour la confidentialité, ou que ces données soient utilisées contre vous ? »",
+      "why": "Tu nommes à voix haute ses deux peurs possibles.",
+      "plus": "Il peut enfin dire quelle crainte le bloque.",
+      "minus": "Aucun cadre ne le rassure encore assez pour qu'il partage.",
+      "say": [
+        "Celle-ci change déjà sa trajectoire.",
+        {
+          "who": "commercial",
+          "text": "Vous craignez pour la confidentialité, ou que ces données soient utilisées contre vous ?"
+        },
+        "Ce qu'elle t'apporte : il peut enfin dire quelle crainte le bloque.",
+        "Ce qu'il lui manque : aucun cadre ne le rassure encore assez pour qu'il partage."
+      ]
+    },
+    {
+      "type": "ladder",
+      "gauge": true,
+      "title": "De plus en plus d'impact",
+      "hidden": "Les 3 réponses des plus avancés : sous le lien",
+      "rows": [
+        [
+          1,
+          "Quelle partie vous gêne le plus ?",
+          true
+        ],
+        [
+          2,
+          "Confidentialité, ou peur d'être jugé ?",
+          true
+        ],
+        [
+          3,
+          "Un ordre de grandeur me suffit. Que pouvez-v",
+          false
+        ],
+        [
+          4,
+          "Qui peut valider ce que vous partagez, et so",
+          false
+        ],
+        [
+          5,
+          "Sans vos chiffres, je ne peux rien vous prop",
+          false
+        ]
+      ],
+      "say": [
+        "Les trois qui font basculer sa décision,",
+        "celles des plus avancés, sont sous ce lien."
+      ]
+    },
+    {
+      "type": "close",
+      "line": "Et toi, ta réponse change-t-elle sa décision ?",
+      "sub": "Dis-le en commentaire",
+      "sub_seg": 1,
+      "site_seg": 1,
+      "site": "daily-business-review.com",
+      "cta": "Lien en bio",
+      "say": [
+        "Et toi, ta réponse change-t-elle sa décision ?",
+        "Dis-le en commentaire."
+      ]
+    }
+  ]
+}
