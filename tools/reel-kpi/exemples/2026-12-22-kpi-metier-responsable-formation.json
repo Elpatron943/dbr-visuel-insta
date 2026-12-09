@@ -1,0 +1,101 @@
+{
+  "slug": "kpi-responsable-formation",
+  "kicker": "UN KPI, UN MÉTIER",
+  "episode": "Métier 8/72",
+  "voice": "fr-FR-Soleil:MAI-Voice-2-Flash",
+  "rate": "+12%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Tu veux signer avec un responsable formation ?",
+      "card": "Ta solution",
+      "punch": "Il s'en fout.",
+      "next": "Voici ce qui l'intéresse",
+      "say": [
+        "Tu veux signer avec un responsable formation ?",
+        "Il se fout de ta solution.",
+        "Voici ce qui l'intéresse."
+      ]
+    },
+    {
+      "type": "kpi",
+      "name": "Budget sur masse salariale",
+      "what": "Effort de formation",
+      "value": 1.0,
+      "decimals": 0,
+      "unit": "%",
+      "target": "Objectif 1,5 %",
+      "alert": "Alerte sous 0,8 %",
+      "fill": 0.67,
+      "status": "À surveiller",
+      "say": "Son budget formation : un pour cent de la masse salariale, pour un objectif de un et demi."
+    },
+    {
+      "type": "ask",
+      "title": "La question à lui poser",
+      "question": "« Bouclé jusqu'à quand ? Et quelle ligne du plan sert le moins ? »",
+      "say": "La question à lui poser : bouclé jusqu'à quand ? Et quelle ligne sert le moins ?"
+    },
+    {
+      "type": "grid",
+      "title": "Ses 8 KPI",
+      "tiles": [
+        [
+          "Budget sur masse salariale",
+          "1 %",
+          1
+        ],
+        [
+          "Transfert des acquis",
+          "38 %",
+          2
+        ],
+        [
+          "Montée en compétence",
+          "95 jours",
+          3
+        ],
+        [
+          "Accès à la formation",
+          "54 % de l'effectif",
+          0
+        ],
+        [
+          "Heures par salarié",
+          "11 heures",
+          0
+        ],
+        [
+          "Coût par salarié",
+          "520 €",
+          0
+        ],
+        [
+          "Satisfaction à chaud",
+          "8,1 sur 10",
+          0
+        ],
+        [
+          "Complétion des parcours",
+          "57 %",
+          0
+        ]
+      ],
+      "hidden": "Les 5 autres sont sous le lien",
+      "say": [
+        "Il en suit sept autres.",
+        "Ce qui est appliqué en poste.",
+        "L'autonomie de ses recrues."
+      ]
+    },
+    {
+      "type": "end",
+      "warn": "Ta solution ne touche aucun de ses KPI ?",
+      "warn2": "Aucune sensibilité.",
+      "line": "Ses priorités 2027 et ses KPI",
+      "site": "daily-business-review.com",
+      "cta": "Lien en bio",
+      "say": "Si ta solution ne touche aucun de ses indicateurs, il n'aura aucune sensibilité. Ses priorités 2027 sont sous ce lien."
+    }
+  ]
+}

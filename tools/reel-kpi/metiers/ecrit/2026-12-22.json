@@ -1,0 +1,15 @@
+{
+ "metier": "responsable formation",
+ "metier_say": "un responsable formation",
+ "kpi_say": "Son budget formation : un pour cent de la masse salariale, pour un objectif de un et demi.",
+ "question_say": "La question à lui poser : bouclé jusqu'à quand ? Et quelle ligne sert le moins ?",
+ "reveal": [
+  "Transfert des acquis",
+  "Montée en compétence"
+ ],
+ "reveal_say": [
+  "Ce qui est appliqué en poste.",
+  "L'autonomie de ses recrues."
+ ],
+ "question": "« Bouclé jusqu'à quand ? Et quelle ligne du plan sert le moins ? »"
+}
