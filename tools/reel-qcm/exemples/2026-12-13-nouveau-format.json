@@ -28,11 +28,13 @@
   {
    "type": "title",
    "lines": [
-    "« Ce n'est pas",
-    "moi qui décide »"
+    "Surtout, ne dis",
+    "pas « d'accord »."
    ],
    "sub": "",
-   "duration": 1.0
+   "duration": 1.0,
+   "size": 100,
+   "say": "Surtout, ne réponds pas d'accord."
   },
   {
    "type": "line",

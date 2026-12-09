@@ -326,13 +326,17 @@ def draw_speaker(img, sc, lt, dur, voice_dur, offset):
 
 def scene_title(img, sc, lt, dur):
     d = ImageDraw.Draw(img)
-    f1 = font(124)
+    size = sc.get("size", 124)
+    f1 = font(size)
     lines = sc["lines"]
     y = 620
+    fast = 0.5 if not sc.get("say") else 0.25
     for i, ln in enumerate(lines):
-        p = ease((lt - 0.15 * i) / 0.5)
+        p = ease((lt - 0.15 * i) / fast)
         col = GOLD if i == len(lines) - 1 else WHITE
-        ctext(d, y + i * 140 + (1 - p) * 50, ln, f1, fade(col, p))
+        ctext(d, y + i * int(size * 1.13) + (1 - p) * 50, ln, f1, fade(col, p))
+    if not sc.get("sub"):
+        return
     p = ease((lt - 0.6) / 0.5)
     f2 = font(44, heavy=False)
     for i, ln in enumerate(wrap(d, sc["sub"], f2, W - 2 * M)):
@@ -463,6 +467,15 @@ def build_timeline(spec, voices_dir, draft):
             sc["_voice"] = (off, len(sig) / SR)
             clips.append((t + off, sig))
             sc["_dur"] = off + len(sig) / SR + sc.get("tail", 0.9)
+        elif sc["type"] == "title" and sc.get("say"):
+            # accroche dite par la narratrice (voix de Sarah)
+            v = voices[sc.get("voice", "sarah")]
+            path = os.path.join(voices_dir, f"{idx:02d}-accroche.wav")
+            if not os.path.exists(path) and not draft:
+                tts(sc["say"], v["name"], path, v.get("rate", "0%"))
+            sig = read_wav(path, v.get("tempo", 1.0)) if os.path.exists(path) else np.zeros(int(SR * 1.2))
+            clips.append((t + 0.1, sig))
+            sc["_dur"] = max(sc.get("duration", 1.0), 0.1 + len(sig) / SR + 0.15)
         elif sc["type"] == "qcm":
             sc["_dur"] = sc["appear"] + sc["timer"] + sc["lock"] + sc["reveal"]
         else:

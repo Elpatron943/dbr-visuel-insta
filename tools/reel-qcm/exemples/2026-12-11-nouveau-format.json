@@ -28,11 +28,13 @@
   {
    "type": "title",
    "lines": [
-    "« Ça a l'air",
-    "compliqué »"
+    "Cette phrase",
+    "tue tes démos."
    ],
    "sub": "",
-   "duration": 1.0
+   "duration": 1.0,
+   "size": 100,
+   "say": "Cette phrase tue tes démos."
   },
   {
    "type": "line",

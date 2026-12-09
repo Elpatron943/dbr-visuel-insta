@@ -28,11 +28,13 @@
   {
    "type": "title",
    "lines": [
-    "Le signal",
-    "à ne pas rater"
+    "Bonne nouvelle ?",
+    "Ton deal coule."
    ],
    "sub": "",
-   "duration": 1.0
+   "duration": 1.0,
+   "size": 100,
+   "say": "Bonne nouvelle ? Ton deal est en train de couler."
   },
   {
    "type": "line",

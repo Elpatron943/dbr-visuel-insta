@@ -28,11 +28,13 @@
   {
    "type": "title",
    "lines": [
-    "Le DAF",
-    "te teste"
+    "Le DAF attend",
+    "que tu te plantes."
    ],
    "sub": "",
-   "duration": 1.0
+   "duration": 1.0,
+   "size": 100,
+   "say": "Le DAF attend que tu te plantes."
   },
   {
    "type": "line",
