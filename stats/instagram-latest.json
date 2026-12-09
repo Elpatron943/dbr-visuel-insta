@@ -1,33 +1,48 @@
 {
- "at": "2026-12-08T16:45:20.043Z",
+ "at": "2026-12-09T18:59:15.763Z",
  "account": {
   "username": "aryanadbr",
   "followers": 548,
-  "following": 1067,
-  "media_count": 34
+  "following": 1066,
+  "media_count": 35
  },
  "last_7_days": {
-  "reach": 271,
-  "views": 712,
-  "accounts_engaged": 3,
-  "total_interactions": 6,
+  "reach": 267,
+  "views": 644,
+  "accounts_engaged": 4,
+  "total_interactions": 10,
   "follows_and_unfollows": null
  },
  "media": [
+  {
+   "permalink": "https://www.instagram.com/reel/DguZKFbM5ZR/",
+   "type": "REELS",
+   "at": "2026-12-09T10:45:29+0000",
+   "first_line": "Tu réponds encore « Tant mieux. Comment cela se passe-t-il concrètement aujourd'hui ? » quand ton client te dit « On n'a",
+   "likes": 0,
+   "comments": 0,
+   "reach": 16,
+   "views": 19,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 7305,
+   "ig_reels_video_view_total_time": 116894
+  },
   {
    "permalink": "https://www.instagram.com/reel/Dgr4P8CMb7U/",
    "type": "REELS",
    "at": "2026-12-08T11:18:35+0000",
    "first_line": "Tu veux signer avec un directeur de la stratégie ? Il se fout de ta solution. Voici ce qui l'intéresse.",
-   "likes": 0,
+   "likes": 1,
    "comments": 0,
-   "reach": 6,
-   "views": 10,
+   "reach": 11,
+   "views": 15,
    "saved": 0,
    "shares": 0,
-   "total_interactions": 0,
-   "ig_reels_avg_watch_time": 2863,
-   "ig_reels_video_view_total_time": 17178
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 3467,
+   "ig_reels_video_view_total_time": 38147
   },
   {
    "permalink": "https://www.instagram.com/reel/DgqEHAcMV9f/",
@@ -36,13 +51,13 @@
    "first_line": "Tu réponds encore « Je comprends, je suis pris aussi. Quand auriez-vous deux minutes ? » quand ton client te dit « Je n'",
    "likes": 1,
    "comments": 0,
-   "reach": 34,
-   "views": 41,
+   "reach": 36,
+   "views": 43,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 3319,
-   "ig_reels_video_view_total_time": 119488
+   "ig_reels_avg_watch_time": 3269,
+   "ig_reels_video_view_total_time": 124246
   },
   {
    "permalink": "https://www.instagram.com/reel/Dgo_sf_Mxn5/",
@@ -64,15 +79,15 @@
    "type": "REELS",
    "at": "2026-12-06T16:31:48+0000",
    "first_line": "Tu crois faire partie du top 1 % des commerciaux ? Prouve-le.",
-   "likes": 1,
+   "likes": 2,
    "comments": 0,
-   "reach": 12,
-   "views": 15,
+   "reach": 13,
+   "views": 16,
    "saved": 0,
    "shares": 0,
-   "total_interactions": 1,
-   "ig_reels_avg_watch_time": 2118,
-   "ig_reels_video_view_total_time": 29664
+   "total_interactions": 2,
+   "ig_reels_avg_watch_time": 2529,
+   "ig_reels_video_view_total_time": 40467
   },
   {
    "permalink": "https://www.instagram.com/reel/Dgme_U9MA2c/",
@@ -81,13 +96,13 @@
    "first_line": "« C'est trop cher. » Tu baisses ton prix ? Tu as déjà perdu.",
    "likes": 0,
    "comments": 1,
-   "reach": 102,
-   "views": 122,
+   "reach": 103,
+   "views": 123,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 6436,
-   "ig_reels_video_view_total_time": 682315
+   "ig_reels_avg_watch_time": 6594,
+   "ig_reels_video_view_total_time": 705595
   },
   {
    "permalink": "https://www.instagram.com/p/Dgj0nK9iGCd/",
@@ -365,21 +380,6 @@
    "saved": 0,
    "shares": 0,
    "total_interactions": 4
-  },
-  {
-   "permalink": "https://www.instagram.com/reel/DfRwtIGlZB9/",
-   "type": "REELS",
-   "at": "2026-11-03T11:21:01+0000",
-   "first_line": "Rappelez-moi la semaine prochaine.",
-   "likes": 3,
-   "comments": 0,
-   "reach": 149,
-   "views": 171,
-   "saved": 1,
-   "shares": 0,
-   "total_interactions": 4,
-   "ig_reels_avg_watch_time": 7859,
-   "ig_reels_video_view_total_time": 1249643
   }
  ],
  "errors": []
