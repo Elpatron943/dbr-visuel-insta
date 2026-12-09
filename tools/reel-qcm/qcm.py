@@ -274,11 +274,125 @@ def draw_timer(img, remaining, total_s, a=1.0):
     d.text((cx - tw / 2, cy - f.size * 0.62), s, font=f, fill=fade(WHITE if not hot else RED, a))
 
 
+def mouth_envelope(sig):
+    """Ouverture de la bouche (0 à 1) image par image, tirée du volume de la voix."""
+    hop = SR // FPS
+    n = max(1, len(sig) // hop)
+    rms = np.array([np.sqrt(np.mean(sig[i * hop:(i + 1) * hop] ** 2)) for i in range(n)])
+    ref = np.percentile(rms, 90) or 1.0
+    x = np.clip((rms / ref - 0.12) / 0.88, 0, 1)
+    out = np.zeros(n)
+    v = 0.0
+    for i in range(n):  # ouverture rapide, fermeture un peu plus lente
+        v = x[i] if x[i] > v else v * 0.55 + x[i] * 0.45
+        out[i] = v
+    return out
+
+
+# Personnages dessinés (Tony, 9/12 : deux personnes qui se parlent, bouche naturelle,
+# rien ne bouge sans raison). Seuls la bouche et les paupières s'animent.
+CHAR = {
+    "seller": {"skin": (233, 190, 160), "hair": (52, 34, 26), "cloth": (38, 38, 46), "lapel": GOLD,
+               "shirt": (245, 240, 232), "long_hair": True},
+    "buyer": {"skin": (214, 168, 132), "hair": (88, 84, 82), "cloth": (52, 58, 74), "lapel": (40, 44, 58),
+              "shirt": (235, 238, 245), "tie": (120, 32, 40), "long_hair": False},
+    "buyer_f": {"skin": (198, 150, 118), "hair": (30, 26, 28), "cloth": (70, 52, 78), "lapel": (92, 70, 100),
+                "shirt": (238, 236, 240), "long_hair": True, "bob": True},
+}
+
+
+def draw_character(img, side, cx, cy, scale, mouth, blink, alpha=1.0):
+    """Buste centré sur (cx, cy) (centre du visage), hauteur du visage 220 * scale."""
+    c = CHAR[side]
+    side = side.split("_")[0]
+    S = 2  # suréchantillonnage pour des bords propres
+    bw, bh = int(560 * scale * S), int(700 * scale * S)
+    lay = Image.new("RGBA", (bw, bh), (0, 0, 0, 0))
+    d = ImageDraw.Draw(lay)
+    u = scale * S
+    ox, oy = bw / 2, 250 * u  # centre du visage dans le calque
+
+    def E(x0, y0, x1, y1, **kw):
+        d.ellipse([ox + x0 * u, oy + y0 * u, ox + x1 * u, oy + y1 * u], **kw)
+
+    # cheveux longs derrière
+    if c["long_hair"]:
+        bottom = 70 if c.get("bob") else 170
+        d.rounded_rectangle([ox - 128 * u, oy - 120 * u, ox + 128 * u, oy + bottom * u], radius=int(100 * u), fill=c["hair"])
+    # épaules et veste
+    d.rounded_rectangle([ox - 250 * u, oy + 165 * u, ox + 250 * u, oy + 460 * u], radius=int(120 * u), fill=c["cloth"])
+    d.polygon([(ox - 70 * u, oy + 170 * u), (ox + 70 * u, oy + 170 * u), (ox, oy + 320 * u)], fill=c["shirt"])
+    if c.get("tie"):
+        d.polygon([(ox - 16 * u, oy + 178 * u), (ox + 16 * u, oy + 178 * u), (ox + 24 * u, oy + 300 * u),
+                   (ox, oy + 330 * u), (ox - 24 * u, oy + 300 * u)], fill=c["tie"])
+    d.polygon([(ox - 70 * u, oy + 170 * u), (ox - 120 * u, oy + 200 * u), (ox - 8 * u, oy + 340 * u)], fill=c["lapel"])
+    d.polygon([(ox + 70 * u, oy + 170 * u), (ox + 120 * u, oy + 200 * u), (ox + 8 * u, oy + 340 * u)], fill=c["lapel"])
+    # cou
+    d.rounded_rectangle([ox - 40 * u, oy + 90 * u, ox + 40 * u, oy + 185 * u], radius=int(30 * u), fill=tuple(int(v * 0.9) for v in c["skin"]))
+    # oreilles et visage
+    E(-112, -10, -82, 50, fill=c["skin"])
+    E(82, -10, 112, 50, fill=c["skin"])
+    E(-100, -120, 100, 130, fill=c["skin"])
+    # cheveux du dessus
+    if c["long_hair"]:
+        d.chord([ox - 108 * u, oy - 132 * u, ox + 108 * u, oy + 40 * u], 180, 360, fill=c["hair"])
+        d.polygon([(ox - 104 * u, oy - 50 * u), (ox - 30 * u, oy - 70 * u), (ox - 104 * u, oy + 20 * u)], fill=c["hair"])
+    else:
+        d.chord([ox - 104 * u, oy - 128 * u, ox + 104 * u, oy + 10 * u], 180, 360, fill=c["hair"])
+        d.rectangle([ox - 104 * u, oy - 62 * u, ox - 86 * u, oy - 10 * u], fill=c["hair"])
+        d.rectangle([ox + 86 * u, oy - 62 * u, ox + 104 * u, oy - 10 * u], fill=c["hair"])
+    # sourcils
+    brow = tuple(int(v * 0.8) for v in c["hair"])
+    d.line([ox - 62 * u, oy - 30 * u, ox - 24 * u, oy - 34 * u], fill=brow, width=int(8 * u))
+    d.line([ox + 24 * u, oy - 34 * u, ox + 62 * u, oy - 30 * u], fill=brow, width=int(8 * u))
+    # yeux (clignement)
+    for ex in (-43, 43):
+        if blink:
+            d.line([ox + (ex - 14) * u, oy - 4 * u, ox + (ex + 14) * u, oy - 4 * u], fill=(40, 30, 30), width=int(5 * u))
+        else:
+            E(ex - 15, -16, ex + 15, 8, fill=(252, 252, 252))
+            E(ex - 9, -13, ex + 9, 5, fill=(48, 36, 30))
+            E(ex - 3, -10, ex + 2, -5, fill=(255, 255, 255))
+    # nez
+    d.line([ox, oy + 2 * u, ox - 6 * u, oy + 40 * u, ox + 4 * u, oy + 44 * u], fill=tuple(int(v * 0.8) for v in c["skin"]), width=int(4 * u), joint="curve")
+    # bouche : fermée = trait, ouverte = ovale sombre avec dents
+    mw = (34 - 6 * mouth) * u
+    mh = (4 + 34 * mouth) * u
+    my = oy + 76 * u
+    lip = (176, 92, 92) if side == "seller" else (150, 88, 80)
+    if mouth < 0.06:
+        d.arc([ox - mw, my - 10 * u, ox + mw, my + 8 * u], 20, 160, fill=lip, width=int(5 * u))
+    else:
+        d.ellipse([ox - mw, my - mh / 2, ox + mw, my + mh / 2], fill=(70, 24, 28), outline=lip, width=int(5 * u))
+        if mouth > 0.3:
+            d.rectangle([ox - mw * 0.6, my - mh / 2 + 3 * u, ox + mw * 0.6, my - mh / 2 + 9 * u], fill=(245, 245, 245))
+    lay = lay.resize((bw // S, bh // S), Image.LANCZOS)
+    if alpha < 1:
+        lay.putalpha(lay.getchannel("A").point(lambda v: int(v * alpha)))
+    img.paste(lay, (int(cx - bw / S / 2), int(cy - 250 * scale)), lay)
+
+
+def mouth_at(sc, lt):
+    env = sc.get("_env")
+    off, vd = sc["_voice"]
+    if env is None or not (off <= lt <= off + vd):
+        return 0.0
+    i = int((lt - off) * FPS)
+    return float(env[min(i, len(env) - 1)])
+
+
+def blink_at(lt, seed):
+    t = (lt + seed * 0.7) % 3.1
+    return t < 0.12
+
+
 def draw_speaker(img, sc, lt, dur, voice_dur, offset):
     d = ImageDraw.Draw(img)
     who = sc["speaker"]
     a = ease(lt / 0.35)
     top = sc.get("top", 640)
+    if sc.get("_chars"):
+        return draw_dialogue(img, sc, lt, dur, voice_dur, offset)
     # médaillon : initiale, pas de visage
     cx, cy, r = W / 2, top, 92
     col = GOLD if who.get("side") == "seller" else WHITE
@@ -320,6 +434,53 @@ def draw_speaker(img, sc, lt, dur, voice_dur, offset):
             i += 1
     if sc.get("aside"):
         ctext(d, y0 + len(lines) * lh + 30, sc["aside"], font(34, heavy=False), fade(GREY, a))
+
+
+def draw_dialogue(img, sc, lt, dur, voice_dur, offset):
+    """Les deux personnages face à face ; celui qui parle est net, l'autre écoute en retrait."""
+    d = ImageDraw.Draw(img)
+    who = sc["speaker"]
+    side = who.get("side", "buyer")
+    key = {"buyer": sc.get("_buyer", "buyer"), "seller": "seller"}
+    mouth = mouth_at(sc, lt)
+    if sc.get("board"):  # après le QCM : seul le personnage qui parle, sous le tableau
+        cy = sc.get("top", 1050) + 40
+        draw_character(img, key[side], W / 2, cy, 0.55, mouth, blink_at(lt, 1))
+        y0 = cy + 260
+    else:
+        cy = 640
+        other = "seller" if side == "buyer" else "buyer"
+        pos = {"buyer": W * 0.27, "seller": W * 0.73}
+        draw_character(img, key[other], pos[other], cy + 20, 0.72, 0.0, blink_at(lt, 2), alpha=0.45)
+        draw_character(img, key[side], pos[side], cy, 0.82, mouth, blink_at(lt, 1))
+        nx = pos[side]
+        f1, f2 = font(40), font(28, heavy=False)
+        tw = d.textlength(who["name"], font=f1)
+        d.text((nx - tw / 2, cy + 400), who["name"], font=f1, fill=GOLD if side == "seller" else WHITE)
+        if who.get("role"):
+            tw = d.textlength(who["role"], font=f2)
+            d.text((nx - tw / 2, cy + 450), who["role"], font=f2, fill=GREY)
+        y0 = cy + 540
+    # sous-titres mot à mot
+    fnt = font(64)
+    lines = wrap(d, sc["text"], fnt, W - 2 * M - 20)
+    lh = 82
+    words = sc["text"].split(" ")
+    weights = np.cumsum([len(w) + 2 for w in words])
+    p = clamp((lt - offset) / max(voice_dur, 0.1))
+    spoken = np.searchsorted(weights / weights[-1], p, side="right") if p > 0 else 0
+    if lt > offset + voice_dur:
+        spoken = len(words)
+    i = 0
+    for li, ln in enumerate(lines):
+        x = (W - d.textlength(ln, font=fnt)) / 2
+        for w in ln.split(" "):
+            c = WHITE if i < spoken else (60, 60, 68)
+            if i == spoken - 1 and lt <= offset + voice_dur:
+                c = GOLD
+            d.text((x, y0 + li * lh), w, font=fnt, fill=c)
+            x += d.textlength(w + " ", font=fnt)
+            i += 1
 
 
 # ---------------------------------------------------------------- scènes
@@ -447,6 +608,9 @@ def scene_end(img, sc, lt, dur, logo_big):
 
 def build_timeline(spec, voices_dir, draft):
     os.makedirs(voices_dir, exist_ok=True)
+    for sc in spec["scenes"]:
+        sc["_chars"] = bool(spec.get("characters"))
+        sc["_buyer"] = "buyer_f" if spec.get("buyer_gender") == "f" else "buyer"
     voices = spec["voices"]
     clips = []  # (start, signal)
     t = 0.0
@@ -465,6 +629,7 @@ def build_timeline(spec, voices_dir, draft):
                 sig = read_wav(path, sc.get("tempo", v.get("tempo", 1.0))) * v.get("gain", 1.0)
             off = sc.get("offset", 0.45)
             sc["_voice"] = (off, len(sig) / SR)
+            sc["_env"] = mouth_envelope(sig)
             clips.append((t + off, sig))
             sc["_dur"] = off + len(sig) / SR + sc.get("tail", 0.9)
         elif sc["type"] == "title" and sc.get("say"):

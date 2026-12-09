@@ -3,7 +3,7 @@
  "stake": "80 000 €",
  "seed": 13,
  "music": false,
- "dynamic": true,
+ "dynamic": false,
  "voices": {
   "sarah": {
    "name": "fr-FR-Soleil:MAI-Voice-2-Flash",
@@ -114,5 +114,6 @@
     }
    ]
   }
- ]
+ ],
+ "characters": true
 }
