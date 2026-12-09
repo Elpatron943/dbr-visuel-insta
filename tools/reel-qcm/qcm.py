@@ -654,6 +654,8 @@ def soundtrack(spec, total, clips):
                 t += 1.25
         elif sc["type"] in ("end", "cta"):
             add(mus, s0, chord([50, 57, 62, 65, 69], 3.5, 0.9), 0.4)
+    if not spec.get("music", True):
+        mus[:] = 0  # règle de Tony : pas de musique synthétisée
     # baisse la musique sous les voix
     env = np.abs(vox)
     win = int(0.15 * SR)
