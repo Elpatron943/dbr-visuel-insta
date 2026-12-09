@@ -1,0 +1,27 @@
+{
+ "format": "portrait",
+ "kicker": "DÉCOUVERTE · QUESTIONS OUVERTES",
+ "slides": [
+  {"layout": "cover", "title": "Ta question commence ouverte. Elle finit par un *oui*.", "subtitle": "Questions ouvertes en vente : les poser sans les refermer, et savoir quand fermer."},
+  {"layout": "compare", "title": "Ouverte ou fermée : chacune a son *moment*",
+   "a": {"tag": "Ouverte", "title": "Pour comprendre", "items": ["Un récit, les mots du client", "Au début de chaque sujet", "Seule : un entretien qui s'étire"]},
+   "b": {"tag": "Fermée", "title": "Pour vérifier", "items": ["Un fait, un engagement", "À la fin d'un sujet", "Seule : un interrogatoire"]}},
+  {"layout": "quote", "kicker": "LE PIÈGE", "title": "« Comment gérez-vous vos relances, vous utilisez un *tableur* ? »", "subtitle": "Ouverte au début, fermée à la fin. Le client répond « oui », et tu perds le récit. Pose la première moitié, puis tais-toi."},
+  {"layout": "list", "title": "Cinq façons d'*ouvrir*", "items": [
+    {"title": "Comment", "text": "« Comment traitez-vous les commandes urgentes aujourd'hui ? »"},
+    {"title": "Qu'est-ce que", "text": "« Qu'est-ce qui a déclenché ce projet maintenant ? »"},
+    {"title": "Pourquoi", "text": "« Pourquoi ce sujet passe-t-il avant les autres cette année ? »"},
+    {"title": "Racontez-moi", "text": "« Racontez-moi la dernière fois où ce problème s'est produit. »"},
+    {"title": "Quel", "text": "« Quels effets voyez-vous sur vos équipes ? »"}
+  ]},
+  {"layout": "list", "title": "Sur chaque sujet, quatre *temps*", "items": [
+    {"title": "1. Ouvrir", "text": "« Comment se passent vos relances de devis aujourd'hui ? »"},
+    {"title": "2. Creuser", "text": "« Vous dites « au cas par cas » : qu'est-ce qui décide ? »"},
+    {"title": "3. Reformuler", "text": "Redire avec ses mots ce que tu as compris, et le laisser corriger."},
+    {"title": "4. Fermer", "text": "« Si je résume, c'est le premier point à régler, on est d'accord ? »"}
+  ]},
+  {"layout": "stat", "value": "11 à 14", "title": "questions ciblées : le meilleur taux de *réussite*", "subtitle": "Appels de découverte B2B, plus de 519 000 enregistrements analysés. Corrélation, pas causalité. Source : Gong Labs, 18 juin 2017."},
+  {"layout": "quote", "kicker": "LA DERNIÈRE QUESTION", "title": "« Qu'est-ce que je n'ai pas demandé et que je devrais *savoir* ? »", "subtitle": "Elle laisse au client la place d'aborder ce que tu n'avais pas prévu."},
+  {"layout": "cta", "title": "Pose la première moitié. Puis *tais-toi*.", "subtitle": "30 exemples classés par moment du rendez-vous dans l'article complet : daily-business-review.com/blog/questions-ouvertes-decouverte-client", "button": "Essayer DBR Sales"}
+ ]
+}
