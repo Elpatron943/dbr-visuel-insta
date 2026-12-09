@@ -116,6 +116,14 @@ def main():
             files.append(d['cover'])
         d['leg'] = leg
         d['folder'] = os.path.basename(folder)
+        # réel refait au nouveau format QCM (Tony, 9/12) : le titre vient de legendes.md
+        lp = os.path.join(folder, 'legendes.md')
+        first = open(lp, encoding='utf-8').readline() if os.path.exists(lp) else ''
+        if first.startswith('# Nouveau format'):
+            d['nouveau'] = True
+            d['title'] = first.split(':', 1)[1].strip()
+            for key in ('say', 'kpi', 'kv', 'kt', 'q', 'direction', 'phase', 'hidden') + (('link',) if d['kind'] == 'metier' else ()):
+                d.pop(key, None)
         # liens de téléchargement directs (fichiers du dépôt, servis en pièce jointe par GitHub)
         base = f"{RAW}/a-publier/{d['folder']}/"
         d['dl_video'] = base + os.path.basename(mp4)

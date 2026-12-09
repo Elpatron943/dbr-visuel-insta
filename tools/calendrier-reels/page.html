@@ -74,12 +74,12 @@ let f='avenir';
 const NETS=['Instagram','TikTok','LinkedIn','X','YouTube Shorts'];
 function card(d,i){const dt=pd(d.date);const ready=!!d.video;
  const nets=d.leg?Object.keys(d.leg).sort((a,b)=>(NETS.indexOf(a)+99)%99-(NETS.indexOf(b)+99)%99):[];
- const body=d.kind==='etoiles'
+ const body=d.nouveau?`<h2>${esc(d.title)}</h2><p class="mut">Nouveau format QCM, plans courts</p>`:d.kind==='etoiles'
   ?`<h2>${d.pilot?esc(d.title):`« ${esc(d.title)} »`}</h2>${d.phase?`<p class="mut">${esc(d.phase)}${d.hidden?' · '+esc(d.hidden):''}</p>`:''}`
   :`<h2>${esc(d.title)}</h2>${d.direction?`<p class="mut">${esc(d.direction)}</p>`:''}${d.say?`<p class="say">« ${esc(d.say)} »</p>`:''}${d.kpi?`<span class="kpi"><b>${esc(d.kpi)}</b><span>${esc(d.kv)} · ${esc(d.kt)}</span></span>`:''}${d.q?`<p class="q">${esc(d.q)}</p>`:''}`;
  return `<article class="day${d.date===today?' today':''}" id="d-${esc(d.date)}-${esc(d.kind)}">
 <div class="date"><b>${dt.getDate()}</b><span>${esc(dt.toLocaleDateString('fr-FR',{weekday:'short',month:'short'}))}</span></div>
-<div><span class="kind k-${esc(d.kind)}">${d.kind==='etoiles'?'Étoiles':'Métier'}</span><span class="st">${ready?(d.pilot?'Pilote produit':'Vidéo prête'):'À produire'}</span>
+<div><span class="kind k-${esc(d.kind)}">${d.nouveau?'QCM':d.kind==='etoiles'?'Étoiles':'Métier'}</span><span class="st">${ready?(d.pilot?'Pilote produit':'Vidéo prête'):'À produire'}</span>
 ${body}
 ${ready?`<video controls playsinline preload="none" src="${esc(d.video)}"${d.cover?` poster="${esc(d.cover)}"`:''}></video>`:''}${ready?`<div class="dl"><button class="save" data-i="${i}" data-k="video">Télécharger la vidéo</button>${d.cover?`<button class="save alt" data-i="${i}" data-k="cover">Télécharger la couverture</button>`:''}<span class="dlmsg" role="status"></span></div>`:''}
 <div class="links">${d.link?`<a href="${esc(d.link)}">Page des 5 niveaux</a>`:''}${d.article?`<a href="${esc(d.article)}">Article KPI</a>`:''}</div>
