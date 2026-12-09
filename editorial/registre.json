@@ -16,5 +16,53 @@
     "slug": "meddic-metrics",
     "accroche": "« Ils vont gagner du temps. » Ce n'est pas un Metrics.",
     "dossier": "a-publier/2026-12-05-ce-nest-pas-un-metrics (branche claude/project-thread-ut7eie)"
+  },
+  {
+    "date": "2026-12-06",
+    "format": "carrousel",
+    "theme": "Pipeline commercial",
+    "sujet": "Calcul du chiffre d'affaires et prévision du pipeline",
+    "slug": "calcul-chiffre-d-affaires",
+    "accroche": "Ton pipeline dit 215 000 euros. Ta prévision en dit 91 500.",
+    "dossier": "a-publier/2026-12-06-ta-prevision-en-dit-91500 (branche claude/project-thread-ut7eie)"
+  },
+  {
+    "date": "2026-12-07",
+    "format": "carrousel",
+    "theme": "Argumentation et objections",
+    "sujet": "Traitement des objections prix en B2B",
+    "slug": "objections-prix-b2b",
+    "accroche": "10 % de remise. 25 % de marge en moins.",
+    "dossier": "a-publier/2026-12-07-dix-pour-cent-de-remise (branche claude/project-thread-ut7eie)"
+  },
+  {
+    "date": "2026-12-08",
+    "format": "carrousel",
+    "theme": "Qualification MEDDIC",
+    "sujet": "MEDDIC dans le processus de vente : un critère par étape du pipeline",
+    "slug": "meddic-processus-de-vente",
+    "accroche": "Ton deal est en négociation. Le client, lui, ne l'est pas.",
+    "dossier": "a-publier/2026-12-08-le-client-ne-lest-pas (branche claude/project-thread-ut7eie)"
+  },
+  {
+    "date": "2026-12-09",
+    "format": "carrousel",
+    "theme": "Découverte client",
+    "sujet": "Questions ouvertes en vente : les poser et savoir quand fermer",
+    "slug": "questions-ouvertes-decouverte-client",
+    "accroche": "Ta question commence ouverte. Elle finit par un oui.",
+    "dossier": "a-publier/2026-12-09-elle-finit-par-un-oui (branche claude/project-thread-ut7eie)"
+  },
+  {
+    "date": "2026-12-09",
+    "format": "réel",
+    "theme": "Découverte client",
+    "sujet": "Questions ouvertes en vente : les poser et savoir quand fermer",
+    "slug": "questions-ouvertes-decouverte-client",
+    "accroche": "Le planning ? Un fichier. Ça tourne, à peu près.",
+    "situation": "Le directeur d'usine minimise son problème de planning en découverte.",
+    "bonne_reponse": "Racontez-moi la dernière fois où il n'a pas suffi.",
+    "variante": "QCM (scène de l'article)",
+    "dossier": "a-publier/2026-12-09-reel-qcm-ca-tourne-a-peu-pres (branche claude/project-thread-rhijjt)"
   }
 ]
