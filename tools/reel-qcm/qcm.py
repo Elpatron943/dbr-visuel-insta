@@ -485,9 +485,9 @@ def board_state(sc, lt, n):
 
 # Mode « dynamic » (Tony, 9/12) : plans très courts. Chaque scène est découpée en plans
 # de SHOT secondes, coupe franche entre deux plans, cadrage qui change (plan large,
-# serré, intermédiaire), petit coup de zoom à l'entrée du plan et léger flash.
-SHOT = 1.1
-FRAMING = {"title": [1.0, 1.12, 1.06], "line": [1.0, 1.08, 1.04], "text": [1.0, 1.08, 1.04],
+# serré), zoom doux. Pas de flash (Tony, 9/12 : trop agressif).
+SHOT = 1.7
+FRAMING = {"title": [1.0, 1.06], "line": [1.0, 1.05, 1.025], "text": [1.0, 1.05],
            "why": [1.0, 1.1], "qcm": [1.0, 1.03], "cta": [1.0], "end": [1.0]}
 
 
@@ -502,11 +502,11 @@ def camera(img, sc, lt):
     slt = lt - i * ln
     levels = FRAMING.get(sc["type"], [1.0])
     z = levels[i % len(levels)]
-    z *= 1 + 0.012 * slt + 0.045 * (1 - ease(slt / 0.16))
+    z *= 1 + 0.008 * slt + 0.012 * (1 - ease(slt / 0.3))
     if sc["type"] == "qcm" and sc["appear"] <= lt < sc["appear"] + sc["timer"]:
         rem = sc["timer"] - (lt - sc["appear"])
         if rem <= 3:  # le cadre se resserre sur les dernières secondes
-            z *= 1 + 0.02 * (3 - rem)
+            z *= 1 + 0.008 * (3 - rem)
     if z > 1.001:
         cx = W / 2 + (0 if i % 3 == 0 else (24 if i % 2 else -24))
         cy = H * 0.47
@@ -514,8 +514,6 @@ def camera(img, sc, lt):
         x0 = min(max(cx - w / 2, 0), W - w)
         y0 = min(max(cy - h / 2, 0), H - h)
         img = img.resize((W, H), Image.BICUBIC, box=(x0, y0, x0 + w, y0 + h))
-    if slt < 0.07 and (i > 0 or sc.get("_start", 0) > 0):
-        img = Image.blend(img, Image.new("RGB", (W, H), GOLD2), 0.18)
     return img
 
 
@@ -533,7 +531,7 @@ def render_frame(spec, ctx, t, total):
         rem = sc["timer"] - (lt - sc["appear"])
         if rem <= 3:
             beat = rem - math.floor(rem)
-            img = Image.blend(img, ctx["tense"], 0.6 * beat ** 2)
+            img = Image.blend(img, ctx["tense"], (0.2 if spec.get("dynamic") else 0.6) * beat ** 2)
     dyn = spec.get("dynamic")
     if not dyn:
         chrome(img, ctx["logo"], spec, t, total)
@@ -712,7 +710,7 @@ def soundtrack(spec, total, clips):
             for i in range(ns):
                 tc = sc["_start"] + i * ln
                 if tc > 0:
-                    add(sfx, tc - 0.06, whoosh(rng), 0.22)
+                    add(sfx, tc - 0.06, whoosh(rng), 0.12)
     # baisse la musique sous les voix
     env = np.abs(vox)
     win = int(0.15 * SR)
