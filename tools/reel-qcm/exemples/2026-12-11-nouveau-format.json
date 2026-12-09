@@ -1,0 +1,116 @@
+{
+ "kicker": "LA QUESTION DU DEAL",
+ "stake": "45 000 €",
+ "seed": 11,
+ "music": false,
+ "dynamic": true,
+ "voices": {
+  "sarah": {
+   "name": "fr-FR-Soleil:MAI-Voice-2-Flash",
+   "rate": "+10%",
+   "tempo": 1.0
+  },
+  "client": {
+   "name": "fr-FR-HenriNeural",
+   "rate": "+4%",
+   "tempo": 1.08
+  }
+ },
+ "question": "Que doit répondre Sarah ?",
+ "answers": [
+  "« Pas du tout, je vous montre, c'est très simple. »",
+  "« Compliqué, ou différent de ce que vous faites aujourd'hui ? »",
+  "« La formation est offerte, sans frais. »",
+  "« Je vous envoie des tutoriels vidéo. »"
+ ],
+ "correct": 1,
+ "scenes": [
+  {
+   "type": "title",
+   "lines": [
+    "« Ça a l'air",
+    "compliqué »"
+   ],
+   "sub": "",
+   "duration": 1.0
+  },
+  {
+   "type": "line",
+   "offset": 0.1,
+   "tail": 0.25,
+   "speaker": {
+    "initial": "C",
+    "name": "La cliente",
+    "role": "Directrice des opérations",
+    "voice": "client",
+    "side": "buyer"
+   },
+   "text": "Votre outil a l'air compliqué."
+  },
+  {
+   "type": "qcm",
+   "appear": 1.4,
+   "step": 0.25,
+   "timer": 5,
+   "lock": 0.5,
+   "reveal": 0.8,
+   "locked": 1,
+   "prompt": "Ta réponse en commentaire"
+  },
+  {
+   "type": "line",
+   "board": true,
+   "top": 1050,
+   "offset": 0.15,
+   "tail": 0.3,
+   "speaker": {
+    "initial": "S",
+    "name": "Sarah",
+    "role": "",
+    "voice": "sarah",
+    "side": "seller"
+   },
+   "text": "Compliqué, ou différent de ce que vous faites aujourd'hui ?"
+  },
+  {
+   "type": "text",
+   "duration": 2.4,
+   "y": 600,
+   "items": [
+    {
+     "text": "« Compliqué » veut dire :",
+     "size": 64
+    },
+    {
+     "text": "« j'ai peur que personne ne l'utilise ».",
+     "size": 56,
+     "color": "gold",
+     "gap": 40
+    },
+    {
+     "text": "Fais parler la peur, pas l'écran.",
+     "size": 44,
+     "heavy": false,
+     "color": "grey"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "duration": 4.0,
+   "text": "Entraîne-toi sur ces situations",
+   "blocks": [
+    {
+     "title": "DBR Training",
+     "free": "GRATUIT",
+     "sub": "Sur iPhone et Android",
+     "badges": true
+    },
+    {
+     "title": "Tes propres deals",
+     "sub": "Teste-les sur daily-business-review.com"
+    }
+   ]
+  }
+ ]
+}

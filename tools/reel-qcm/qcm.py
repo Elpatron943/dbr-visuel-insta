@@ -483,6 +483,42 @@ def board_state(sc, lt, n):
     return st
 
 
+# Mode « dynamic » (Tony, 9/12) : plans très courts. Chaque scène est découpée en plans
+# de SHOT secondes, coupe franche entre deux plans, cadrage qui change (plan large,
+# serré, intermédiaire), petit coup de zoom à l'entrée du plan et léger flash.
+SHOT = 1.1
+FRAMING = {"title": [1.0, 1.12, 1.06], "line": [1.0, 1.08, 1.04], "text": [1.0, 1.08, 1.04],
+           "why": [1.0, 1.1], "qcm": [1.0, 1.03], "cta": [1.0], "end": [1.0]}
+
+
+def shots(sc):
+    n = max(1, int(round(sc["_dur"] / SHOT)))
+    return n, sc["_dur"] / n
+
+
+def camera(img, sc, lt):
+    n, ln = shots(sc)
+    i = min(n - 1, int(lt / ln))
+    slt = lt - i * ln
+    levels = FRAMING.get(sc["type"], [1.0])
+    z = levels[i % len(levels)]
+    z *= 1 + 0.012 * slt + 0.045 * (1 - ease(slt / 0.16))
+    if sc["type"] == "qcm" and sc["appear"] <= lt < sc["appear"] + sc["timer"]:
+        rem = sc["timer"] - (lt - sc["appear"])
+        if rem <= 3:  # le cadre se resserre sur les dernières secondes
+            z *= 1 + 0.02 * (3 - rem)
+    if z > 1.001:
+        cx = W / 2 + (0 if i % 3 == 0 else (24 if i % 2 else -24))
+        cy = H * 0.47
+        w, h = W / z, H / z
+        x0 = min(max(cx - w / 2, 0), W - w)
+        y0 = min(max(cy - h / 2, 0), H - h)
+        img = img.resize((W, H), Image.BICUBIC, box=(x0, y0, x0 + w, y0 + h))
+    if slt < 0.07 and (i > 0 or sc.get("_start", 0) > 0):
+        img = Image.blend(img, Image.new("RGB", (W, H), GOLD2), 0.18)
+    return img
+
+
 def render_frame(spec, ctx, t, total):
     scenes = spec["scenes"]
     k = max(i for i, s in enumerate(scenes) if s["_start"] <= t + 1e-9)
@@ -498,7 +534,9 @@ def render_frame(spec, ctx, t, total):
         if rem <= 3:
             beat = rem - math.floor(rem)
             img = Image.blend(img, ctx["tense"], 0.6 * beat ** 2)
-    chrome(img, ctx["logo"], spec, t, total)
+    dyn = spec.get("dynamic")
+    if not dyn:
+        chrome(img, ctx["logo"], spec, t, total)
     n = len(spec["answers"])
     if sc["type"] == "title":
         scene_title(img, sc, lt, dur)
@@ -529,6 +567,10 @@ def render_frame(spec, ctx, t, total):
             letter = "ABCD"[sc["locked"]]
             msg = "Réponse " + letter + ", verrouillée." if "reveal" not in st else "Bonne réponse : " + "ABCD"[spec["correct"]]
             ctext(d, 1450, msg, font(56), GOLD)
+    if dyn:
+        img = camera(img, sc, lt)
+        chrome(img, ctx["logo"], spec, t, total)
+        return img
     # fondu entre scènes
     if dur - lt < 0.25 and k < len(scenes) - 1 and not sc.get("cut"):
         img = Image.blend(img, ctx["calm"], ease((0.25 - (dur - lt)) / 0.25))
@@ -584,6 +626,14 @@ def riser(dur, rng):
     n = np.convolve(n, np.ones(8) / 8, mode="same")
     sweep = np.sin(2 * np.pi * np.cumsum(200 + 900 * (s / dur) ** 2) / SR)
     return (0.6 * n + 0.4 * sweep) * (s / dur) ** 2
+
+
+def whoosh(rng, dur=0.22):
+    m = int(dur * SR)
+    x = rng.standard_normal(m)
+    x = np.convolve(x, np.ones(9) / 9, mode="same")
+    env = np.sin(np.linspace(0, np.pi, m)) ** 2
+    return x * env * 0.5
 
 
 def soundtrack(spec, total, clips):
@@ -656,6 +706,13 @@ def soundtrack(spec, total, clips):
             add(mus, s0, chord([50, 57, 62, 65, 69], 3.5, 0.9), 0.4)
     if not spec.get("music", True):
         mus[:] = 0  # règle de Tony : pas de musique synthétisée
+    if spec.get("dynamic"):  # souffle bref sur chaque coupe
+        for sc in scenes:
+            ns, ln = shots(sc)
+            for i in range(ns):
+                tc = sc["_start"] + i * ln
+                if tc > 0:
+                    add(sfx, tc - 0.06, whoosh(rng), 0.22)
     # baisse la musique sous les voix
     env = np.abs(vox)
     win = int(0.15 * SR)

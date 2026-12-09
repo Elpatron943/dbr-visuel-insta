@@ -1,0 +1,116 @@
+{
+ "kicker": "LE SIGNAL À NE PAS RATER",
+ "stake": "90 000 €",
+ "seed": 12,
+ "music": false,
+ "dynamic": true,
+ "voices": {
+  "sarah": {
+   "name": "fr-FR-Soleil:MAI-Voice-2-Flash",
+   "rate": "+10%",
+   "tempo": 1.0
+  },
+  "client": {
+   "name": "fr-FR-HenriNeural",
+   "rate": "+4%",
+   "tempo": 1.08
+  }
+ },
+ "question": "Que doit répondre Sarah ?",
+ "answers": [
+  "« Parfait, j'attends leur appel. »",
+  "« Je prépare une remise pour les achats. »",
+  "« Que vont-ils comparer, et qui tranche si le prix ne suffit pas ? »",
+  "« Je préfère continuer avec vous. »"
+ ],
+ "correct": 2,
+ "scenes": [
+  {
+   "type": "title",
+   "lines": [
+    "Le signal",
+    "à ne pas rater"
+   ],
+   "sub": "",
+   "duration": 1.0
+  },
+  {
+   "type": "line",
+   "offset": 0.1,
+   "tail": 0.25,
+   "speaker": {
+    "initial": "C",
+    "name": "Le champion",
+    "role": "Directeur des opérations",
+    "voice": "client",
+    "side": "buyer"
+   },
+   "text": "Bonne nouvelle : les achats reprennent le dossier."
+  },
+  {
+   "type": "qcm",
+   "appear": 1.4,
+   "step": 0.25,
+   "timer": 5,
+   "lock": 0.5,
+   "reveal": 0.8,
+   "locked": 2,
+   "prompt": "Ta réponse en commentaire"
+  },
+  {
+   "type": "line",
+   "board": true,
+   "top": 1050,
+   "offset": 0.15,
+   "tail": 0.3,
+   "speaker": {
+    "initial": "S",
+    "name": "Sarah",
+    "role": "",
+    "voice": "sarah",
+    "side": "seller"
+   },
+   "text": "Que vont-ils comparer, et qui tranche si le prix ne suffit pas ?"
+  },
+  {
+   "type": "text",
+   "duration": 2.4,
+   "y": 600,
+   "items": [
+    {
+     "text": "Les achats arrivent ?",
+     "size": 64
+    },
+    {
+     "text": "Le prix devient le seul critère.",
+     "size": 56,
+     "color": "gold",
+     "gap": 40
+    },
+    {
+     "text": "Sauf si tu sais qui tranche.",
+     "size": 44,
+     "heavy": false,
+     "color": "grey"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "duration": 4.0,
+   "text": "Entraîne-toi sur ces situations",
+   "blocks": [
+    {
+     "title": "DBR Training",
+     "free": "GRATUIT",
+     "sub": "Sur iPhone et Android",
+     "badges": true
+    },
+    {
+     "title": "Tes propres deals",
+     "sub": "Teste-les sur daily-business-review.com"
+    }
+   ]
+  }
+ ]
+}
