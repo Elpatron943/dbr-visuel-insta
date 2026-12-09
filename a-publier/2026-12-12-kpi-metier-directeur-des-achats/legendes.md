@@ -1,36 +1,31 @@
-# Un KPI, un métier : Directeur des achats (épisode 3)
+# Nouveau format (9 déc. 2026) : Ton champion dit « Les achats reprennent le dossier ». Le deal est en danger.
 
-Article : https://daily-business-review.com/blog/kpi-directeur-des-achats
+Réel QCM au nouveau format (phrase du client en ouverture, plans courts, sans musique), à la place de l'ancien réel prévu ce jour-là. Lien : https://daily-business-review.com/blog/kpi-directeur-des-achats
 
 ## Instagram
-Tu veux signer avec un directeur des achats ? Il se fout de ta solution. Voici ce qui l'intéresse.
-
-Son KPI du moment : Économies au résultat, à 1,3 M€ (objectif 2,2 m€). La question à lui poser en rendez-vous : « Quelle économie votre DAF reconnaît-il au résultat : une baisse de prix ou une baisse du coût complet ? »
-
-Si ta solution ne touche aucun de ses KPI, il n'aura aucune sensibilité. Ses 6 KPI et ses priorités 2027 : daily-business-review.com, lien en bio.
-
-Valeurs d'exemple fictives.
-
-#vente #venteb2b #KPI #prospection #commercial #sales #businessdeveloper
+Ton champion dit « Les achats reprennent le dossier ». Le deal est en danger.
+A, B, C ou D : ta réponse en commentaire.
+Quand les achats arrivent, le prix devient le seul critère. Sauf si tu sais déjà qui tranche.
+Ce qui intéresse vraiment un directeur des achats : daily-business-review.com/blog/kpi-directeur-des-achats, lien en bio.
+DBR Training, gratuit sur iPhone et Android.
+#vente #venteb2b #achats #negociation #commercial #sales
 
 ## TikTok
-Tu veux signer avec un directeur des achats ? Il se fout de ta solution. Voici ce qui l'intéresse. Ses 6 KPI : lien en bio.
-#vente #venteb2b #KPI #commercial #sales
+Ton champion dit « Les achats reprennent le dossier ». Le deal est en danger.
+A, B, C ou D en commentaire. Ce qui intéresse vraiment un directeur des achats : lien en bio.
+#vente #venteb2b #achats #negociation #commercial #sales
 
 ## LinkedIn
-Tu veux signer avec un directeur des achats ? Il se fout de ta solution.
-Voici ce qui l'intéresse vraiment.
-
-Son KPI du moment : Économies au résultat, à 1,3 M€ (objectif 2,2 m€, exemple fictif).
-La question à lui poser : « Quelle économie votre DAF reconnaît-il au résultat : une baisse de prix ou une baisse du coût complet ? »
-
-Si ta solution ne touche aucun de ses KPI, il n'aura aucune sensibilité. Ses 6 KPI et ses priorités 2027 :
-https://daily-business-review.com/blog/kpi-directeur-des-achats
+« Bonne nouvelle : les achats reprennent le dossier. »
+Que répondez-vous ? A, B, C ou D en commentaire.
+Quand les achats reprennent un dossier, le prix devient le seul critère. Sauf si vous savez déjà qui tranche.
+Ce qui intéresse vraiment un directeur des achats : https://daily-business-review.com/blog/kpi-directeur-des-achats
 
 ## X
-Tu veux signer avec un directeur des achats ? Il se fout de ta solution. Lui, il regarde son économies au résultat. Ses 6 KPI : https://daily-business-review.com/blog/kpi-directeur-des-achats
+« Bonne nouvelle : les achats reprennent le dossier. » Que répondez-vous ? A, B, C ou D.
+Quand les achats reprennent un dossier, le prix devient le seul critère. Sauf si vous savez déjà qui tranche.
+https://daily-business-review.com/blog/kpi-directeur-des-achats
 
 ## YouTube Shorts
-Titre : Tu veux signer avec un directeur des achats ? Voici ce qui l'intéresse #shorts
-Description : Son KPI du moment et la question à lui poser en rendez-vous. Ses 6 KPI et ses priorités 2027 : https://daily-business-review.com/blog/kpi-directeur-des-achats
-#shorts #vente #KPI #commercial
+Titre : Ton champion dit « Les achats reprennent le dossier ». Le deal est en danger. #shorts
+Description : A, B, C ou D ? Quand les achats arrivent, le prix devient le seul critère. Sauf si tu sais déjà qui tranche. Ce qui intéresse vraiment un directeur des achats : daily-business-review.com/blog/kpi-directeur-des-achats. DBR Training, gratuit sur iPhone et Android.

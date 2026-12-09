@@ -1,36 +1,31 @@
-# Un KPI, un métier : Directeur administratif et financier (DAF) (épisode 2)
+# Nouveau format (9 déc. 2026) : Le DAF dit « Votre solution, ça nous rapporte combien ? ». Tu réponds quoi ?
 
-Article : https://daily-business-review.com/blog/kpi-daf
+Réel QCM au nouveau format (phrase du client en ouverture, plans courts, sans musique), à la place de l'ancien réel prévu ce jour-là. Lien : https://daily-business-review.com/blog/kpi-daf
 
 ## Instagram
-Tu veux signer avec un DAF ? Il se fout de ta solution. Voici ce qui l'intéresse.
-
-Son KPI du moment : Trésorerie disponible, à 3,2 M€ (objectif 3,0 m€). La question à lui poser en rendez-vous : « Comparé à quoi ? Combien de trésorerie dort aujourd'hui dans vos créances en retard ? »
-
-Si ta solution ne touche aucun de ses KPI, il n'aura aucune sensibilité. Ses 8 KPI et ses priorités 2027 : daily-business-review.com, lien en bio.
-
-Valeurs d'exemple fictives.
-
-#vente #venteb2b #KPI #prospection #commercial #sales #businessdeveloper
+Le DAF dit « Votre solution, ça nous rapporte combien ? ». Tu réponds quoi ?
+A, B, C ou D : ta réponse en commentaire.
+Le DAF ne croit pas ton chiffre. Il croit le sien : fais-le chiffrer son problème.
+Ses 8 KPI : daily-business-review.com/blog/kpi-daf, lien en bio.
+DBR Training, gratuit sur iPhone et Android.
+#vente #venteb2b #daf #negociation #commercial #sales
 
 ## TikTok
-Tu veux signer avec un DAF ? Il se fout de ta solution. Voici ce qui l'intéresse. Ses 8 KPI : lien en bio.
-#vente #venteb2b #KPI #commercial #sales
+Le DAF dit « Votre solution, ça nous rapporte combien ? ». Tu réponds quoi ?
+A, B, C ou D en commentaire. Ses 8 KPI : lien en bio.
+#vente #venteb2b #daf #negociation #commercial #sales
 
 ## LinkedIn
-Tu veux signer avec un DAF ? Il se fout de ta solution.
-Voici ce qui l'intéresse vraiment.
-
-Son KPI du moment : Trésorerie disponible, à 3,2 M€ (objectif 3,0 m€, exemple fictif).
-La question à lui poser : « Comparé à quoi ? Combien de trésorerie dort aujourd'hui dans vos créances en retard ? »
-
-Si ta solution ne touche aucun de ses KPI, il n'aura aucune sensibilité. Ses 8 KPI et ses priorités 2027 :
-https://daily-business-review.com/blog/kpi-daf
+« Votre solution, ça nous rapporte combien ? »
+Que répondez-vous ? A, B, C ou D en commentaire.
+Un DAF ne croit pas votre chiffre de retour sur investissement. Il croit le sien : faites-lui chiffrer le coût de son problème.
+Ses 8 KPI : https://daily-business-review.com/blog/kpi-daf
 
 ## X
-Tu veux signer avec un DAF ? Il se fout de ta solution. Lui, il regarde son trésorerie disponible. Ses 8 KPI : https://daily-business-review.com/blog/kpi-daf
+« Votre solution, ça nous rapporte combien ? » Que répondez-vous ? A, B, C ou D.
+Un DAF ne croit pas votre chiffre de retour sur investissement. Il croit le sien : faites-lui chiffrer le coût de son problème.
+https://daily-business-review.com/blog/kpi-daf
 
 ## YouTube Shorts
-Titre : Tu veux signer avec un DAF ? Voici ce qui l'intéresse #shorts
-Description : Son KPI du moment et la question à lui poser en rendez-vous. Ses 8 KPI et ses priorités 2027 : https://daily-business-review.com/blog/kpi-daf
-#shorts #vente #KPI #commercial
+Titre : Le DAF dit « Votre solution, ça nous rapporte combien ? ». Tu réponds quoi ? #shorts
+Description : A, B, C ou D ? Le DAF ne croit pas ton chiffre. Il croit le sien : fais-le chiffrer son problème. Ses 8 KPI : daily-business-review.com/blog/kpi-daf. DBR Training, gratuit sur iPhone et Android.
