@@ -1,0 +1,33 @@
+{
+ "format": "portrait",
+ "kicker": "MANAGEMENT · PILOTAGE COMMERCIAL",
+ "slides": [
+  {"layout": "cover", "title": "Le chiffre d'affaires arrive *trop tard* pour piloter.", "subtitle": "Piloter une équipe commerciale : 5 étapes, 3 rituels et les bons indicateurs à chaque niveau."},
+  {"layout": "list", "title": "La méthode en cinq *étapes*", "items": [
+    {"title": "L'objectif", "text": "Le fixer, puis le découper par trimestre, par équipe, par commercial."},
+    {"title": "Les indicateurs", "text": "5 à 7 par niveau, pas un de plus."},
+    {"title": "Les étapes de vente", "text": "Chacune définie par un fait vérifiable, pas par une impression."},
+    {"title": "Les rituels", "text": "Dans l'agenda : même jour, même heure, même durée."},
+    {"title": "Les écarts", "text": "Chaque écart devient une action, avec un nom et une date."}
+  ]},
+  {"layout": "table", "title": "Trois rituels, trois *décisions*", "head": ["Rituel", "Durée", "Ce qui en sort"], "rows": [
+    ["Revue de pipeline, chaque semaine", "30 à 45 min par commercial", "Une décision par deal"],
+    ["Point d'équipe, chaque mois", "1 h", "2 ou 3 priorités"],
+    ["Bilan, chaque trimestre", "Une demi-journée", "L'objectif suivant"]
+  ], "highlight": 0},
+  {"layout": "list", "title": "Le bon indicateur au bon *niveau*", "items": [
+    {"title": "Commercial", "text": "Deals sans prochaine étape, dates de signature dépassées, nouvelles opportunités."},
+    {"title": "Manager", "text": "Couverture du pipeline, conversion par étape, deals avancés mais peu qualifiés."},
+    {"title": "Direction", "text": "Signé face à l'objectif, prévision et écart avec le réel."}
+  ]},
+  {"layout": "stat", "value": "2,2", "title": "de couverture en semaine 5 : ça a l'air *confortable*", "subtitle": "Exemple fictif de l'article : 6 commerciaux, 900 000 euros par trimestre, 240 000 signés, 1 450 000 en pipeline pour 660 000 restants."},
+  {"layout": "quote", "kicker": "SAUF QUE", "title": "9 deals sur 41 n'ont *aucune* prochaine étape. 310 000 euros dorment.", "subtitle": "Si un tiers du pipeline signe, le trimestre finit à 180 000 euros de l'objectif. La revue de la semaine 6 commence par ces 9 deals. Même exemple fictif."},
+  {"layout": "list", "title": "Quatre erreurs qui *ruinent* le pilotage", "items": [
+    {"title": "Ne suivre que le chiffre", "text": "Il dit ce qui s'est passé, pas ce qui va se passer."},
+    {"title": "La revue en interrogatoire", "text": "Le commercial défend ses deals au lieu de décider."},
+    {"title": "Des décisions sans suivi", "text": "Aucune date, aucun nom : rien ne bouge."},
+    {"title": "Garder les deals morts", "text": "Ils gonflent la couverture et faussent la prévision."}
+  ]},
+  {"layout": "cta", "title": "Une revue, une décision par *deal*.", "subtitle": "L'article complet : daily-business-review.com/blog/pilotage-commercial-indicateurs", "button": "Essayer DBR Sales"}
+ ]
+}
