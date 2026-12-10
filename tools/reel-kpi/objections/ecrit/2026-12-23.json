@@ -1,0 +1,20 @@
+{
+ "punch": "Tu critiques Excel ? Perdu.",
+ "punch_say": "Si tu critiques son fichier Excel, tu perds le rendez-vous.",
+ "why1": "Tu respectes son fichier, sans rien creuser.",
+ "why2": "Tu fais sortir ce que ses fichiers lui coûtent.",
+ "short": [
+  "Bonne base. Comment procédez-vous ?",
+  "Où ces fichiers vous font perdre du temps ?"
+ ],
+ "structure": "erreur coûteuse",
+ "score": 21,
+ "variantes_ecartees": [
+  "Ton vrai concurrent ? L'habitude. (vérité cachée, 20, même structure que le 21/12)",
+  "Excel ? Tant mieux. (contre-intuitif, 19)",
+  "Excel gratuit ? Pas pour lui. (conséquence, 18)",
+  "Excel, combien d'heures par semaine ? (question, 17)"
+ ],
+ "plus2": "Il nomme lui-même ce qui le freine.",
+ "manque2": "Le coût de ces heures reste invisible."
+}
