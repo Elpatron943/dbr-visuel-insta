@@ -1,33 +1,48 @@
 {
- "at": "2026-12-09T18:59:15.763Z",
+ "at": "2026-12-10T20:55:24.105Z",
  "account": {
   "username": "aryanadbr",
-  "followers": 548,
-  "following": 1066,
-  "media_count": 35
+  "followers": 549,
+  "following": 1068,
+  "media_count": 36
  },
  "last_7_days": {
-  "reach": 267,
-  "views": 644,
-  "accounts_engaged": 4,
-  "total_interactions": 10,
+  "reach": 250,
+  "views": 491,
+  "accounts_engaged": 5,
+  "total_interactions": 12,
   "follows_and_unfollows": null
  },
  "media": [
+  {
+   "permalink": "https://www.instagram.com/reel/Dgwn5YAIA2j/",
+   "type": "REELS",
+   "at": "2026-12-10T07:31:51+0000",
+   "first_line": "Ton commercial dit : « Vendre ? Je passe mes journées à remplir des tableaux. » Tu réponds quoi ?",
+   "likes": 0,
+   "comments": 0,
+   "reach": 5,
+   "views": 5,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 4922,
+   "ig_reels_video_view_total_time": 29537
+  },
   {
    "permalink": "https://www.instagram.com/reel/DguZKFbM5ZR/",
    "type": "REELS",
    "at": "2026-12-09T10:45:29+0000",
    "first_line": "Tu réponds encore « Tant mieux. Comment cela se passe-t-il concrètement aujourd'hui ? » quand ton client te dit « On n'a",
-   "likes": 0,
+   "likes": 1,
    "comments": 0,
-   "reach": 16,
-   "views": 19,
+   "reach": 19,
+   "views": 22,
    "saved": 0,
    "shares": 0,
-   "total_interactions": 0,
-   "ig_reels_avg_watch_time": 7305,
-   "ig_reels_video_view_total_time": 116894
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 6886,
+   "ig_reels_video_view_total_time": 130844
   },
   {
    "permalink": "https://www.instagram.com/reel/Dgr4P8CMb7U/",
@@ -64,15 +79,15 @@
    "type": "REELS",
    "at": "2026-12-07T08:25:45+0000",
    "first_line": "Appel à froid. Le prospect : « Envoyez-moi une plaquette par mail, je regarderai. » Tu as 7 secondes.",
-   "likes": 0,
+   "likes": 1,
    "comments": 1,
-   "reach": 34,
-   "views": 36,
+   "reach": 35,
+   "views": 37,
    "saved": 0,
    "shares": 0,
-   "total_interactions": 1,
-   "ig_reels_avg_watch_time": 1278,
-   "ig_reels_video_view_total_time": 43469
+   "total_interactions": 2,
+   "ig_reels_avg_watch_time": 1292,
+   "ig_reels_video_view_total_time": 45249
   },
   {
    "permalink": "https://www.instagram.com/reel/DgnScaosqdJ/",
@@ -86,8 +101,8 @@
    "saved": 0,
    "shares": 0,
    "total_interactions": 2,
-   "ig_reels_avg_watch_time": 2529,
-   "ig_reels_video_view_total_time": 40467
+   "ig_reels_avg_watch_time": 2442,
+   "ig_reels_video_view_total_time": 41521
   },
   {
    "permalink": "https://www.instagram.com/reel/Dgme_U9MA2c/",
@@ -272,7 +287,7 @@
    "first_line": "Le projet est prioritaire.",
    "likes": 3,
    "comments": 0,
-   "reach": 79,
+   "reach": 80,
    "views": 94,
    "saved": 0,
    "shares": 0,
@@ -287,13 +302,13 @@
    "first_line": "On fait déjà ça avec Excel.",
    "likes": 1,
    "comments": 0,
-   "reach": 42,
-   "views": 52,
+   "reach": 43,
+   "views": 53,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 6650,
-   "ig_reels_video_view_total_time": 312587
+   "ig_reels_avg_watch_time": 6700,
+   "ig_reels_video_view_total_time": 321645
   },
   {
    "permalink": "https://www.instagram.com/reel/DfohwG5usnO/",
@@ -367,19 +382,6 @@
    "total_interactions": 2,
    "ig_reels_avg_watch_time": 5012,
    "ig_reels_video_view_total_time": 576464
-  },
-  {
-   "permalink": "https://www.instagram.com/p/DfVCnc1iWlz/",
-   "type": "FEED",
-   "at": "2026-11-04T17:54:57+0000",
-   "first_line": "Ce que dit ton client n'arrive jamais intact au forecast.",
-   "likes": 3,
-   "comments": 1,
-   "reach": 40,
-   "views": 76,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 4
   }
  ],
  "errors": []
