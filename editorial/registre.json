@@ -64,5 +64,25 @@
     "bonne_reponse": "Racontez-moi la dernière fois où il n'a pas suffi.",
     "variante": "QCM (scène de l'article)",
     "dossier": "a-publier/2026-12-09-reel-qcm-ca-tourne-a-peu-pres (branche claude/project-thread-rhijjt)"
+  },
+  {
+    "date": "2026-12-10",
+    "format": "carrousel",
+    "theme": "Management commercial",
+    "sujet": "Pilotage commercial : 5 étapes, 3 rituels et les indicateurs par niveau",
+    "slug": "pilotage-commercial-indicateurs",
+    "accroche": "Le chiffre d'affaires arrive trop tard pour piloter.",
+    "dossier": "a-publier/2026-12-10-arrive-trop-tard-pour-piloter (branche claude/project-thread-ut7eie)"
+  },
+  {
+    "date": "2026-12-10",
+    "format": "réel",
+    "sujet": "Pilotage commercial : 5 étapes, 3 rituels et les indicateurs par niveau",
+    "slug": "pilotage-commercial-indicateurs",
+    "accroche": "Ton équipe ne vend presque pas.",
+    "situation": "Le commercial à sa manager : « Vendre ? Je passe mes journées à remplir des tableaux. » Quelle part de la semaine passe-t-on à vendre ?",
+    "bonne_reponse": "40 % (Salesforce, State of Sales)",
+    "variante": "Devinez le chiffre (chiffre d'autorité de la semaine)",
+    "dossier": "a-publier/2026-12-10-reel-qcm-quarante-pour-cent-a-vendre (branche claude/project-thread-rhijjt)"
   }
 ]

@@ -1,0 +1,118 @@
+{
+ "kicker": "DEVINEZ LE CHIFFRE",
+ "stake": "",
+ "seed": 1210,
+ "music": false,
+ "voices": {
+  "sarah": {
+   "name": "fr-FR-Soleil:MAI-Voice-2-Flash",
+   "rate": "+10%",
+   "tempo": 1.0
+  },
+  "client": {
+   "name": "fr-FR-HenriNeural",
+   "rate": "+4%",
+   "tempo": 1.08
+  }
+ },
+ "question": "Combien de temps à vendre, par semaine ?",
+ "answers": [
+  "25 %",
+  "40 %",
+  "55 %",
+  "70 %"
+ ],
+ "correct": 1,
+ "scenes": [
+  {
+   "type": "title",
+   "lines": [
+    "Ton équipe ne",
+    "vend presque pas."
+   ],
+   "sub": "",
+   "duration": 1.0,
+   "size": 100,
+   "say": "Ton équipe ne vend presque pas."
+  },
+  {
+   "type": "line",
+   "offset": 0.1,
+   "tail": 0.25,
+   "speaker": {
+    "initial": "T",
+    "name": "Thomas",
+    "role": "Commercial de l'équipe",
+    "voice": "client",
+    "side": "buyer"
+   },
+   "text": "Vendre ? Je passe mes journées à remplir des tableaux."
+  },
+  {
+   "type": "qcm",
+   "appear": 1.4,
+   "step": 0.25,
+   "timer": 5,
+   "lock": 0.5,
+   "reveal": 0.8,
+   "locked": 3,
+   "prompt": "Ta réponse en commentaire"
+  },
+  {
+   "type": "line",
+   "board": true,
+   "top": 1050,
+   "offset": 0.15,
+   "tail": 0.3,
+   "speaker": {
+    "initial": "S",
+    "name": "Sarah",
+    "role": "Sa manager",
+    "voice": "sarah",
+    "side": "seller"
+   },
+   "text": "Quarante pour cent, selon une étude de Salesforce."
+  },
+  {
+   "type": "text",
+   "duration": 2.4,
+   "y": 600,
+   "items": [
+    {
+     "text": "40 % de la semaine à vendre.",
+     "size": 64
+    },
+    {
+     "text": "Ne leur fais pas remplir plus.",
+     "size": 56,
+     "color": "gold",
+     "gap": 40
+    },
+    {
+     "text": "Source : Salesforce, State of Sales",
+     "size": 40,
+     "heavy": false,
+     "color": "grey"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "duration": 4.0,
+   "text": "Entraîne-toi sur ces situations",
+   "blocks": [
+    {
+     "title": "DBR Training",
+     "free": "GRATUIT",
+     "sub": "Sur iPhone et Android",
+     "badges": true
+    },
+    {
+     "title": "Tes propres deals",
+     "sub": "Teste-les sur daily-business-review.com"
+    }
+   ]
+  }
+ ],
+ "characters": true
+}
