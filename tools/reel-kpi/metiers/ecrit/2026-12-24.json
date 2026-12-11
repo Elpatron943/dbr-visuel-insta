@@ -1,0 +1,15 @@
+{
+ "metier": "directeur des opérations",
+ "metier_say": "un directeur des opérations",
+ "kpi_say": "Son coût de revient unitaire : quarante-huit euros soixante, pour un objectif de quarante-cinq.",
+ "question": "« Votre coût unitaire a-t-il bougé en un an, et qu'est-ce qui l'a fait monter ? »",
+ "question_say": "La question à lui poser : votre coût unitaire a bougé en un an ? Qu'est-ce qui l'a fait monter ?",
+ "reveal": [
+  "Taux de service",
+  "Coût de la non-qualité"
+ ],
+ "reveal_say": [
+  "Ses livraisons complètes et à l'heure.",
+  "Ce que lui coûtent les défauts."
+ ]
+}
