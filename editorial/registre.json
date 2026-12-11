@@ -84,5 +84,17 @@
     "bonne_reponse": "40 % (Salesforce, State of Sales)",
     "variante": "Devinez le chiffre (chiffre d'autorité de la semaine)",
     "dossier": "a-publier/2026-12-10-reel-qcm-quarante-pour-cent-a-vendre (branche claude/project-thread-rhijjt)"
+  },
+  {
+    "date": "2026-12-11",
+    "format": "réel",
+    "theme": "Tableau de bord et KPI",
+    "sujet": "Taux de transformation commercial : la formule, le calcul par étape et un exemple B2B",
+    "slug": "taux-de-transformation-indicateur",
+    "accroche": "Ta proposition meurt en interne.",
+    "situation": "Le directeur industriel : « Votre proposition est intéressante. Je dois la présenter en interne. »",
+    "bonne_reponse": "Qui signe, et peut-on la lui présenter ensemble ?",
+    "variante": "QCM (scène de l'article)",
+    "dossier": "a-publier/2026-12-11-reel-qcm-je-dois-la-presenter-en-interne (branche claude/project-thread-rhijjt)"
   }
 ]

@@ -1,0 +1,118 @@
+{
+ "kicker": "LA QUESTION DU DEAL",
+ "stake": "52 000 €",
+ "seed": 1211,
+ "music": false,
+ "voices": {
+  "sarah": {
+   "name": "fr-FR-Soleil:MAI-Voice-2-Flash",
+   "rate": "+10%",
+   "tempo": 1.0
+  },
+  "client": {
+   "name": "fr-FR-HenriNeural",
+   "rate": "+4%",
+   "tempo": 1.08
+  }
+ },
+ "question": "Que doit répondre Sarah ?",
+ "answers": [
+  "« Pas de souci, je vous fais un geste sur le prix. »",
+  "« Très bien, je vous relance dans quinze jours. »",
+  "« Elle est complète, vous pouvez signer dès demain. »",
+  "« Qui signe, et peut-on la lui présenter ensemble ? »"
+ ],
+ "correct": 3,
+ "scenes": [
+  {
+   "type": "title",
+   "lines": [
+    "Ta proposition",
+    "meurt en interne."
+   ],
+   "sub": "",
+   "duration": 1.0,
+   "size": 100,
+   "say": "Ta proposition meurt en interne."
+  },
+  {
+   "type": "line",
+   "offset": 0.1,
+   "tail": 0.25,
+   "speaker": {
+    "initial": "C",
+    "name": "Le client",
+    "role": "Directeur industriel",
+    "voice": "client",
+    "side": "buyer"
+   },
+   "text": "Votre proposition est intéressante. Je dois la présenter en interne."
+  },
+  {
+   "type": "qcm",
+   "appear": 1.4,
+   "step": 0.25,
+   "timer": 5,
+   "lock": 0.5,
+   "reveal": 0.8,
+   "locked": 0,
+   "prompt": "Ta réponse en commentaire"
+  },
+  {
+   "type": "line",
+   "board": true,
+   "top": 1050,
+   "offset": 0.15,
+   "tail": 0.3,
+   "speaker": {
+    "initial": "S",
+    "name": "Sarah",
+    "role": "",
+    "voice": "sarah",
+    "side": "seller"
+   },
+   "text": "Qui signe, et peut-on la lui présenter ensemble ?"
+  },
+  {
+   "type": "text",
+   "duration": 2.4,
+   "y": 600,
+   "items": [
+    {
+     "text": "« Je la présente en interne »",
+     "size": 60
+    },
+    {
+     "text": "veut dire : sans toi.",
+     "size": 52,
+     "color": "gold",
+     "gap": 40
+    },
+    {
+     "text": "Va voir celui qui signe avant.",
+     "size": 44,
+     "heavy": false,
+     "color": "grey"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "duration": 4.0,
+   "text": "Entraîne-toi sur ces situations",
+   "blocks": [
+    {
+     "title": "DBR Training",
+     "free": "GRATUIT",
+     "sub": "Sur iPhone et Android",
+     "badges": true
+    },
+    {
+     "title": "Tes propres deals",
+     "sub": "Teste-les sur daily-business-review.com"
+    }
+   ]
+  }
+ ],
+ "characters": true
+}
