@@ -1,0 +1,91 @@
+{
+  "slug": "kpi-directeur-des-operations",
+  "kicker": "UN KPI, UN MÉTIER",
+  "episode": "Métier 9/72",
+  "voice": "fr-FR-Soleil:MAI-Voice-2-Flash",
+  "rate": "+12%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Tu veux signer avec un directeur des opérations ?",
+      "card": "Ta solution",
+      "punch": "Il s'en fout.",
+      "next": "Voici ce qui l'intéresse",
+      "say": [
+        "Tu veux signer avec un directeur des opérations ?",
+        "Il se fout de ta solution.",
+        "Voici ce qui l'intéresse."
+      ]
+    },
+    {
+      "type": "kpi",
+      "name": "Coût de revient unitaire",
+      "what": "Coût complet d'une unité",
+      "value": 48.6,
+      "decimals": 1,
+      "unit": "€ par unité",
+      "target": "Objectif 45 €",
+      "alert": "Alerte au-delà de 50 €",
+      "fill": 0.93,
+      "status": "À surveiller",
+      "say": "Son coût de revient unitaire : quarante-huit euros soixante, pour un objectif de quarante-cinq."
+    },
+    {
+      "type": "ask",
+      "title": "La question à lui poser",
+      "question": "« Votre coût unitaire a-t-il bougé en un an, et qu'est-ce qui l'a fait monter ? »",
+      "say": "La question à lui poser : votre coût unitaire a bougé en un an ? Qu'est-ce qui l'a fait monter ?"
+    },
+    {
+      "type": "grid",
+      "title": "Ses 6 KPI",
+      "tiles": [
+        [
+          "Coût de revient unitaire",
+          "48,6 € par unité",
+          1
+        ],
+        [
+          "Taux de service",
+          "91 %",
+          2
+        ],
+        [
+          "Coût de la non-qualité",
+          "2,6 % du CA",
+          3
+        ],
+        [
+          "Marge opérationnelle",
+          "7,2 % du CA",
+          0
+        ],
+        [
+          "Productivité",
+          "214 k€ par ETP",
+          0
+        ],
+        [
+          "Délai de bout en bout",
+          "12 jours",
+          0
+        ]
+      ],
+      "hidden": "Les 3 autres sont sous le lien",
+      "say": [
+        "Il en suit cinq autres.",
+        "Ses livraisons complètes et à l'heure.",
+        "Ce que lui coûtent les défauts."
+      ]
+    },
+    {
+      "type": "end",
+      "warn": "Ta solution ne touche aucun de ses KPI ?",
+      "warn2": "Aucune sensibilité.",
+      "line": "Ses priorités 2027 et ses KPI",
+      "site": "daily-business-review.com",
+      "cta": "Lien en bio",
+      "say": "Si ta solution ne touche aucun de ses indicateurs, il n'aura aucune sensibilité. Ses priorités 2027 sont sous ce lien."
+    }
+  ]
+}
