@@ -1,0 +1,33 @@
+{
+ "format": "portrait",
+ "kicker": "PILOTAGE · TAUX DE TRANSFORMATION",
+ "slides": [
+  {"layout": "cover", "title": "Tes deals ne se perdent pas en *négociation*.", "subtitle": "Taux de transformation : la formule, le calcul par étape, et où chercher la fuite."},
+  {"layout": "list", "title": "La formule, et trois *règles*", "items": [
+    {"title": "La formule", "text": "Deals gagnés ÷ (gagnés + perdus) × 100, sur la période."},
+    {"title": "Seulement les deals clos", "text": "Un deal ouvert n'est ni gagné ni perdu : il fausse le taux."},
+    {"title": "Les disqualifiés à part", "text": "Un deal sorti en découverte n'est pas une vente ratée."},
+    {"title": "Les nouveaux clients à part", "text": "Un renouvellement ne se signe pas comme un nouveau compte."}
+  ]},
+  {"layout": "table", "title": "Quatre taux, quatre *questions*", "head": ["Taux", "Calcul", "Ce qu'il te dit"], "rows": [
+    ["En nombre", "Gagnés ÷ clos", "Combien de deals disputés tu signes"],
+    ["En valeur", "Montant gagné ÷ montant clos", "Si tu gagnes aussi les gros"],
+    ["Par étape", "Passés ÷ entrés dans l'étape", "Où les deals se perdent"],
+    ["Leads", "Opportunités ÷ leads reçus", "Si la prospection apporte des projets"]
+  ], "highlight": 2},
+  {"layout": "table", "title": "Exemple fictif : 40 deals, étape par *étape*", "head": ["Étape", "Entrés", "Passés", "Conversion"], "rows": [
+    ["Découverte", "40", "26", "65 %"],
+    ["Proposition", "26", "14", "54 %"],
+    ["Négociation", "14", "12 gagnés", "86 %"]
+  ], "highlight": 3},
+  {"layout": "stat", "value": "37,5 %", "title": "de deals signés. En valeur : *25,7 %*.", "subtitle": "Exemple fictif de l'article : 12 gagnés, 20 perdus. Les perdus valaient 52 000 euros en moyenne, les gagnés 30 000. Tu perds les gros."},
+  {"layout": "quote", "kicker": "LA FUITE", "title": "« Votre proposition est intéressante, je dois la *présenter* en interne. »", "subtitle": "La phrase de la moitié des 12 deals perdus en proposition (même exemple fictif). Correction : plus de proposition au-delà de 40 000 euros sans avoir rencontré celui qui signe."},
+  {"layout": "list", "title": "Quatre leviers pour le *remonter*", "items": [
+    {"title": "Disqualifier plus tôt", "text": "Sans projet, sans date, sans décideur : dehors en découverte."},
+    {"title": "Une raison par deal perdu", "text": "Prix, concurrent, pas de décision, projet reporté."},
+    {"title": "L'étape la plus faible d'abord", "text": "Dix points en proposition changent le trimestre."},
+    {"title": "Une revue chaque semaine", "text": "Les deals avancés, un par un, avec le manager."}
+  ]},
+  {"layout": "cta", "title": "Cherche la fuite à l'étape d'*avant*.", "subtitle": "L'article complet : daily-business-review.com/blog/taux-de-transformation-indicateur", "button": "Essayer DBR Sales"}
+ ]
+}
