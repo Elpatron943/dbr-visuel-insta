@@ -1,0 +1,109 @@
+{
+ "format": "portrait",
+ "kicker": "QUALIFICATION · MEDDIC",
+ "slides": [
+  {
+   "layout": "cover",
+   "title": "Ta grille MEDDIC est toute verte. Ton deal *recule* quand même.",
+   "subtitle": "Les 7 erreurs qui faussent la qualification, et le signal qui les trahit en revue."
+  },
+  {
+   "layout": "quote",
+   "kicker": "LA CAUSE",
+   "title": "Une lettre cochée sur une *impression*, pas sur un fait du client.",
+   "subtitle": "Une grille ne vaut que par les preuves derrière chaque case. Sinon, elle décrit l'optimisme du commercial, et la prévision en hérite."
+  },
+  {
+   "layout": "list",
+   "title": "Erreurs 1 à 4 : les *personnes* et les chiffres",
+   "items": [
+    {
+     "title": "Un faux champion",
+     "text": "Un contact enthousiaste, et personne d'autre rencontré."
+    },
+    {
+     "title": "Une grille pour le forecast",
+     "text": "Les cases changent la veille de la revue, jamais après un rendez-vous."
+    },
+    {
+     "title": "Des Metrics chiffrés par toi",
+     "text": "Le gain est dans ta proposition, pas dans un échange avec le client."
+    },
+    {
+     "title": "Un décideur supposé",
+     "text": "« C'est le DAF qui signe », sans jamais lui avoir parlé."
+    }
+   ]
+  },
+  {
+   "layout": "list",
+   "title": "Erreurs 5 à 7 : le *circuit* et le temps",
+   "items": [
+    {
+     "title": "Le circuit découvert après le oui",
+     "text": "Une date de signature sans achats, juridique ni sécurité."
+    },
+    {
+     "title": "Une grille figée",
+     "text": "Aucune case modifiée depuis des semaines, alors que le deal avance."
+    },
+    {
+     "title": "MEDDIC partout",
+     "text": "Une grille complète sur une vente courte à un seul interlocuteur."
+    }
+   ]
+  },
+  {
+   "layout": "list",
+   "title": "La correction à demander en *revue*",
+   "items": [
+    {
+     "title": "Pour chaque lettre",
+     "text": "Quelle phrase du client, et à quelle date ?"
+    },
+    {
+     "title": "Le champion",
+     "text": "Obtenir un rendez-vous qu'il organise avec le décideur."
+    },
+    {
+     "title": "Les Metrics",
+     "text": "Faire valider le chiffre par le client, avec sa propre base."
+    },
+    {
+     "title": "Le décideur",
+     "text": "Qui a arbitré le dernier achat de ce montant ?"
+    }
+   ]
+  },
+  {
+   "layout": "list",
+   "title": "Après le oui, trois *questions*",
+   "items": [
+    {
+     "title": "Les étapes",
+     "text": "« Quelles étapes suivent l'accord du directeur : achats, juridique, sécurité ? »"
+    },
+    {
+     "title": "Les responsables",
+     "text": "« Qui porte chaque étape, et combien de temps a-t-elle pris la dernière fois ? »"
+    },
+    {
+     "title": "Le seuil",
+     "text": "« Une mise en concurrence est-elle obligatoire au-delà d'un montant ? »"
+    }
+   ]
+  },
+  {
+   "layout": "stat",
+   "value": "Février",
+   "title": "au lieu de fin décembre : le deal tout *vert* recule",
+   "subtitle": "Exemple fictif de l'article, 80 000 euros : au-dessus de 50 000, les achats consultent trois fournisseurs. Personne ne l'avait demandé. La nouvelle date vient du client."
+  },
+  {
+   "layout": "cta",
+   "title": "Une lettre, une phrase du client, une *date*.",
+   "subtitle": "L'article complet : daily-business-review.com/blog/meddic-sales-erreurs",
+   "button": "Essayer DBR Sales"
+  }
+ ]
+}
