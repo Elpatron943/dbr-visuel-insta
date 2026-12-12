@@ -1,0 +1,113 @@
+{
+  "slug": "on-verra-l-annee-prochaine",
+  "kicker": "LES RÉPONSES QUI FONT BASCULER",
+  "episode": "Épisode 11",
+  "voice": "fr-FR-Soleil:MAI-Voice-2-Flash",
+  "voices": {
+    "commercial": "fr-FR-Soleil:MAI-Voice-2-Flash",
+    "client": "fr-FR-HenriNeural"
+  },
+  "rate": "+4%",
+  "scenes": [
+    {
+      "type": "open",
+      "title": "Tu réponds encore :",
+      "card": "« Je comprends. À quelle date cela se décide-t-il ? »",
+      "card_size": 66,
+      "punch": "quand ton client te dit « On verra l'année prochaine » ?",
+      "next": "Les plus avancés répondent autrement.",
+      "punch_seg": 1,
+      "next_seg": 2,
+      "say": [
+        "Tu réponds encore :",
+        {
+          "who": "commercial",
+          "text": "Je comprends. À quelle date cela se décide-t-il ?"
+        },
+        "Les plus avancés répondent autrement."
+      ]
+    },
+    {
+      "type": "level",
+      "gauge": true,
+      "stars": 1,
+      "label": "Impact faible",
+      "answer": "« Je comprends. À quelle date cela se décide-t-il ? »",
+      "why": "Tu demandes la date, mais tu acceptes le report.",
+      "answer_start": 0.2,
+      "say": [
+        "Impact faible.",
+        "Tu demandes la date, mais tu acceptes le report."
+      ]
+    },
+    {
+      "type": "level",
+      "gauge": true,
+      "stars": 2,
+      "label": "Sa décision commence à bouger",
+      "answer": "« Qu'est-ce qui change à ce moment-là pour que le sujet devienne possible ? »",
+      "why": "Tu lui fais dire ce qui doit changer pour avancer.",
+      "plus": "Il nomme la condition qui débloque le projet.",
+      "minus": "Le coût de l'attente reste invisible pour lui.",
+      "say": [
+        "Celle-ci change déjà sa trajectoire.",
+        {
+          "who": "commercial",
+          "text": "Qu'est-ce qui change à ce moment-là pour que le sujet devienne possible ?"
+        },
+        "Ce qu'elle t'apporte : il nomme la condition qui débloque le projet.",
+        "Ce qu'il lui manque : le coût de l'attente reste invisible pour lui."
+      ]
+    },
+    {
+      "type": "ladder",
+      "gauge": true,
+      "title": "De plus en plus d'impact",
+      "hidden": "Les 3 réponses des plus avancés : sous le lien",
+      "rows": [
+        [
+          1,
+          "À quelle date cela se décide-t-il ?",
+          true
+        ],
+        [
+          2,
+          "Qu'est-ce qui change à ce moment-là ?",
+          true
+        ],
+        [
+          3,
+          "Que coûte le problème d'ici là ?",
+          false
+        ],
+        [
+          4,
+          "Qui prépare ce budget ? Peut-on inscrire ce ",
+          false
+        ],
+        [
+          5,
+          "Si je reviens dans trois mois, le problème s",
+          false
+        ]
+      ],
+      "say": [
+        "Les trois qui font basculer sa décision,",
+        "celles des plus avancés, sont sous ce lien."
+      ]
+    },
+    {
+      "type": "close",
+      "line": "Et toi, ta réponse change-t-elle sa décision ?",
+      "sub": "Dis-le en commentaire",
+      "sub_seg": 1,
+      "site_seg": 1,
+      "site": "daily-business-review.com",
+      "cta": "Lien en bio",
+      "say": [
+        "Et toi, ta réponse change-t-elle sa décision ?",
+        "Dis-le en commentaire."
+      ]
+    }
+  ]
+}

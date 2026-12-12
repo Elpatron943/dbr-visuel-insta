@@ -1,0 +1,20 @@
+{
+ "punch": "L'an prochain ? Un non poli.",
+ "punch_say": "Quand il dit l'année prochaine, c'est souvent un non poli.",
+ "why1": "Tu demandes la date, mais tu acceptes le report.",
+ "why2": "Tu lui fais dire ce qui doit changer pour avancer.",
+ "short": [
+  "À quelle date cela se décide-t-il ?",
+  "Qu'est-ce qui change à ce moment-là ?"
+ ],
+ "structure": "vérité cachée",
+ "score": 21,
+ "variantes_ecartees": [
+  "Tu attends janvier ? Perdu. (erreur coûteuse, 20, même structure que le 23/12)",
+  "Un report ? Bonne nouvelle. (contre-intuitif, 19)",
+  "Trois mois perdus. Pour lui. (conséquence, 19)",
+  "Son problème part en vacances ? (question, 17)"
+ ],
+ "plus2": "Il nomme la condition qui débloque le projet.",
+ "manque2": "Le coût de l'attente reste invisible pour lui."
+}
