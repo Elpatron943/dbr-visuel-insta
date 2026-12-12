@@ -96,5 +96,35 @@
     "bonne_reponse": "Qui signe, et peut-on la lui présenter ensemble ?",
     "variante": "QCM (scène de l'article)",
     "dossier": "a-publier/2026-12-11-reel-qcm-je-dois-la-presenter-en-interne (branche claude/project-thread-rhijjt)"
+  },
+  {
+    "date": "2026-12-11",
+    "format": "carrousel",
+    "theme": "Tableau de bord et KPI",
+    "sujet": "Taux de transformation commercial : la formule et le calcul par étape",
+    "slug": "taux-de-transformation-indicateur",
+    "accroche": "Tes deals ne se perdent pas en négociation.",
+    "dossier": "a-publier/2026-12-11-pas-en-negociation (branche claude/project-thread-ut7eie)"
+  },
+  {
+    "date": "2026-12-12",
+    "format": "carrousel",
+    "theme": "Qualification MEDDIC",
+    "sujet": "MEDDIC : les 7 erreurs fréquentes qui faussent la qualification",
+    "slug": "meddic-sales-erreurs",
+    "accroche": "Ta grille MEDDIC est toute verte. Ton deal recule quand même.",
+    "dossier": "a-publier/2026-12-12-grille-toute-verte (branche claude/project-thread-ut7eie)"
+  },
+  {
+    "date": "2026-12-12",
+    "format": "réel",
+    "theme": "Qualification MEDDIC",
+    "sujet": "MEDDIC sales : les 7 erreurs fréquentes qui faussent la qualification",
+    "slug": "meddic-sales-erreurs",
+    "accroche": "« C'est sûr » ? Ton deal glisse.",
+    "situation": "La directrice des opérations : « Le directeur a dit oui. On signe en janvier, c'est sûr. »",
+    "bonne_reponse": "Que doit-il se passer d'ici là pour que ce soit sûr ?",
+    "variante": "QCM, série Le signal à ne pas rater (scène de l'article)",
+    "dossier": "a-publier/2026-12-12-reel-qcm-on-signe-en-janvier (branche claude/project-thread-rhijjt)"
   }
 ]
