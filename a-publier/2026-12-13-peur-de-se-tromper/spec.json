@@ -1,0 +1,118 @@
+{
+ "format": "portrait",
+ "kicker": "CLOSING · VENTE B2B",
+ "slides": [
+  {
+   "layout": "cover",
+   "title": "Ton client n'hésite pas sur le prix. Il a peur de se *tromper*.",
+   "subtitle": "Closing B2B : 6 techniques qui retirent le risque au lieu de pousser."
+  },
+  {
+   "layout": "stat",
+   "value": "6 %",
+   "title": "de deals gagnés quand le client *hésite* fortement",
+   "subtitle": "30 % quand l'indécision est moyenne, et 40 à 60 % des deals perdus finissent sans décision. Source : Matt Dixon et Ted McKenna, The JOLT Effect, 2,5 millions de conversations, résumé publié par Challenger le 22 février 2024."
+  },
+  {
+   "layout": "list",
+   "title": "Trois techniques face au *doute*",
+   "items": [
+    {
+     "title": "Mesurer l'hésitation",
+     "text": "Qu'est-ce qui pourrait l'empêcher de signer, et qui doit être à l'aise ?"
+    },
+    {
+     "title": "Donner ta recommandation",
+     "text": "Dis laquelle tu prendrais à sa place, même la moins chère."
+    },
+    {
+     "title": "Limiter l'exploration",
+     "text": "Une cinquième référence ne lève pas un doute qui n'est pas nommé."
+    }
+   ]
+  },
+  {
+   "layout": "list",
+   "title": "Trois techniques pour *signer*",
+   "items": [
+    {
+     "title": "Retirer le risque",
+     "text": "Périmètre réduit, jalons, point de contrôle à trois mois."
+    },
+    {
+     "title": "Écrire le circuit",
+     "text": "Achats, juridique, sécurité, signataire : un nom et une date."
+    },
+    {
+     "title": "Un engagement daté",
+     "text": "« Vous le transmettez au juridique lundi, on fait le point jeudi. »"
+    }
+   ]
+  },
+  {
+   "layout": "table",
+   "title": "Ce qu'il dit, ce que tu *réponds*",
+   "head": [
+    "Le client dit",
+    "Ta réponse"
+   ],
+   "rows": [
+    [
+     "« On doit encore réfléchir. »",
+     "« Sur quoi précisément : le besoin, la solution ou le moment ? »"
+    ],
+    [
+     "« Une autre référence ? »",
+     "Nommer la question qui reste ouverte"
+    ],
+    [
+     "« On hésite entre A et B. »",
+     "Donner ta recommandation"
+    ],
+    [
+     "« Et si ça ne marche pas ? »",
+     "Périmètre réduit, jalons, point à trois mois"
+    ],
+    [
+     "« Les achats doivent valider. »",
+     "Écrire le circuit : étapes, noms, dates"
+    ]
+   ],
+   "highlight": 1
+  },
+  {
+   "layout": "quote",
+   "kicker": "EXEMPLE FICTIF",
+   "title": "« La dernière fois, le déploiement a pris six mois. On me l'a *reproché*. »",
+   "subtitle": "La réponse du directeur à « Sur quoi précisément ? ». Le commercial propose un seul site pendant trois mois, puis écrit le circuit : achats le 12, DAF le 17, signature visée le 22."
+  },
+  {
+   "layout": "list",
+   "title": "Prêt pour le closing ? Quatre *questions*",
+   "items": [
+    {
+     "title": "Pourquoi maintenant",
+     "text": "Le client l'a-t-il dit lui-même, avec ses mots ?"
+    },
+    {
+     "title": "Le budget",
+     "text": "As-tu rencontré la personne qui l'arbitre ?"
+    },
+    {
+     "title": "Le circuit",
+     "text": "Est-il écrit, avec des dates acceptées par le client ?"
+    },
+    {
+     "title": "Le doute",
+     "text": "Est-il nommé, et traité ?"
+    }
+   ]
+  },
+  {
+   "layout": "cta",
+   "title": "Fais nommer le doute. Puis retire le *risque*.",
+   "subtitle": "L'article complet : daily-business-review.com/blog/closing-commercial-techniques-objections",
+   "button": "Essayer DBR Sales"
+  }
+ ]
+}
