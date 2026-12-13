@@ -1,0 +1,118 @@
+{
+ "kicker": "LA QUESTION DU DEAL",
+ "stake": "45 000 €",
+ "seed": 1313,
+ "music": false,
+ "voices": {
+  "sarah": {
+   "name": "fr-FR-Soleil:MAI-Voice-2-Flash",
+   "rate": "+10%",
+   "tempo": 1.0
+  },
+  "client": {
+   "name": "fr-FR-HenriNeural",
+   "rate": "+4%",
+   "tempo": 1.08
+  }
+ },
+ "question": "Que doit répondre Sarah ?",
+ "answers": [
+  "« Sur quoi : le besoin, la solution ou le moment ? »",
+  "« Je vous renvoie la démo complète. »",
+  "« Pas de souci, je vous relance dans un mois. »",
+  "« Je peux faire un geste de 10 %. »"
+ ],
+ "correct": 0,
+ "scenes": [
+  {
+   "type": "title",
+   "lines": [
+    "Ne renvoie surtout",
+    "pas ta démo."
+   ],
+   "sub": "",
+   "duration": 1.0,
+   "size": 100,
+   "say": "Ne renvoie surtout pas ta démo."
+  },
+  {
+   "type": "line",
+   "offset": 0.1,
+   "tail": 0.25,
+   "speaker": {
+    "initial": "C",
+    "name": "Le client",
+    "role": "Directeur financier",
+    "voice": "client",
+    "side": "buyer"
+   },
+   "text": "C'est bien, mais on doit encore réfléchir."
+  },
+  {
+   "type": "qcm",
+   "appear": 1.4,
+   "step": 0.25,
+   "timer": 5,
+   "lock": 0.5,
+   "reveal": 0.8,
+   "locked": 0,
+   "prompt": "Ta réponse en commentaire"
+  },
+  {
+   "type": "line",
+   "board": true,
+   "top": 1050,
+   "offset": 0.15,
+   "tail": 0.3,
+   "speaker": {
+    "initial": "S",
+    "name": "Sarah",
+    "role": "",
+    "voice": "sarah",
+    "side": "seller"
+   },
+   "text": "Bien sûr. Sur quoi précisément : le besoin, la solution ou le moment ?"
+  },
+  {
+   "type": "text",
+   "duration": 2.4,
+   "y": 600,
+   "items": [
+    {
+     "text": "« Réfléchir »",
+     "size": 60
+    },
+    {
+     "text": "cache un doute précis.",
+     "size": 52,
+     "color": "gold",
+     "gap": 40
+    },
+    {
+     "text": "Fais-le nommer, puis retire le risque.",
+     "size": 44,
+     "heavy": false,
+     "color": "grey"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "duration": 4.0,
+   "text": "Entraîne-toi sur ces situations",
+   "blocks": [
+    {
+     "title": "DBR Training",
+     "free": "GRATUIT",
+     "sub": "Sur iPhone et Android",
+     "badges": true
+    },
+    {
+     "title": "Tes propres deals",
+     "sub": "Teste-les sur daily-business-review.com"
+    }
+   ]
+  }
+ ],
+ "characters": true
+}

@@ -126,5 +126,26 @@
     "bonne_reponse": "Que doit-il se passer d'ici là pour que ce soit sûr ?",
     "variante": "QCM, série Le signal à ne pas rater (scène de l'article)",
     "dossier": "a-publier/2026-12-12-reel-qcm-on-signe-en-janvier (branche claude/project-thread-rhijjt)"
+  },
+  {
+    "date": "2026-12-13",
+    "format": "carrousel",
+    "theme": "Argumentation et objections",
+    "sujet": "Closing commercial : 6 techniques pour conclure une vente B2B",
+    "slug": "closing-commercial-techniques-objections",
+    "accroche": "Ton client n'hésite pas sur le prix. Il a peur de se tromper.",
+    "dossier": "a-publier/2026-12-13-peur-de-se-tromper (branche claude/project-thread-ut7eie)"
+  },
+  {
+    "date": "2026-12-13",
+    "format": "réel",
+    "theme": "Argumentation et objections",
+    "sujet": "Closing commercial : 6 techniques pour conclure une vente B2B",
+    "slug": "closing-commercial-techniques-objections",
+    "accroche": "Ne renvoie surtout pas ta démo.",
+    "situation": "Le directeur financier : « C'est bien, mais on doit encore réfléchir. »",
+    "bonne_reponse": "Sur quoi précisément : le besoin, la solution ou le moment ?",
+    "variante": "QCM (scène de l'article)",
+    "dossier": "a-publier/2026-12-13-reel-qcm-on-doit-encore-reflechir (branche claude/project-thread-rhijjt)"
   }
 ]
