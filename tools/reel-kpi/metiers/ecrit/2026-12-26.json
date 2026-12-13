@@ -1,0 +1,15 @@
+{
+ "metier": "responsable fiscal",
+ "metier_say": "un responsable fiscal",
+ "kpi_say": "Ses échéances respectées : quatre-vingt-seize pour cent, pour un objectif de cent.",
+ "question": "« Avez-vous raté une échéance fiscale en deux ans, et combien cela a-t-il coûté ? »",
+ "question_say": "La question à lui poser : avez-vous raté une échéance fiscale en deux ans ? Et combien cela a-t-il coûté ?",
+ "reveal": [
+  "Redressements",
+  "Crédits d'impôt"
+ ],
+ "reveal_say": [
+  "Ce que lui réclame le fisc après contrôle.",
+  "Les crédits d'impôt qu'il récupère."
+ ]
+}

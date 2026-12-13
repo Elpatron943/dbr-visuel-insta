@@ -1,0 +1,86 @@
+{
+  "slug": "kpi-responsable-fiscal",
+  "kicker": "UN KPI, UN MÉTIER",
+  "episode": "Métier 10/72",
+  "voice": "fr-FR-Soleil:MAI-Voice-2-Flash",
+  "rate": "+12%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Tu veux signer avec un responsable fiscal ?",
+      "card": "Ta solution",
+      "punch": "Il s'en fout.",
+      "next": "Voici ce qui l'intéresse",
+      "say": [
+        "Tu veux signer avec un responsable fiscal ?",
+        "Il se fout de ta solution.",
+        "Voici ce qui l'intéresse."
+      ]
+    },
+    {
+      "type": "kpi",
+      "name": "Échéances respectées",
+      "what": "Déclarations déposées à temps",
+      "value": 96.0,
+      "decimals": 0,
+      "unit": "%",
+      "target": "Objectif 100 %",
+      "alert": "Alerte sous 95 %",
+      "fill": 0.96,
+      "status": "À surveiller",
+      "say": "Ses échéances respectées : quatre-vingt-seize pour cent, pour un objectif de cent."
+    },
+    {
+      "type": "ask",
+      "title": "La question à lui poser",
+      "question": "« Avez-vous raté une échéance fiscale en deux ans, et combien cela a-t-il coûté ? »",
+      "say": "La question à lui poser : avez-vous raté une échéance fiscale en deux ans ? Et combien cela a-t-il coûté ?"
+    },
+    {
+      "type": "grid",
+      "title": "Ses 5 KPI",
+      "tiles": [
+        [
+          "Échéances respectées",
+          "96 %",
+          1
+        ],
+        [
+          "Redressements",
+          "180 k€",
+          2
+        ],
+        [
+          "Crédits d'impôt",
+          "1,2 M€",
+          3
+        ],
+        [
+          "Taux effectif d'impôt",
+          "27 %",
+          0
+        ],
+        [
+          "Crédit de TVA récupéré",
+          "2,1 M€ en 45 jours",
+          0
+        ]
+      ],
+      "hidden": "Les 2 autres sont sous le lien",
+      "say": [
+        "Il en suit quatre autres.",
+        "Ce que lui réclame le fisc après contrôle.",
+        "Les crédits d'impôt qu'il récupère."
+      ]
+    },
+    {
+      "type": "end",
+      "warn": "Ta solution ne touche aucun de ses KPI ?",
+      "warn2": "Aucune sensibilité.",
+      "line": "Ses priorités 2027 et ses KPI",
+      "site": "daily-business-review.com",
+      "cta": "Lien en bio",
+      "say": "Si ta solution ne touche aucun de ses indicateurs, il n'aura aucune sensibilité. Ses priorités 2027 sont sous ce lien."
+    }
+  ]
+}
