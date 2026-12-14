@@ -28,7 +28,7 @@ Si ta solution ne touche aucun de ses KPI, il n'aura aucune sensibilité. Ses 8 
 https://daily-business-review.com/blog/kpi-charge-de-recrutement
 
 ## X
-Tu veux signer avec un chargé de recrutement ? Il se fout de ta solution. Lui, il regarde son postes ouverts depuis 60 jours. Ses 8 KPI : https://daily-business-review.com/blog/kpi-charge-de-recrutement
+Tu veux signer avec un chargé de recrutement ? Il se fout de ta solution. Lui, il regarde ses postes ouverts depuis plus de 60 jours. Ses 8 KPI : https://daily-business-review.com/blog/kpi-charge-de-recrutement
 
 ## YouTube Shorts
 Titre : Tu veux signer avec un chargé de recrutement ? Voici ce qui l'intéresse #shorts
