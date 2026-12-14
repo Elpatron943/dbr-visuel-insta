@@ -6,6 +6,7 @@ Usage :
 
 Sans --music, pas de musique (choix du fondateur, 05/12/2026 : une vraie musique signature ou rien).
 Avec --music, la piste est mise en fond, baissée sous la voix, avec fondu d'entrée et de sortie.
+Effets sonores sobres posés sur les animations (tools/sfx, kit earshot), coupés par "sfx": false dans le spec.
 Voix Azure Speech comme tools/reel-qcm (AZURE_SPEECH_KEY, AZURE_SPEECH_REGION). Voix gardées dans --voices.
 """
 import json
@@ -21,6 +22,8 @@ from PIL import Image, ImageDraw, ImageFilter
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, "..", "reel-qcm"))
 import qcm  # noqa: E402  (polices, couleurs, voix Azure)
+sys.path.insert(0, os.path.join(HERE, "..", "sfx"))
+import sfx  # noqa: E402  (effets sonores du motion design, kit earshot)
 
 W, H, FPS, SR = qcm.W, qcm.H, qcm.FPS, qcm.SR
 BG, CARD, LINE, EDGE = qcm.BG, qcm.CARD, qcm.LINE, qcm.EDGE
@@ -474,7 +477,46 @@ def load_music(path, n):
     return x[:n]
 
 
-def mixdown(total, clips, music):
+def sfx_cues(spec):
+    """Repères des effets sonores, calés sur les animations de chaque scène (voir s_hook, s_kpi...)."""
+    scenes = spec["scenes"]
+    cues = sfx.transitions(scenes)
+    for sc in scenes:
+        s0, typ = sc["_start"], sc["type"]
+        segs = [x - PAD_IN for x in sc.get("_segs", [0.0])]
+        if typ == "hook":
+            multi = len(sc.get("_segs", [])) >= 3
+            t1 = sc["_segs"][1] - 0.05 if multi else 1.8
+            t2 = sc["_segs"][2] if multi else 3.2
+            cues += [(s0 + 0.3, "appear"), (s0 + t1, "impact"), (s0 + t2, "pop", 0.8)]
+        elif typ == "kpi":
+            cues.append((s0 + 0.05, "appear"))
+            t = 0.5
+            while t < 2.0:  # compteur qui monte : tics de plus en plus espacés, très bas
+                cues.append((s0 + t, "tock", 0.5 + 0.5 * (t - 0.5) / 1.5))
+                t += 0.11 + 0.12 * (t - 0.5) / 1.5
+            cues.append((s0 + 2.1, "tick", 0.9))
+        elif typ == "money":
+            cues.append((s0 + 0.6, "pop"))
+        elif typ == "ask":
+            cues.append((s0 + 0.3, "appear"))
+        elif typ == "grid":
+            g0 = sc["_segs"][0]
+            for k, st in enumerate(sc["_segs"][1:]):
+                cues.append((s0 + st - g0 + 0.1, "pop", 0.9))
+            cues.append((s0 + sc["_segs"][-1] - g0 + 1.4, "blur", 0.8))
+        elif typ == "end":
+            cues += [(s0 + 2.9, "impact", 0.7), (s0 + 4.2, "success")]
+        elif typ == "close":
+            cues.append((s0 + seg_t(sc, sc.get("site_seg", 1)) + 0.3, "success"))
+        elif typ in ("open", "level", "ladder", "translate"):
+            cues.append((s0 + 0.1, "pop", 0.7))
+            for st in segs[1:]:
+                cues.append((s0 + PAD_IN + st, "tock", 0.8))
+    return cues
+
+
+def mixdown(total, clips, music, spec=None):
     n = int(total * SR)
     vox = np.zeros(n)
     for st, sig in clips:
@@ -482,6 +524,8 @@ def mixdown(total, clips, music):
         b = min(n, a + len(sig))
         vox[a:b] += sig[:b - a]
     out = vox.copy()
+    if spec is not None and spec.get("sfx", True):
+        out += sfx.render(sfx_cues(spec), n, SR, ref=np.max(np.abs(vox)))
     if music:
         mus = load_music(music, n)
         mus = mus / max(1e-9, np.sqrt(np.mean(mus ** 2))) * 0.05
@@ -530,7 +574,7 @@ def main():
     ctx = {"bg": backdrop(), "logo": logo.resize((88, 88), Image.LANCZOS), "logo_big": logo.resize((170, 170), Image.LANCZOS)}
     tmp = tempfile.mkdtemp()
     wav = os.path.join(tmp, "mix.wav")
-    qcm.write_wav(wav, mixdown(total, clips, opts.get("--music")))
+    qcm.write_wav(wav, mixdown(total, clips, opts.get("--music"), spec))
     nframes = int(round(total * FPS))
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
            "-r", str(FPS), "-i", "-", "-i", wav, "-af", "loudnorm=I=-14:TP=-1.5:LRA=11",

@@ -1,0 +1,60 @@
+{
+  "format": "wav",
+  "sounds": [
+    {
+      "name": "whoosh",
+      "sound": "whoosh/soft",
+      "want": "a soft short whoosh"
+    },
+    {
+      "name": "pop",
+      "sound": "pop/soft",
+      "want": "a soft rounded pop"
+    },
+    {
+      "name": "appear",
+      "sound": "thump/appear",
+      "want": "a short soft low thump"
+    },
+    {
+      "name": "tick",
+      "sound": "tick/wood",
+      "want": "a small dry wooden tick"
+    },
+    {
+      "name": "tock",
+      "sound": "tick/soft",
+      "want": "a soft lighter tick"
+    },
+    {
+      "name": "riser",
+      "sound": "rise/reverse",
+      "want": "a reversed whoosh swelling up to an abrupt stop"
+    },
+    {
+      "name": "impact",
+      "sound": "boom/deep",
+      "want": "a deep heavy thud with a short swell into it"
+    },
+    {
+      "name": "success",
+      "sound": "success/fifth",
+      "want": "two notes a fifth apart rising, an open clear signal"
+    },
+    {
+      "name": "blur",
+      "sound": "whoosh/airy",
+      "want": "a wide breathy whoosh of air"
+    },
+    {
+      "name": "click",
+      "sound": "click/trackpad",
+      "want": "a laptop trackpad clicked"
+    },
+    {
+      "name": "sting",
+      "sound": "sting/reveal",
+      "want": "a short reveal sting"
+    }
+  ]
+}

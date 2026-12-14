@@ -1,0 +1,183 @@
+{
+ "theme": null,
+ "format": "wav",
+ "formats": [
+  "wav"
+ ],
+ "sounds": [
+  {
+   "name": "whoosh",
+   "file": "whoosh.wav",
+   "files": [
+    "whoosh.wav"
+   ],
+   "sound": "whoosh/soft",
+   "dur_s": 0.39,
+   "lufs_max": -17.3,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 1,
+    "of": 3,
+    "recording": "recording 1 of 3"
+   }
+  },
+  {
+   "name": "pop",
+   "file": "pop.wav",
+   "files": [
+    "pop.wav"
+   ],
+   "sound": "pop/soft",
+   "dur_s": 0.274,
+   "lufs_max": -20.3,
+   "loop": false,
+   "ok": true
+  },
+  {
+   "name": "appear",
+   "file": "appear.wav",
+   "files": [
+    "appear.wav"
+   ],
+   "sound": "thump/appear",
+   "dur_s": 0.048,
+   "lufs_max": -24.1,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 3,
+    "of": 8,
+    "recording": "recording 3 of 8"
+   }
+  },
+  {
+   "name": "tick",
+   "file": "tick.wav",
+   "files": [
+    "tick.wav"
+   ],
+   "sound": "tick/wood",
+   "dur_s": 0.075,
+   "lufs_max": -19.6,
+   "loop": false,
+   "ok": true,
+   "pitch": "C6"
+  },
+  {
+   "name": "tock",
+   "file": "tock.wav",
+   "files": [
+    "tock.wav"
+   ],
+   "sound": "tick/soft",
+   "dur_s": 0.042,
+   "lufs_max": -20.5,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 1,
+    "of": 4,
+    "recording": "recording 1 of 4"
+   }
+  },
+  {
+   "name": "riser",
+   "file": "riser.wav",
+   "files": [
+    "riser.wav"
+   ],
+   "sound": "rise/reverse",
+   "dur_s": 1.381,
+   "lufs_max": -14.0,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 1,
+    "of": 4,
+    "recording": "recording 1 of 4"
+   }
+  },
+  {
+   "name": "impact",
+   "file": "impact.wav",
+   "files": [
+    "impact.wav"
+   ],
+   "sound": "boom/deep",
+   "dur_s": 0.292,
+   "lufs_max": -21.9,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 1,
+    "of": 2,
+    "recording": "recording 1 of 2"
+   }
+  },
+  {
+   "name": "success",
+   "file": "success.wav",
+   "files": [
+    "success.wav"
+   ],
+   "sound": "success/fifth",
+   "dur_s": 1.282,
+   "lufs_max": -15.8,
+   "loop": false,
+   "ok": true,
+   "pitch": "E5"
+  },
+  {
+   "name": "blur",
+   "file": "blur.wav",
+   "files": [
+    "blur.wav"
+   ],
+   "sound": "whoosh/airy",
+   "dur_s": 3.026,
+   "lufs_max": -14.0,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 2,
+    "of": 4,
+    "recording": "recording 2 of 4"
+   }
+  },
+  {
+   "name": "click",
+   "file": "click.wav",
+   "files": [
+    "click.wav"
+   ],
+   "sound": "click/trackpad",
+   "dur_s": 0.379,
+   "lufs_max": -19.3,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 1,
+    "of": 2,
+    "recording": "recording 1 of 2"
+   }
+  },
+  {
+   "name": "sting",
+   "file": "sting.wav",
+   "files": [
+    "sting.wav"
+   ],
+   "sound": "sting/reveal",
+   "dur_s": 0.78,
+   "lufs_max": -18.3,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 1,
+    "of": 2,
+    "recording": "recording 1 of 2"
+   }
+  }
+ ]
+}
