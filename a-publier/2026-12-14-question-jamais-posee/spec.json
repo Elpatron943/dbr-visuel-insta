@@ -1,0 +1,37 @@
+{
+ "format": "portrait",
+ "kicker": "PIPELINE · CYCLE DE VENTE",
+ "slides": [
+  {"layout": "cover", "title": "Ton deal a perdu trois mois sur une question jamais *posée*.", "subtitle": "Cycle de vente B2B : les 5 étapes, la durée, et les 5 causes qui l'allongent."},
+  {"layout": "table", "title": "Cinq étapes, et ce qui les *allonge*", "head": ["Étape", "Ce qui l'allonge"], "rows": [
+    ["Découverte", "Le problème n'est pas chiffré, personne ne le porte"],
+    ["Qualification", "Un seul interlocuteur, qui « gère en interne »"],
+    ["Démonstration", "Des critères jamais écrits, ajoutés après coup"],
+    ["Proposition", "Le décideur n'a jamais été rencontré"],
+    ["Signature", "Achats, juridique, sécurité découverts à la fin"]
+  ], "highlight": 1},
+  {"layout": "stat", "value": "94 %", "title": "des acheteurs ont classé leurs fournisseurs *avant* ton appel", "subtitle": "Et ils achètent au favori de départ dans 77 % des cas. Source : 6sense, Buyer Experience Report 2025, plus de 4 000 acheteurs, publié le 12 novembre 2025."},
+  {"layout": "list", "title": "Mesurer ton propre *cycle*", "items": [
+    {"title": "Les deals gagnés", "text": "Les douze derniers mois, de la création à la signature."},
+    {"title": "La médiane", "text": "Un seul deal de dix-huit mois fausse une moyenne."},
+    {"title": "Par étape", "text": "60 jours en découverte ou en négociation : pas le même problème."},
+    {"title": "Par taille de deal", "text": "Petits et grands deals n'ont pas le même cycle."}
+  ]},
+  {"layout": "list", "title": "Cinq causes qui l'*allongent*", "items": [
+    {"title": "Un seul interlocuteur", "text": "Tu ne sais pas qui peut dire non."},
+    {"title": "Les achats après le oui", "text": "Consultation ou référencement imposés en fin de cycle."},
+    {"title": "Le décideur change", "text": "Le deal revient en qualification, quoi que dise le CRM."},
+    {"title": "Aucune date ne s'impose", "text": "« On en reparle au prochain trimestre. »"},
+    {"title": "Le silence après la démo", "text": "Aucune prochaine étape datée avant de raccrocher."}
+  ]},
+  {"layout": "list", "title": "Le raccourcir sans *brusquer*", "items": [
+    {"title": "Cartographier les personnes", "text": "Décideur, champion, achats, juridique : note qui manque."},
+    {"title": "Écrire le circuit", "text": "Chaque validation a un responsable et une date."},
+    {"title": "Une date du client", "text": "Un audit, une ouverture de site, la fin d'un contrat."},
+    {"title": "Une prochaine étape datée", "text": "À la fin de chaque échange, sans exception."},
+    {"title": "Revoir les deals âgés", "text": "Deux fois la médiane dans une étape : décide."}
+  ]},
+  {"layout": "quote", "kicker": "EXEMPLE FICTIF", "title": "« Qui d'autre doit valider un contrat de ce *montant*, et comment ? »", "subtitle": "Posée au 20e jour, elle lançait le référencement à temps. Jamais posée, le contrat de 60 000 euros signe au 180e jour au lieu du 90e."},
+  {"layout": "cta", "title": "Enlève les surprises de *fin* de cycle.", "subtitle": "L'article complet : daily-business-review.com/blog/cycle-de-vente-b2b-pipeline", "button": "Essayer DBR Sales"}
+ ]
+}
