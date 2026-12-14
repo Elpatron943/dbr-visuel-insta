@@ -8,6 +8,7 @@ Dépôt public des carrousels et réels Instagram de Daily Business Review (comp
 - `.github/workflows/` : une action par script, plus `sync-supabase.yml`. Les fichiers `.github/*-trigger` servent à relancer une action par un push sur main.
 - `engagement/` (état et compteurs du mot-clé), `stats/` (relevés quotidiens), `guides/<slug>/cover.png`.
 - `stories/` (une story par jour, images 9:16 des carrousels dans `frames/`), `tools/story/frame.py` (carrousel vers 9:16).
+- `tools/sfx/` (14 déc. 2026) : effets sonores sobres du motion design des réels (kit rendu par earshot, MIT, sons libres d'usage ; `sfx.py` les pose sur les temps des animations). Utilisé par `tools/reel-kpi` et `tools/reel-qcm` ; jamais de musique synthétisée ; `"sfx": false` dans un spec les coupe.
 - `tools/couverture/couverture.py` (image de couverture d'un réel), `tools/habillage/habiller.py` (sous-titres, zooms, accroche).
 - `connect/` : application Netlify (`public/`, `netlify/functions/`), voir `connect/README.md`.
 
