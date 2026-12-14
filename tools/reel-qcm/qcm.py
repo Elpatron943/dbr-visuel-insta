@@ -9,7 +9,7 @@ réseau injecté par le proxy sur l'hôte <région>.tts.speech.microsoft.com. R�
 (francecentral par défaut). Les fichiers voix sont gardés dans --voices pour ne pas les refaire.
 --draft remplace les voix absentes par du silence de durée estimée (contrôle du montage seulement).
 
-Images Pillow, musique et bruitages synthétisés par numpy (aucune piste tierce), assemblage ffmpeg.
+Images Pillow, effets sonores du kit earshot (tools/sfx, repli : bruitages numpy), pas de musique synthétisée, assemblage ffmpeg.
 Création originale : aucun nom, logo ni jingle d'émission existante.
 """
 import json
@@ -24,6 +24,9 @@ from xml.sax.saxutils import escape
 
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
+
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "sfx"))
+import sfx  # noqa: E402  (effets sonores du motion design, kit earshot)
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 FONTS = os.path.join(HERE, "..", "habillage", "fonts")
@@ -816,7 +819,7 @@ def soundtrack(spec, total, clips):
     rng = np.random.default_rng(spec.get("seed", 7))
     n = int(total * SR) + SR
     mus = np.zeros(n)
-    sfx = np.zeros(n)
+    sfx_track = np.zeros(n)
     vox = np.zeros(n)
     for st, sig in clips:
         add(vox, st, sig)
@@ -840,6 +843,9 @@ def soundtrack(spec, total, clips):
         if sc["type"] in ("why", "end", "cta"):
             lvl[a:b] = 0.5
     mus += drone * lvl[:n]
+    # effets du kit earshot (tools/sfx) : sobres, à la place des bruitages synthétisés
+    kit = sfx.available() and spec.get("sfx", True)
+    cues = sfx.transitions(scenes, g=0.8) if kit else []
     # pulsation : battements plus serrés à l'approche du verrouillage
     for sc in scenes:
         s0, d = sc["_start"], sc["_dur"]
@@ -853,8 +859,13 @@ def soundtrack(spec, total, clips):
             # une seconde = un tic, plus fort sur la fin
             for k in range(int(tm)):
                 tk = s0 + ap + k
-                add(sfx, tk, tick(rng, True), 0.25 + 0.04 * k)
-                add(sfx, tk + 0.5, tick(rng, False), 0.12 + 0.02 * k)
+                if kit:
+                    cues += [(tk, "tick", 0.75 + 0.06 * k), (tk + 0.5, "tock", 0.6 + 0.05 * k)]
+                else:
+                    add(sfx_track, tk, tick(rng, True), 0.25 + 0.04 * k)
+                    add(sfx_track, tk + 0.5, tick(rng, False), 0.12 + 0.02 * k)
+            if kit:  # les réponses qui s'affichent, une à une
+                cues += [(s0 + 0.5 + sc.get("step", 0.55) * i, "pop", 0.6) for i in range(len(spec["answers"]))]
             # arpège qui monte
             notes = [62, 65, 69, 72, 74, 77, 81]
             t, step, i = s0 + 0.2, 0.25, 0
@@ -863,16 +874,23 @@ def soundtrack(spec, total, clips):
                 add(mus, t, tone(midi(notes[i % len(notes)] + (12 if prog > 0.6 else 0)), 0.3, 9), 0.06 + 0.06 * prog)
                 t += step * (1 - 0.45 * prog)
                 i += 1
-            add(sfx, s0 + ap + tm - 2.2, riser(2.2, rng), 0.25)
             # verrouillage : impact, puis révélation : accord majeur lumineux
-            add(sfx, s0 + ap + tm, kick(1.0), 0.9)
-            add(sfx, s0 + ap + tm, chord([38, 45, 50], 1.2, 2.5), 0.5)
+            if kit:
+                cues += [(s0 + ap + tm, "riser", 1.0, "end"), (s0 + ap + tm, "impact", 1.0),
+                         (s0 + ap + tm + lk, "success", 1.0)]
+            else:
+                add(sfx_track, s0 + ap + tm - 2.2, riser(2.2, rng), 0.25)
+                add(sfx_track, s0 + ap + tm, kick(1.0), 0.9)
+                add(sfx_track, s0 + ap + tm, chord([38, 45, 50], 1.2, 2.5), 0.5)
             add(mus, s0 + ap + tm + lk, chord([62, 66, 69, 74, 78], 3.0, 1.2), 0.5)
             add(mus, s0 + ap + tm + lk, chord([50, 57], 3.0, 1.0), 0.4)
         elif sc["type"] == "title":
             add(mus, s0, kick(1.0), 0.8)
             add(mus, s0, chord([50, 53, 57, 62], 2.5, 1.4), 0.45)
-            add(sfx, s0 + d - 0.8, riser(0.8, rng), 0.12)
+            if kit:
+                cues.append((s0 + 0.05, "impact", 0.6))
+            else:
+                add(sfx_track, s0 + d - 0.8, riser(0.8, rng), 0.12)
         elif sc["type"] in ("line", "text", "why"):
             t = s0
             while t < s0 + d:
@@ -880,6 +898,8 @@ def soundtrack(spec, total, clips):
                 t += 1.25
         elif sc["type"] in ("end", "cta"):
             add(mus, s0, chord([50, 57, 62, 65, 69], 3.5, 0.9), 0.4)
+            if kit and sc["type"] == "cta":
+                cues.append((s0 + 0.4, "appear", 0.8))
     if not spec.get("music", True):
         mus[:] = 0  # règle de Tony : pas de musique synthétisée
     if spec.get("dynamic"):  # souffle bref sur chaque coupe
@@ -887,14 +907,18 @@ def soundtrack(spec, total, clips):
             ns, ln = shots(sc)
             for i in range(ns):
                 tc = sc["_start"] + i * ln
-                if tc > 0:
-                    add(sfx, tc - 0.06, whoosh(rng), 0.12)
+                if tc > 0 and kit and i > 0:
+                    cues.append((tc - 0.1, "whoosh", 0.6))
+                elif tc > 0 and not kit:
+                    add(sfx_track, tc - 0.06, whoosh(rng), 0.12)
+    if cues:
+        sfx_track += sfx.render(cues, n, SR, ref=np.max(np.abs(vox))) / 0.8  # le mélange multiplie les effets par 0,8
     # baisse la musique sous les voix
     env = np.abs(vox)
     win = int(0.15 * SR)
     env = np.convolve(env, np.ones(win) / win, mode="same")
     duck = 1 - 0.55 * np.clip(env / 0.03, 0, 1)
-    out = (mus * duck + sfx * (0.6 + 0.4 * duck)) * 0.8 + vox * 1.0
+    out = (mus * duck + sfx_track * (0.6 + 0.4 * duck)) * 0.8 + vox * 1.0
     fo = int(1.2 * SR)
     out[:n][-fo:] *= np.linspace(1, 0, fo)
     out = out[:int(total * SR)]
