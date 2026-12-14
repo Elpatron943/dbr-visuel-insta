@@ -1,0 +1,20 @@
+{
+ "punch": "Tu cèdes ? Il en redemande.",
+ "punch_say": "Si tu cèdes sans contrepartie, il te redemandera une remise.",
+ "why1": "Tu fais préciser, mais tu ouvres déjà la porte au rabais.",
+ "why2": "Tu obtiens sa cible avant de lâcher quoi que ce soit.",
+ "short": [
+  "Que souhaitez-vous améliorer dans l'offre ?",
+  "Quel montant pour dire oui aujourd'hui ?"
+ ],
+ "structure": "erreur coûteuse",
+ "score": 21,
+ "variantes_ecartees": [
+  "Une remise ? Il te teste. (vérité cachée, 20, même structure que le 25/12)",
+  "Un effort ? Garde ton prix. (contre-intuitif, 19)",
+  "Rabais offert, marge envolée. (conséquence, 18)",
+  "Il veut vraiment payer moins ? (question de doute, 17)"
+ ],
+ "plus2": "Tu connais enfin le chiffre qu'il vise.",
+ "manque2": "Tu ne demandes encore rien en échange."
+}

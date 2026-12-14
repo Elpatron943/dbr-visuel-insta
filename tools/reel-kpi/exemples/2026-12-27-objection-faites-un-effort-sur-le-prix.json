@@ -1,0 +1,113 @@
+{
+  "slug": "faites-un-effort-sur-le-prix",
+  "kicker": "LES RÉPONSES QUI FONT BASCULER",
+  "episode": "Épisode 12",
+  "voice": "fr-FR-Soleil:MAI-Voice-2-Flash",
+  "voices": {
+    "commercial": "fr-FR-Soleil:MAI-Voice-2-Flash",
+    "client": "fr-FR-HenriNeural"
+  },
+  "rate": "+4%",
+  "scenes": [
+    {
+      "type": "open",
+      "title": "Tu réponds encore :",
+      "card": "« Je comprends. Que souhaitez-vous améliorer dans l'offre ? »",
+      "card_size": 66,
+      "punch": "quand ton client te dit « Faites un effort sur le prix » ?",
+      "next": "Les plus avancés répondent autrement.",
+      "punch_seg": 1,
+      "next_seg": 2,
+      "say": [
+        "Tu réponds encore :",
+        {
+          "who": "commercial",
+          "text": "Je comprends. Que souhaitez-vous améliorer dans l'offre ?"
+        },
+        "Les plus avancés répondent autrement."
+      ]
+    },
+    {
+      "type": "level",
+      "gauge": true,
+      "stars": 1,
+      "label": "Impact faible",
+      "answer": "« Je comprends. Que souhaitez-vous améliorer dans l'offre ? »",
+      "why": "Tu fais préciser, mais tu ouvres déjà la porte au rabais.",
+      "answer_start": 0.2,
+      "say": [
+        "Impact faible.",
+        "Tu fais préciser, mais tu ouvres déjà la porte au rabais."
+      ]
+    },
+    {
+      "type": "level",
+      "gauge": true,
+      "stars": 2,
+      "label": "Sa décision commence à bouger",
+      "answer": "« Quel montant vous permettrait de dire oui aujourd'hui ? »",
+      "why": "Tu obtiens sa cible avant de lâcher quoi que ce soit.",
+      "plus": "Tu connais enfin le chiffre qu'il vise.",
+      "minus": "Tu ne demandes encore rien en échange.",
+      "say": [
+        "Celle-ci change déjà sa trajectoire.",
+        {
+          "who": "commercial",
+          "text": "Quel montant vous permettrait de dire oui aujourd'hui ?"
+        },
+        "Ce qu'elle t'apporte : tu connais enfin le chiffre qu'il vise.",
+        "Ce qu'il lui manque : tu ne demandes encore rien en échange."
+      ]
+    },
+    {
+      "type": "ladder",
+      "gauge": true,
+      "title": "De plus en plus d'impact",
+      "hidden": "Les 3 réponses des plus avancés : sous le lien",
+      "rows": [
+        [
+          1,
+          "Que souhaitez-vous améliorer dans l'offre ?",
+          true
+        ],
+        [
+          2,
+          "Quel montant pour dire oui aujourd'hui ?",
+          true
+        ],
+        [
+          3,
+          "Je peux étudier un geste si la durée ou le v",
+          false
+        ],
+        [
+          4,
+          "Qui valide ce geste chez vous et chez nous, ",
+          false
+        ],
+        [
+          5,
+          "Si j'obtiens ce geste, signez-vous cette sem",
+          false
+        ]
+      ],
+      "say": [
+        "Les trois qui font basculer sa décision,",
+        "celles des plus avancés, sont sous ce lien."
+      ]
+    },
+    {
+      "type": "close",
+      "line": "Et toi, ta réponse change-t-elle sa décision ?",
+      "sub": "Dis-le en commentaire",
+      "sub_seg": 1,
+      "site_seg": 1,
+      "site": "daily-business-review.com",
+      "cta": "Lien en bio",
+      "say": [
+        "Et toi, ta réponse change-t-elle sa décision ?",
+        "Dis-le en commentaire."
+      ]
+    }
+  ]
+}
