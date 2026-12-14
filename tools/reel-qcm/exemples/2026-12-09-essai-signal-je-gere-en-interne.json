@@ -1,0 +1,35 @@
+{
+ "kicker": "LE SIGNAL À NE PAS RATER",
+ "stake": "60 000 €",
+ "seed": 23,
+ "music": false,
+ "voices": {
+  "sarah": {"name": "fr-FR-Soleil:MAI-Voice-2-Flash", "rate": "+8%", "tempo": 1.0},
+  "client": {"name": "fr-FR-HenriNeural", "rate": "-4%", "tempo": 1.08}
+ },
+ "question": "Que doit répondre Sarah ?",
+ "answers": [
+  "« Parfait, je vous laisse la main. »",
+  "« Qui doit dire oui, à part vous, pour que ça signe ? »",
+  "« Je peux appeler votre directeur moi-même ? »",
+  "« Je vous envoie une présentation à lui transférer. »"
+ ],
+ "correct": 1,
+ "scenes": [
+  {"type": "title", "lines": ["Le signal", "à ne pas rater"], "sub": "Sarah, commerciale. 60 000 € presque signés.", "duration": 2.0},
+  {"type": "line", "voice_file": "02-client.wav", "offset": 0.2, "tail": 0.35,
+   "speaker": {"initial": "C", "name": "Le client", "role": "Responsable des opérations", "voice": "client", "side": "buyer"},
+   "text": "Pas besoin d'impliquer ma direction. Je gère en interne."},
+  {"type": "qcm", "appear": 2.0, "step": 0.4, "timer": 7, "lock": 0.7, "reveal": 1.1, "locked": 1, "prompt": "Ta réponse en commentaire"},
+  {"type": "line", "voice_file": "05-sarah.wav", "board": true, "top": 1050, "offset": 0.25, "tail": 0.4,
+   "speaker": {"initial": "S", "name": "Sarah", "role": "", "voice": "sarah", "side": "seller"},
+   "text": "Qui doit dire oui, à part vous, pour que ça signe ?"},
+  {"type": "text", "duration": 2.6, "y": 600, "items": [
+    {"text": "« Je gère en interne »", "size": 68},
+    {"text": "précède souvent un deal perdu.", "size": 60, "color": "gold", "gap": 40},
+    {"text": "Sans le décideur, pas de signature.", "size": 46, "heavy": false, "color": "grey"}]},
+  {"type": "cta", "duration": 5.0, "text": "Entraîne-toi sur ces situations", "blocks": [
+    {"title": "DBR Training", "free": "GRATUIT", "sub": "Sur iPhone et Android", "badges": true},
+    {"title": "Tes propres deals", "sub": "Teste-les sur daily-business-review.com"}]}
+ ]
+}

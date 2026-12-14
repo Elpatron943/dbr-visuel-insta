@@ -9,7 +9,7 @@ réseau injecté par le proxy sur l'hôte <région>.tts.speech.microsoft.com. R�
 (francecentral par défaut). Les fichiers voix sont gardés dans --voices pour ne pas les refaire.
 --draft remplace les voix absentes par du silence de durée estimée (contrôle du montage seulement).
 
-Images Pillow, musique et bruitages synthétisés par numpy (aucune piste tierce), assemblage ffmpeg.
+Images Pillow, effets sonores du kit earshot (tools/sfx, repli : bruitages numpy), pas de musique synthétisée, assemblage ffmpeg.
 Création originale : aucun nom, logo ni jingle d'émission existante.
 """
 import json
@@ -24,6 +24,9 @@ from xml.sax.saxutils import escape
 
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
+
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "sfx"))
+import sfx  # noqa: E402  (effets sonores du motion design, kit earshot)
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 FONTS = os.path.join(HERE, "..", "habillage", "fonts")
@@ -274,11 +277,125 @@ def draw_timer(img, remaining, total_s, a=1.0):
     d.text((cx - tw / 2, cy - f.size * 0.62), s, font=f, fill=fade(WHITE if not hot else RED, a))
 
 
+def mouth_envelope(sig):
+    """Ouverture de la bouche (0 à 1) image par image, tirée du volume de la voix."""
+    hop = SR // FPS
+    n = max(1, len(sig) // hop)
+    rms = np.array([np.sqrt(np.mean(sig[i * hop:(i + 1) * hop] ** 2)) for i in range(n)])
+    ref = np.percentile(rms, 90) or 1.0
+    x = np.clip((rms / ref - 0.12) / 0.88, 0, 1)
+    out = np.zeros(n)
+    v = 0.0
+    for i in range(n):  # ouverture rapide, fermeture un peu plus lente
+        v = x[i] if x[i] > v else v * 0.55 + x[i] * 0.45
+        out[i] = v
+    return out
+
+
+# Personnages dessinés (Tony, 9/12 : deux personnes qui se parlent, bouche naturelle,
+# rien ne bouge sans raison). Seuls la bouche et les paupières s'animent.
+CHAR = {
+    "seller": {"skin": (233, 190, 160), "hair": (52, 34, 26), "cloth": (38, 38, 46), "lapel": GOLD,
+               "shirt": (245, 240, 232), "long_hair": True},
+    "buyer": {"skin": (214, 168, 132), "hair": (88, 84, 82), "cloth": (52, 58, 74), "lapel": (40, 44, 58),
+              "shirt": (235, 238, 245), "tie": (120, 32, 40), "long_hair": False},
+    "buyer_f": {"skin": (198, 150, 118), "hair": (30, 26, 28), "cloth": (70, 52, 78), "lapel": (92, 70, 100),
+                "shirt": (238, 236, 240), "long_hair": True, "bob": True},
+}
+
+
+def draw_character(img, side, cx, cy, scale, mouth, blink, alpha=1.0):
+    """Buste centré sur (cx, cy) (centre du visage), hauteur du visage 220 * scale."""
+    c = CHAR[side]
+    side = side.split("_")[0]
+    S = 2  # suréchantillonnage pour des bords propres
+    bw, bh = int(560 * scale * S), int(700 * scale * S)
+    lay = Image.new("RGBA", (bw, bh), (0, 0, 0, 0))
+    d = ImageDraw.Draw(lay)
+    u = scale * S
+    ox, oy = bw / 2, 250 * u  # centre du visage dans le calque
+
+    def E(x0, y0, x1, y1, **kw):
+        d.ellipse([ox + x0 * u, oy + y0 * u, ox + x1 * u, oy + y1 * u], **kw)
+
+    # cheveux longs derrière
+    if c["long_hair"]:
+        bottom = 70 if c.get("bob") else 170
+        d.rounded_rectangle([ox - 128 * u, oy - 120 * u, ox + 128 * u, oy + bottom * u], radius=int(100 * u), fill=c["hair"])
+    # épaules et veste
+    d.rounded_rectangle([ox - 250 * u, oy + 165 * u, ox + 250 * u, oy + 460 * u], radius=int(120 * u), fill=c["cloth"])
+    d.polygon([(ox - 70 * u, oy + 170 * u), (ox + 70 * u, oy + 170 * u), (ox, oy + 320 * u)], fill=c["shirt"])
+    if c.get("tie"):
+        d.polygon([(ox - 16 * u, oy + 178 * u), (ox + 16 * u, oy + 178 * u), (ox + 24 * u, oy + 300 * u),
+                   (ox, oy + 330 * u), (ox - 24 * u, oy + 300 * u)], fill=c["tie"])
+    d.polygon([(ox - 70 * u, oy + 170 * u), (ox - 120 * u, oy + 200 * u), (ox - 8 * u, oy + 340 * u)], fill=c["lapel"])
+    d.polygon([(ox + 70 * u, oy + 170 * u), (ox + 120 * u, oy + 200 * u), (ox + 8 * u, oy + 340 * u)], fill=c["lapel"])
+    # cou
+    d.rounded_rectangle([ox - 40 * u, oy + 90 * u, ox + 40 * u, oy + 185 * u], radius=int(30 * u), fill=tuple(int(v * 0.9) for v in c["skin"]))
+    # oreilles et visage
+    E(-112, -10, -82, 50, fill=c["skin"])
+    E(82, -10, 112, 50, fill=c["skin"])
+    E(-100, -120, 100, 130, fill=c["skin"])
+    # cheveux du dessus
+    if c["long_hair"]:
+        d.chord([ox - 108 * u, oy - 132 * u, ox + 108 * u, oy + 40 * u], 180, 360, fill=c["hair"])
+        d.polygon([(ox - 104 * u, oy - 50 * u), (ox - 30 * u, oy - 70 * u), (ox - 104 * u, oy + 20 * u)], fill=c["hair"])
+    else:
+        d.chord([ox - 104 * u, oy - 128 * u, ox + 104 * u, oy + 10 * u], 180, 360, fill=c["hair"])
+        d.rectangle([ox - 104 * u, oy - 62 * u, ox - 86 * u, oy - 10 * u], fill=c["hair"])
+        d.rectangle([ox + 86 * u, oy - 62 * u, ox + 104 * u, oy - 10 * u], fill=c["hair"])
+    # sourcils
+    brow = tuple(int(v * 0.8) for v in c["hair"])
+    d.line([ox - 62 * u, oy - 30 * u, ox - 24 * u, oy - 34 * u], fill=brow, width=int(8 * u))
+    d.line([ox + 24 * u, oy - 34 * u, ox + 62 * u, oy - 30 * u], fill=brow, width=int(8 * u))
+    # yeux (clignement)
+    for ex in (-43, 43):
+        if blink:
+            d.line([ox + (ex - 14) * u, oy - 4 * u, ox + (ex + 14) * u, oy - 4 * u], fill=(40, 30, 30), width=int(5 * u))
+        else:
+            E(ex - 15, -16, ex + 15, 8, fill=(252, 252, 252))
+            E(ex - 9, -13, ex + 9, 5, fill=(48, 36, 30))
+            E(ex - 3, -10, ex + 2, -5, fill=(255, 255, 255))
+    # nez
+    d.line([ox, oy + 2 * u, ox - 6 * u, oy + 40 * u, ox + 4 * u, oy + 44 * u], fill=tuple(int(v * 0.8) for v in c["skin"]), width=int(4 * u), joint="curve")
+    # bouche : fermée = trait, ouverte = ovale sombre avec dents
+    mw = (34 - 6 * mouth) * u
+    mh = (4 + 34 * mouth) * u
+    my = oy + 76 * u
+    lip = (176, 92, 92) if side == "seller" else (150, 88, 80)
+    if mouth < 0.06:
+        d.arc([ox - mw, my - 10 * u, ox + mw, my + 8 * u], 20, 160, fill=lip, width=int(5 * u))
+    else:
+        d.ellipse([ox - mw, my - mh / 2, ox + mw, my + mh / 2], fill=(70, 24, 28), outline=lip, width=int(5 * u))
+        if mouth > 0.3:
+            d.rectangle([ox - mw * 0.6, my - mh / 2 + 3 * u, ox + mw * 0.6, my - mh / 2 + 9 * u], fill=(245, 245, 245))
+    lay = lay.resize((bw // S, bh // S), Image.LANCZOS)
+    if alpha < 1:
+        lay.putalpha(lay.getchannel("A").point(lambda v: int(v * alpha)))
+    img.paste(lay, (int(cx - bw / S / 2), int(cy - 250 * scale)), lay)
+
+
+def mouth_at(sc, lt):
+    env = sc.get("_env")
+    off, vd = sc["_voice"]
+    if env is None or not (off <= lt <= off + vd):
+        return 0.0
+    i = int((lt - off) * FPS)
+    return float(env[min(i, len(env) - 1)])
+
+
+def blink_at(lt, seed):
+    t = (lt + seed * 0.7) % 3.1
+    return t < 0.12
+
+
 def draw_speaker(img, sc, lt, dur, voice_dur, offset):
     d = ImageDraw.Draw(img)
     who = sc["speaker"]
     a = ease(lt / 0.35)
     top = sc.get("top", 640)
+    if sc.get("_chars"):
+        return draw_dialogue(img, sc, lt, dur, voice_dur, offset)
     # médaillon : initiale, pas de visage
     cx, cy, r = W / 2, top, 92
     col = GOLD if who.get("side") == "seller" else WHITE
@@ -322,17 +439,68 @@ def draw_speaker(img, sc, lt, dur, voice_dur, offset):
         ctext(d, y0 + len(lines) * lh + 30, sc["aside"], font(34, heavy=False), fade(GREY, a))
 
 
+def draw_dialogue(img, sc, lt, dur, voice_dur, offset):
+    """Les deux personnages face à face ; celui qui parle est net, l'autre écoute en retrait."""
+    d = ImageDraw.Draw(img)
+    who = sc["speaker"]
+    side = who.get("side", "buyer")
+    key = {"buyer": sc.get("_buyer", "buyer"), "seller": "seller"}
+    mouth = mouth_at(sc, lt)
+    if sc.get("board"):  # après le QCM : seul le personnage qui parle, sous le tableau
+        cy = sc.get("top", 1050) + 40
+        draw_character(img, key[side], W / 2, cy, 0.55, mouth, blink_at(lt, 1))
+        y0 = cy + 260
+    else:
+        cy = 640
+        other = "seller" if side == "buyer" else "buyer"
+        pos = {"buyer": W * 0.27, "seller": W * 0.73}
+        draw_character(img, key[other], pos[other], cy + 20, 0.72, 0.0, blink_at(lt, 2), alpha=0.45)
+        draw_character(img, key[side], pos[side], cy, 0.82, mouth, blink_at(lt, 1))
+        nx = pos[side]
+        f1, f2 = font(40), font(28, heavy=False)
+        tw = d.textlength(who["name"], font=f1)
+        d.text((nx - tw / 2, cy + 400), who["name"], font=f1, fill=GOLD if side == "seller" else WHITE)
+        if who.get("role"):
+            tw = d.textlength(who["role"], font=f2)
+            d.text((nx - tw / 2, cy + 450), who["role"], font=f2, fill=GREY)
+        y0 = cy + 540
+    # sous-titres mot à mot
+    fnt = font(64)
+    lines = wrap(d, sc["text"], fnt, W - 2 * M - 20)
+    lh = 82
+    words = sc["text"].split(" ")
+    weights = np.cumsum([len(w) + 2 for w in words])
+    p = clamp((lt - offset) / max(voice_dur, 0.1))
+    spoken = np.searchsorted(weights / weights[-1], p, side="right") if p > 0 else 0
+    if lt > offset + voice_dur:
+        spoken = len(words)
+    i = 0
+    for li, ln in enumerate(lines):
+        x = (W - d.textlength(ln, font=fnt)) / 2
+        for w in ln.split(" "):
+            c = WHITE if i < spoken else (60, 60, 68)
+            if i == spoken - 1 and lt <= offset + voice_dur:
+                c = GOLD
+            d.text((x, y0 + li * lh), w, font=fnt, fill=c)
+            x += d.textlength(w + " ", font=fnt)
+            i += 1
+
+
 # ---------------------------------------------------------------- scènes
 
 def scene_title(img, sc, lt, dur):
     d = ImageDraw.Draw(img)
-    f1 = font(124)
+    size = sc.get("size", 124)
+    f1 = font(size)
     lines = sc["lines"]
     y = 620
+    fast = 0.5 if not sc.get("say") else 0.25
     for i, ln in enumerate(lines):
-        p = ease((lt - 0.15 * i) / 0.5)
+        p = ease((lt - 0.15 * i) / fast)
         col = GOLD if i == len(lines) - 1 else WHITE
-        ctext(d, y + i * 140 + (1 - p) * 50, ln, f1, fade(col, p))
+        ctext(d, y + i * int(size * 1.13) + (1 - p) * 50, ln, f1, fade(col, p))
+    if not sc.get("sub"):
+        return
     p = ease((lt - 0.6) / 0.5)
     f2 = font(44, heavy=False)
     for i, ln in enumerate(wrap(d, sc["sub"], f2, W - 2 * M)):
@@ -443,6 +611,9 @@ def scene_end(img, sc, lt, dur, logo_big):
 
 def build_timeline(spec, voices_dir, draft):
     os.makedirs(voices_dir, exist_ok=True)
+    for sc in spec["scenes"]:
+        sc["_chars"] = bool(spec.get("characters"))
+        sc["_buyer"] = "buyer_f" if spec.get("buyer_gender") == "f" else "buyer"
     voices = spec["voices"]
     clips = []  # (start, signal)
     t = 0.0
@@ -461,8 +632,18 @@ def build_timeline(spec, voices_dir, draft):
                 sig = read_wav(path, sc.get("tempo", v.get("tempo", 1.0))) * v.get("gain", 1.0)
             off = sc.get("offset", 0.45)
             sc["_voice"] = (off, len(sig) / SR)
+            sc["_env"] = mouth_envelope(sig)
             clips.append((t + off, sig))
             sc["_dur"] = off + len(sig) / SR + sc.get("tail", 0.9)
+        elif sc["type"] == "title" and sc.get("say"):
+            # accroche dite par la narratrice (voix de Sarah)
+            v = voices[sc.get("voice", "sarah")]
+            path = os.path.join(voices_dir, f"{idx:02d}-accroche.wav")
+            if not os.path.exists(path) and not draft:
+                tts(sc["say"], v["name"], path, v.get("rate", "0%"))
+            sig = read_wav(path, v.get("tempo", 1.0)) if os.path.exists(path) else np.zeros(int(SR * 1.2))
+            clips.append((t + 0.1, sig))
+            sc["_dur"] = max(sc.get("duration", 1.0), 0.1 + len(sig) / SR + 0.15)
         elif sc["type"] == "qcm":
             sc["_dur"] = sc["appear"] + sc["timer"] + sc["lock"] + sc["reveal"]
         else:
@@ -483,6 +664,40 @@ def board_state(sc, lt, n):
     return st
 
 
+# Mode « dynamic » (Tony, 9/12) : plans très courts. Chaque scène est découpée en plans
+# de SHOT secondes, coupe franche entre deux plans, cadrage qui change (plan large,
+# serré), zoom doux. Pas de flash (Tony, 9/12 : trop agressif).
+SHOT = 1.7
+FRAMING = {"title": [1.0, 1.06], "line": [1.0, 1.05, 1.025], "text": [1.0, 1.05],
+           "why": [1.0, 1.1], "qcm": [1.0, 1.03], "cta": [1.0], "end": [1.0]}
+
+
+def shots(sc):
+    n = max(1, int(round(sc["_dur"] / SHOT)))
+    return n, sc["_dur"] / n
+
+
+def camera(img, sc, lt):
+    n, ln = shots(sc)
+    i = min(n - 1, int(lt / ln))
+    slt = lt - i * ln
+    levels = FRAMING.get(sc["type"], [1.0])
+    z = levels[i % len(levels)]
+    z *= 1 + 0.008 * slt + 0.012 * (1 - ease(slt / 0.3))
+    if sc["type"] == "qcm" and sc["appear"] <= lt < sc["appear"] + sc["timer"]:
+        rem = sc["timer"] - (lt - sc["appear"])
+        if rem <= 3:  # le cadre se resserre sur les dernières secondes
+            z *= 1 + 0.008 * (3 - rem)
+    if z > 1.001:
+        cx = W / 2 + (0 if i % 3 == 0 else (24 if i % 2 else -24))
+        cy = H * 0.47
+        w, h = W / z, H / z
+        x0 = min(max(cx - w / 2, 0), W - w)
+        y0 = min(max(cy - h / 2, 0), H - h)
+        img = img.resize((W, H), Image.BICUBIC, box=(x0, y0, x0 + w, y0 + h))
+    return img
+
+
 def render_frame(spec, ctx, t, total):
     scenes = spec["scenes"]
     k = max(i for i, s in enumerate(scenes) if s["_start"] <= t + 1e-9)
@@ -497,8 +712,10 @@ def render_frame(spec, ctx, t, total):
         rem = sc["timer"] - (lt - sc["appear"])
         if rem <= 3:
             beat = rem - math.floor(rem)
-            img = Image.blend(img, ctx["tense"], 0.6 * beat ** 2)
-    chrome(img, ctx["logo"], spec, t, total)
+            img = Image.blend(img, ctx["tense"], (0.2 if spec.get("dynamic") else 0.6) * beat ** 2)
+    dyn = spec.get("dynamic")
+    if not dyn:
+        chrome(img, ctx["logo"], spec, t, total)
     n = len(spec["answers"])
     if sc["type"] == "title":
         scene_title(img, sc, lt, dur)
@@ -529,6 +746,10 @@ def render_frame(spec, ctx, t, total):
             letter = "ABCD"[sc["locked"]]
             msg = "Réponse " + letter + ", verrouillée." if "reveal" not in st else "Bonne réponse : " + "ABCD"[spec["correct"]]
             ctext(d, 1450, msg, font(56), GOLD)
+    if dyn:
+        img = camera(img, sc, lt)
+        chrome(img, ctx["logo"], spec, t, total)
+        return img
     # fondu entre scènes
     if dur - lt < 0.25 and k < len(scenes) - 1 and not sc.get("cut"):
         img = Image.blend(img, ctx["calm"], ease((0.25 - (dur - lt)) / 0.25))
@@ -586,11 +807,19 @@ def riser(dur, rng):
     return (0.6 * n + 0.4 * sweep) * (s / dur) ** 2
 
 
+def whoosh(rng, dur=0.22):
+    m = int(dur * SR)
+    x = rng.standard_normal(m)
+    x = np.convolve(x, np.ones(9) / 9, mode="same")
+    env = np.sin(np.linspace(0, np.pi, m)) ** 2
+    return x * env * 0.5
+
+
 def soundtrack(spec, total, clips):
     rng = np.random.default_rng(spec.get("seed", 7))
     n = int(total * SR) + SR
     mus = np.zeros(n)
-    sfx = np.zeros(n)
+    sfx_track = np.zeros(n)
     vox = np.zeros(n)
     for st, sig in clips:
         add(vox, st, sig)
@@ -614,6 +843,9 @@ def soundtrack(spec, total, clips):
         if sc["type"] in ("why", "end", "cta"):
             lvl[a:b] = 0.5
     mus += drone * lvl[:n]
+    # effets du kit earshot (tools/sfx) : sobres, à la place des bruitages synthétisés
+    kit = sfx.available() and spec.get("sfx", True)
+    cues = sfx.transitions(scenes, g=0.8) if kit else []
     # pulsation : battements plus serrés à l'approche du verrouillage
     for sc in scenes:
         s0, d = sc["_start"], sc["_dur"]
@@ -627,8 +859,13 @@ def soundtrack(spec, total, clips):
             # une seconde = un tic, plus fort sur la fin
             for k in range(int(tm)):
                 tk = s0 + ap + k
-                add(sfx, tk, tick(rng, True), 0.25 + 0.04 * k)
-                add(sfx, tk + 0.5, tick(rng, False), 0.12 + 0.02 * k)
+                if kit:
+                    cues += [(tk, "tick", 0.75 + 0.06 * k), (tk + 0.5, "tock", 0.6 + 0.05 * k)]
+                else:
+                    add(sfx_track, tk, tick(rng, True), 0.25 + 0.04 * k)
+                    add(sfx_track, tk + 0.5, tick(rng, False), 0.12 + 0.02 * k)
+            if kit:  # les réponses qui s'affichent, une à une
+                cues += [(s0 + 0.5 + sc.get("step", 0.55) * i, "pop", 0.6) for i in range(len(spec["answers"]))]
             # arpège qui monte
             notes = [62, 65, 69, 72, 74, 77, 81]
             t, step, i = s0 + 0.2, 0.25, 0
@@ -637,16 +874,23 @@ def soundtrack(spec, total, clips):
                 add(mus, t, tone(midi(notes[i % len(notes)] + (12 if prog > 0.6 else 0)), 0.3, 9), 0.06 + 0.06 * prog)
                 t += step * (1 - 0.45 * prog)
                 i += 1
-            add(sfx, s0 + ap + tm - 2.2, riser(2.2, rng), 0.25)
             # verrouillage : impact, puis révélation : accord majeur lumineux
-            add(sfx, s0 + ap + tm, kick(1.0), 0.9)
-            add(sfx, s0 + ap + tm, chord([38, 45, 50], 1.2, 2.5), 0.5)
+            if kit:
+                cues += [(s0 + ap + tm, "riser", 1.0, "end"), (s0 + ap + tm, "impact", 1.0),
+                         (s0 + ap + tm + lk, "success", 1.0)]
+            else:
+                add(sfx_track, s0 + ap + tm - 2.2, riser(2.2, rng), 0.25)
+                add(sfx_track, s0 + ap + tm, kick(1.0), 0.9)
+                add(sfx_track, s0 + ap + tm, chord([38, 45, 50], 1.2, 2.5), 0.5)
             add(mus, s0 + ap + tm + lk, chord([62, 66, 69, 74, 78], 3.0, 1.2), 0.5)
             add(mus, s0 + ap + tm + lk, chord([50, 57], 3.0, 1.0), 0.4)
         elif sc["type"] == "title":
             add(mus, s0, kick(1.0), 0.8)
             add(mus, s0, chord([50, 53, 57, 62], 2.5, 1.4), 0.45)
-            add(sfx, s0 + d - 0.8, riser(0.8, rng), 0.12)
+            if kit:
+                cues.append((s0 + 0.05, "impact", 0.6))
+            else:
+                add(sfx_track, s0 + d - 0.8, riser(0.8, rng), 0.12)
         elif sc["type"] in ("line", "text", "why"):
             t = s0
             while t < s0 + d:
@@ -654,12 +898,27 @@ def soundtrack(spec, total, clips):
                 t += 1.25
         elif sc["type"] in ("end", "cta"):
             add(mus, s0, chord([50, 57, 62, 65, 69], 3.5, 0.9), 0.4)
+            if kit and sc["type"] == "cta":
+                cues.append((s0 + 0.4, "appear", 0.8))
+    if not spec.get("music", True):
+        mus[:] = 0  # règle de Tony : pas de musique synthétisée
+    if spec.get("dynamic"):  # souffle bref sur chaque coupe
+        for sc in scenes:
+            ns, ln = shots(sc)
+            for i in range(ns):
+                tc = sc["_start"] + i * ln
+                if tc > 0 and kit and i > 0:
+                    cues.append((tc - 0.1, "whoosh", 0.6))
+                elif tc > 0 and not kit:
+                    add(sfx_track, tc - 0.06, whoosh(rng), 0.12)
+    if cues:
+        sfx_track += sfx.render(cues, n, SR, ref=np.max(np.abs(vox))) / 0.8  # le mélange multiplie les effets par 0,8
     # baisse la musique sous les voix
     env = np.abs(vox)
     win = int(0.15 * SR)
     env = np.convolve(env, np.ones(win) / win, mode="same")
     duck = 1 - 0.55 * np.clip(env / 0.03, 0, 1)
-    out = (mus * duck + sfx * (0.6 + 0.4 * duck)) * 0.8 + vox * 1.0
+    out = (mus * duck + sfx_track * (0.6 + 0.4 * duck)) * 0.8 + vox * 1.0
     fo = int(1.2 * SR)
     out[:n][-fo:] *= np.linspace(1, 0, fo)
     out = out[:int(total * SR)]

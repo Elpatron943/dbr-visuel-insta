@@ -1,0 +1,119 @@
+{
+ "kicker": "LE SIGNAL À NE PAS RATER",
+ "stake": "64 000 €",
+ "seed": 1212,
+ "music": false,
+ "voices": {
+  "sarah": {
+   "name": "fr-FR-Soleil:MAI-Voice-2-Flash",
+   "rate": "+10%",
+   "tempo": 1.0
+  },
+  "client": {
+   "name": "fr-FR-HenriNeural",
+   "rate": "+4%",
+   "tempo": 1.08
+  }
+ },
+ "question": "Que doit répondre Sarah ?",
+ "answers": [
+  "« Je vous rappelle en janvier. »",
+  "« Pourquoi pas avant Noël ? Le prix monte en janvier. »",
+  "« Que doit-il se passer d'ici là pour que ce soit sûr ? »",
+  "« Parfait, je le note comme signé. »"
+ ],
+ "correct": 2,
+ "scenes": [
+  {
+   "type": "title",
+   "lines": [
+    "« C'est sûr » ?",
+    "Ton deal glisse."
+   ],
+   "sub": "",
+   "duration": 1.0,
+   "size": 100,
+   "say": "C'est sûr ? Ton deal glisse."
+  },
+  {
+   "type": "line",
+   "offset": 0.1,
+   "tail": 0.25,
+   "speaker": {
+    "initial": "C",
+    "name": "La cliente",
+    "role": "Directrice des opérations",
+    "voice": "client",
+    "side": "buyer"
+   },
+   "text": "Le directeur a dit oui. On signe en janvier, c'est sûr."
+  },
+  {
+   "type": "qcm",
+   "appear": 1.4,
+   "step": 0.25,
+   "timer": 5,
+   "lock": 0.5,
+   "reveal": 0.8,
+   "locked": 0,
+   "prompt": "Ta réponse en commentaire"
+  },
+  {
+   "type": "line",
+   "board": true,
+   "top": 1050,
+   "offset": 0.15,
+   "tail": 0.3,
+   "speaker": {
+    "initial": "S",
+    "name": "Sarah",
+    "role": "",
+    "voice": "sarah",
+    "side": "seller"
+   },
+   "text": "Que doit-il se passer d'ici là pour que ce soit sûr ?"
+  },
+  {
+   "type": "text",
+   "duration": 2.4,
+   "y": 600,
+   "items": [
+    {
+     "text": "« C'est sûr »",
+     "size": 60
+    },
+    {
+     "text": "n'est pas une date.",
+     "size": 52,
+     "color": "gold",
+     "gap": 40
+    },
+    {
+     "text": "Fais décrire chaque étape.",
+     "size": 44,
+     "heavy": false,
+     "color": "grey"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "duration": 4.0,
+   "text": "Entraîne-toi sur ces situations",
+   "blocks": [
+    {
+     "title": "DBR Training",
+     "free": "GRATUIT",
+     "sub": "Sur iPhone et Android",
+     "badges": true
+    },
+    {
+     "title": "Tes propres deals",
+     "sub": "Teste-les sur daily-business-review.com"
+    }
+   ]
+  }
+ ],
+ "characters": true,
+ "buyer_gender": "f"
+}

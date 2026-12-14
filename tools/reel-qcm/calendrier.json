@@ -61,7 +61,7 @@
   "interlocuteur": "",
   "situation": "« Votre concurrent a une fonction que vous n'avez pas. »",
   "bonne_reponse": "« Qu'est-ce que cette fonction vous permettrait de faire ? »",
-  "statut": "prévu"
+  "statut": "remplacé : article de la veille (pilotage commercial), variante Devinez le chiffre ; situation prévue reportée"
  },
  {
   "date": "2026-12-11",
@@ -74,10 +74,10 @@
  {
   "date": "2026-12-12",
   "etape": "Closing",
-  "interlocuteur": "",
+  "interlocuteur": "Directrice des opérations",
   "situation": "« On signe en janvier, c'est sûr. »",
   "bonne_reponse": "« Qu'est-ce qui doit se passer d'ici là pour que ce soit sûr ? »",
-  "statut": "prévu"
+  "statut": "fait : scène de l'article de la veille (MEDDIC, circuit de signature), série Le signal à ne pas rater"
  },
  {
   "date": "2026-12-13",
@@ -85,15 +85,15 @@
   "interlocuteur": "",
   "situation": "Un deal stagne depuis 60 jours, le commercial veut le garder.",
   "bonne_reponse": "« Qu'a fait le client, lui, depuis 60 jours ? »",
-  "statut": "prévu"
+  "statut": "fait : scène de l'article de la veille (closing, « on doit encore réfléchir »), à la place de la situation Pilotage prévue"
  },
  {
   "date": "2026-12-14",
   "etape": "Prospection",
-  "interlocuteur": "",
+  "interlocuteur": "Directeur technique",
   "situation": "« On a déjà un prestataire, ça se passe bien. »",
   "bonne_reponse": "« Tant mieux. Si vous pouviez changer une seule chose chez lui, ce serait quoi ? »",
-  "statut": "prévu"
+  "statut": "fait : situation prévue, reliée à l'article de la veille (cycle de vente, date de fin du contrat en place)"
  },
  {
   "date": "2026-12-15",

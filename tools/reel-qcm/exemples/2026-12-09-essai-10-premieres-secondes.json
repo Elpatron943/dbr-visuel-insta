@@ -1,0 +1,35 @@
+{
+ "kicker": "LES 10 PREMIÈRES SECONDES",
+ "stake": "Appel à froid",
+ "seed": 31,
+ "music": false,
+ "voices": {
+  "sarah": {"name": "fr-FR-Soleil:MAI-Voice-2-Flash", "rate": "+8%", "tempo": 1.0},
+  "client": {"name": "fr-FR-HenriNeural", "rate": "+2%", "tempo": 1.08}
+ },
+ "question": "Que doit dire Sarah ?",
+ "answers": [
+  "« Je vous présente rapidement notre solution de planification. »",
+  "« Je vous rappelle quand vous aurez plus de temps ? »",
+  "« Vos chefs d'équipe refont-ils encore les plannings à la main le lundi ? »",
+  "« Je vous envoie un mail, ce sera plus simple. »"
+ ],
+ "correct": 2,
+ "scenes": [
+  {"type": "title", "lines": ["Les 10 premières", "secondes"], "sub": "Sarah appelle un directeur logistique. Il décroche.", "duration": 1.4},
+  {"type": "line", "offset": 0.15, "tail": 0.35,
+   "speaker": {"initial": "C", "name": "Le prospect", "role": "Directeur logistique", "voice": "client", "side": "buyer"},
+   "text": "Oui ? C'est pour quoi ? J'ai deux minutes."},
+  {"type": "qcm", "appear": 2.0, "step": 0.4, "timer": 7, "lock": 0.7, "reveal": 1.1, "locked": 2, "prompt": "Ta réponse en commentaire"},
+  {"type": "line", "board": true, "top": 1050, "offset": 0.25, "tail": 0.4,
+   "speaker": {"initial": "S", "name": "Sarah", "role": "", "voice": "sarah", "side": "seller"},
+   "text": "Vos chefs d'équipe refont-ils encore les plannings à la main le lundi ?"},
+  {"type": "text", "duration": 2.8, "y": 600, "items": [
+    {"text": "Son problème d'abord.", "size": 68},
+    {"text": "Ton produit attendra.", "size": 60, "color": "gold", "gap": 40},
+    {"text": "Une question qu'il reconnaît le garde en ligne.", "size": 42, "heavy": false, "color": "grey"}]},
+  {"type": "cta", "duration": 5.0, "text": "Entraîne-toi sur ces situations", "blocks": [
+    {"title": "DBR Training", "free": "GRATUIT", "sub": "Sur iPhone et Android", "badges": true},
+    {"title": "Tes propres deals", "sub": "Teste-les sur daily-business-review.com"}]}
+ ]
+}

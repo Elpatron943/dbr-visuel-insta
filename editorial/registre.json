@@ -1,20 +1,172 @@
 [
-  {
-    "date": "2026-12-04",
-    "format": "article",
-    "theme": "Qualification MEDDIC",
-    "sujet": "MEDDIC metrics : chiffrer le gain avec le client",
-    "requete": "meddic metrics",
-    "slug": "meddic-metrics",
-    "url": "https://daily-business-review.com/blog/meddic-metrics"
-  },
-  {
-    "date": "2026-12-05",
-    "format": "carrousel",
-    "theme": "Qualification MEDDIC",
-    "sujet": "MEDDIC metrics : chiffrer le gain avec le client",
-    "slug": "meddic-metrics",
-    "accroche": "« Ils vont gagner du temps. » Ce n'est pas un Metrics.",
-    "dossier": "a-publier/2026-12-05-ce-nest-pas-un-metrics (branche claude/project-thread-ut7eie)"
-  }
+ {
+  "date": "2026-12-04",
+  "format": "article",
+  "theme": "Qualification MEDDIC",
+  "sujet": "MEDDIC metrics : chiffrer le gain avec le client",
+  "requete": "meddic metrics",
+  "slug": "meddic-metrics",
+  "url": "https://daily-business-review.com/blog/meddic-metrics"
+ },
+ {
+  "date": "2026-12-05",
+  "format": "carrousel",
+  "theme": "Qualification MEDDIC",
+  "sujet": "MEDDIC metrics : chiffrer le gain avec le client",
+  "slug": "meddic-metrics",
+  "accroche": "« Ils vont gagner du temps. » Ce n'est pas un Metrics.",
+  "dossier": "a-publier/2026-12-05-ce-nest-pas-un-metrics (branche claude/project-thread-ut7eie)"
+ },
+ {
+  "date": "2026-12-06",
+  "format": "carrousel",
+  "theme": "Pipeline commercial",
+  "sujet": "Calcul du chiffre d'affaires et prévision du pipeline",
+  "slug": "calcul-chiffre-d-affaires",
+  "accroche": "Ton pipeline dit 215 000 euros. Ta prévision en dit 91 500.",
+  "dossier": "a-publier/2026-12-06-ta-prevision-en-dit-91500 (branche claude/project-thread-ut7eie)"
+ },
+ {
+  "date": "2026-12-07",
+  "format": "carrousel",
+  "theme": "Argumentation et objections",
+  "sujet": "Traitement des objections prix en B2B",
+  "slug": "objections-prix-b2b",
+  "accroche": "10 % de remise. 25 % de marge en moins.",
+  "dossier": "a-publier/2026-12-07-dix-pour-cent-de-remise (branche claude/project-thread-ut7eie)"
+ },
+ {
+  "date": "2026-12-08",
+  "format": "carrousel",
+  "theme": "Qualification MEDDIC",
+  "sujet": "MEDDIC dans le processus de vente : un critère par étape du pipeline",
+  "slug": "meddic-processus-de-vente",
+  "accroche": "Ton deal est en négociation. Le client, lui, ne l'est pas.",
+  "dossier": "a-publier/2026-12-08-le-client-ne-lest-pas (branche claude/project-thread-ut7eie)"
+ },
+ {
+  "date": "2026-12-09",
+  "format": "carrousel",
+  "theme": "Découverte client",
+  "sujet": "Questions ouvertes en vente : les poser et savoir quand fermer",
+  "slug": "questions-ouvertes-decouverte-client",
+  "accroche": "Ta question commence ouverte. Elle finit par un oui.",
+  "dossier": "a-publier/2026-12-09-elle-finit-par-un-oui (branche claude/project-thread-ut7eie)"
+ },
+ {
+  "date": "2026-12-09",
+  "format": "réel",
+  "theme": "Découverte client",
+  "sujet": "Questions ouvertes en vente : les poser et savoir quand fermer",
+  "slug": "questions-ouvertes-decouverte-client",
+  "accroche": "Le planning ? Un fichier. Ça tourne, à peu près.",
+  "situation": "Le directeur d'usine minimise son problème de planning en découverte.",
+  "bonne_reponse": "Racontez-moi la dernière fois où il n'a pas suffi.",
+  "variante": "QCM (scène de l'article)",
+  "dossier": "a-publier/2026-12-09-reel-qcm-ca-tourne-a-peu-pres (branche claude/project-thread-rhijjt)"
+ },
+ {
+  "date": "2026-12-10",
+  "format": "carrousel",
+  "theme": "Management commercial",
+  "sujet": "Pilotage commercial : 5 étapes, 3 rituels et les indicateurs par niveau",
+  "slug": "pilotage-commercial-indicateurs",
+  "accroche": "Le chiffre d'affaires arrive trop tard pour piloter.",
+  "dossier": "a-publier/2026-12-10-arrive-trop-tard-pour-piloter (branche claude/project-thread-ut7eie)"
+ },
+ {
+  "date": "2026-12-10",
+  "format": "réel",
+  "sujet": "Pilotage commercial : 5 étapes, 3 rituels et les indicateurs par niveau",
+  "slug": "pilotage-commercial-indicateurs",
+  "accroche": "Ton équipe ne vend presque pas.",
+  "situation": "Le commercial à sa manager : « Vendre ? Je passe mes journées à remplir des tableaux. » Quelle part de la semaine passe-t-on à vendre ?",
+  "bonne_reponse": "40 % (Salesforce, State of Sales)",
+  "variante": "Devinez le chiffre (chiffre d'autorité de la semaine)",
+  "dossier": "a-publier/2026-12-10-reel-qcm-quarante-pour-cent-a-vendre (branche claude/project-thread-rhijjt)"
+ },
+ {
+  "date": "2026-12-11",
+  "format": "réel",
+  "theme": "Tableau de bord et KPI",
+  "sujet": "Taux de transformation commercial : la formule, le calcul par étape et un exemple B2B",
+  "slug": "taux-de-transformation-indicateur",
+  "accroche": "Ta proposition meurt en interne.",
+  "situation": "Le directeur industriel : « Votre proposition est intéressante. Je dois la présenter en interne. »",
+  "bonne_reponse": "Qui signe, et peut-on la lui présenter ensemble ?",
+  "variante": "QCM (scène de l'article)",
+  "dossier": "a-publier/2026-12-11-reel-qcm-je-dois-la-presenter-en-interne (branche claude/project-thread-rhijjt)"
+ },
+ {
+  "date": "2026-12-11",
+  "format": "carrousel",
+  "theme": "Tableau de bord et KPI",
+  "sujet": "Taux de transformation commercial : la formule et le calcul par étape",
+  "slug": "taux-de-transformation-indicateur",
+  "accroche": "Tes deals ne se perdent pas en négociation.",
+  "dossier": "a-publier/2026-12-11-pas-en-negociation (branche claude/project-thread-ut7eie)"
+ },
+ {
+  "date": "2026-12-12",
+  "format": "carrousel",
+  "theme": "Qualification MEDDIC",
+  "sujet": "MEDDIC : les 7 erreurs fréquentes qui faussent la qualification",
+  "slug": "meddic-sales-erreurs",
+  "accroche": "Ta grille MEDDIC est toute verte. Ton deal recule quand même.",
+  "dossier": "a-publier/2026-12-12-grille-toute-verte (branche claude/project-thread-ut7eie)"
+ },
+ {
+  "date": "2026-12-12",
+  "format": "réel",
+  "theme": "Qualification MEDDIC",
+  "sujet": "MEDDIC sales : les 7 erreurs fréquentes qui faussent la qualification",
+  "slug": "meddic-sales-erreurs",
+  "accroche": "« C'est sûr » ? Ton deal glisse.",
+  "situation": "La directrice des opérations : « Le directeur a dit oui. On signe en janvier, c'est sûr. »",
+  "bonne_reponse": "Que doit-il se passer d'ici là pour que ce soit sûr ?",
+  "variante": "QCM, série Le signal à ne pas rater (scène de l'article)",
+  "dossier": "a-publier/2026-12-12-reel-qcm-on-signe-en-janvier (branche claude/project-thread-rhijjt)"
+ },
+ {
+  "date": "2026-12-13",
+  "format": "carrousel",
+  "theme": "Argumentation et objections",
+  "sujet": "Closing commercial : 6 techniques pour conclure une vente B2B",
+  "slug": "closing-commercial-techniques-objections",
+  "accroche": "Ton client n'hésite pas sur le prix. Il a peur de se tromper.",
+  "dossier": "a-publier/2026-12-13-peur-de-se-tromper (branche claude/project-thread-ut7eie)"
+ },
+ {
+  "date": "2026-12-13",
+  "format": "réel",
+  "theme": "Argumentation et objections",
+  "sujet": "Closing commercial : 6 techniques pour conclure une vente B2B",
+  "slug": "closing-commercial-techniques-objections",
+  "accroche": "Ne renvoie surtout pas ta démo.",
+  "situation": "Le directeur financier : « C'est bien, mais on doit encore réfléchir. »",
+  "bonne_reponse": "Sur quoi précisément : le besoin, la solution ou le moment ?",
+  "variante": "QCM (scène de l'article)",
+  "dossier": "a-publier/2026-12-13-reel-qcm-on-doit-encore-reflechir (branche claude/project-thread-rhijjt)"
+ },
+ {
+  "date": "2026-12-14",
+  "format": "carrousel",
+  "theme": "Pipeline commercial",
+  "sujet": "Cycle de vente B2B : les 5 étapes, la durée et les causes qui l'allongent",
+  "slug": "cycle-de-vente-b2b-pipeline",
+  "accroche": "Ton deal a perdu trois mois sur une question jamais posée.",
+  "dossier": "a-publier/2026-12-14-question-jamais-posee (branche claude/project-thread-ut7eie)"
+ },
+ {
+  "date": "2026-12-14",
+  "format": "réel",
+  "theme": "Pipeline commercial",
+  "sujet": "Cycle de vente B2B : les 5 étapes, la durée et pourquoi il s'allonge",
+  "slug": "cycle-de-vente-b2b-pipeline",
+  "accroche": "Tu as perdu avant de parler.",
+  "situation": "Le directeur technique, en prospection : « On a déjà un prestataire, ça se passe bien. »",
+  "bonne_reponse": "Tant mieux. Quand son contrat se termine, que voudriez-vous changer ?",
+  "variante": "QCM (scène de l'article, situation prévue au calendrier)",
+  "dossier": "a-publier/2026-12-14-reel-qcm-on-a-deja-un-prestataire (branche claude/project-thread-rhijjt)"
+ }
 ]
