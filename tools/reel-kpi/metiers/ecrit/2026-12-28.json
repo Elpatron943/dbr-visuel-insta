@@ -1,0 +1,15 @@
+{
+ "metier": "DSI",
+ "metier_say": "un DSI",
+ "kpi_say": "Ses projets livrés à temps : cinquante-cinq pour cent, pour un objectif de quatre-vingts.",
+ "question": "« Quel projet est en retard à cause d'une intégration, et combien cela a-t-il coûté ? »",
+ "question_say": "La question à lui poser : quel projet est en retard à cause d'une intégration ? Et combien cela a-t-il coûté ?",
+ "reveal": [
+  "Satisfaction des métiers",
+  "Coût par utilisateur"
+ ],
+ "reveal_say": [
+  "La note que lui donnent les directions.",
+  "Ce que lui coûte chaque salarié équipé."
+ ]
+}

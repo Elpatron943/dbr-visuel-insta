@@ -1,0 +1,91 @@
+{
+  "slug": "kpi-dsi",
+  "kicker": "UN KPI, UN MÉTIER",
+  "episode": "Métier 11/72",
+  "voice": "fr-FR-Soleil:MAI-Voice-2-Flash",
+  "rate": "+12%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Tu veux signer avec un DSI ?",
+      "card": "Ta solution",
+      "punch": "Il s'en fout.",
+      "next": "Voici ce qui l'intéresse",
+      "say": [
+        "Tu veux signer avec un DSI ?",
+        "Il se fout de ta solution.",
+        "Voici ce qui l'intéresse."
+      ]
+    },
+    {
+      "type": "kpi",
+      "name": "Portefeuille livré",
+      "what": "Projets terminés à temps",
+      "value": 55.0,
+      "decimals": 0,
+      "unit": "% à temps",
+      "target": "Objectif 80 %",
+      "alert": "Alerte sous 50 %",
+      "fill": 0.69,
+      "status": "À surveiller",
+      "say": "Ses projets livrés à temps : cinquante-cinq pour cent, pour un objectif de quatre-vingts."
+    },
+    {
+      "type": "ask",
+      "title": "La question à lui poser",
+      "question": "« Quel projet est en retard à cause d'une intégration, et combien cela a-t-il coûté ? »",
+      "say": "La question à lui poser : quel projet est en retard à cause d'une intégration ? Et combien cela a-t-il coûté ?"
+    },
+    {
+      "type": "grid",
+      "title": "Ses 6 KPI",
+      "tiles": [
+        [
+          "Portefeuille livré",
+          "55 % à temps",
+          1
+        ],
+        [
+          "Satisfaction des métiers",
+          "6,2 sur 10",
+          2
+        ],
+        [
+          "Coût par utilisateur",
+          "5 300 €",
+          3
+        ],
+        [
+          "Budget IT tenu",
+          "104 % du budget",
+          0
+        ],
+        [
+          "Disponibilité",
+          "99,2 %",
+          0
+        ],
+        [
+          "Part en investissement",
+          "18 % du budget",
+          0
+        ]
+      ],
+      "hidden": "Les 3 autres sont sous le lien",
+      "say": [
+        "Il en suit cinq autres.",
+        "La note que lui donnent les directions.",
+        "Ce que lui coûte chaque salarié équipé."
+      ]
+    },
+    {
+      "type": "end",
+      "warn": "Ta solution ne touche aucun de ses KPI ?",
+      "warn2": "Aucune sensibilité.",
+      "line": "Ses priorités 2027 et ses KPI",
+      "site": "daily-business-review.com",
+      "cta": "Lien en bio",
+      "say": "Si ta solution ne touche aucun de ses indicateurs, il n'aura aucune sensibilité. Ses priorités 2027 sont sous ce lien."
+    }
+  ]
+}
