@@ -1,0 +1,32 @@
+{
+ "format": "portrait",
+ "kicker": "PROSPECTION · RELANCE COMMERCIALE",
+ "slides": [
+  {"layout": "cover", "title": "Ton prospect ne t'ignore pas. Il ne sait pas comment te *défendre*.", "subtitle": "Relance après une démo : 5 causes du silence, 5 messages, et quand arrêter."},
+  {"layout": "list", "title": "Cinq causes du *silence*", "items": [
+    {"title": "Il ne décide pas seul", "text": "Il doit convaincre son directeur, et ne sait pas quoi dire."},
+    {"title": "Aucune prochaine étape", "text": "« Je vous envoie la présentation. » Puis rien."},
+    {"title": "Le problème ne coûte pas assez", "text": "Ni budget réservé, ni échéance."},
+    {"title": "Un autre est favori", "text": "Ta démo servait de point de comparaison."},
+    {"title": "Quelque chose a changé", "text": "Un départ, une réorganisation, un gel des dépenses."}
+  ]},
+  {"layout": "stat", "value": "73 %", "title": "des acheteurs évitent les fournisseurs *hors sujet*", "subtitle": "Ils évitent activement ceux qui envoient des messages sans rapport avec leurs besoins. Source : Gartner, 632 acheteurs B2B, publié le 25 juin 2025."},
+  {"layout": "table", "title": "Cinq relances, une demande *chacune*", "head": ["Quand", "Canal", "Ce que tu demandes"], "rows": [
+    ["Le jour même", "E-mail", "Confirmer la prochaine étape"],
+    ["J+3 à J+5", "E-mail", "Un échange de 15 minutes"],
+    ["J+10", "Téléphone", "Qui valide, et dans quel ordre"],
+    ["J+15 à J+20", "E-mail", "Présenter ensemble au décideur"],
+    ["J+30", "E-mail", "Avancer, attendre une date ou arrêter"]
+  ], "highlight": 2},
+  {"layout": "list", "title": "Le message qu'il peut *transférer*", "items": [
+    {"title": "Le problème", "text": "Avec les mots du client pendant la démo."},
+    {"title": "Son coût", "text": "Le chiffre que le client a donné lui-même."},
+    {"title": "Ce qui change", "text": "Ce que la solution modifie dans son quotidien."},
+    {"title": "Le prix", "text": "Sans détour."},
+    {"title": "La décision", "text": "Ce qu'il faut décider, et avant quand."}
+  ]},
+  {"layout": "quote", "kicker": "LA QUESTION FRANCHE", "title": "« Le projet est-il toujours d'actualité ce *trimestre* ? »", "subtitle": "« Si la réponse est non, dites-le-moi simplement. » Elle autorise le non : c'est pour ça qu'elle obtient une réponse."},
+  {"layout": "quote", "kicker": "EXEMPLE FICTIF", "title": "« Le directeur financier. Je ne sais pas comment lui *présenter* le projet. »", "subtitle": "Réponse à « Qui doit valider une dépense de ce montant ? ». Le lendemain, une synthèse d'une page. Dix jours plus tard, le rendez-vous avec le décideur."},
+  {"layout": "cta", "title": "Chaque relance apporte une *information*.", "subtitle": "L'article complet : daily-business-review.com/blog/relance-commerciale-pipeline", "button": "Essayer DBR Sales"}
+ ]
+}
