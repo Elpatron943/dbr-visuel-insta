@@ -121,5 +121,15 @@
   "lettre": "B",
   "dossier": "a-publier/2026-12-14-reel-qcm-on-a-deja-un-prestataire",
   "article": "cycle-de-vente-b2b-pipeline"
+ },
+ {
+  "date": "2026-12-15",
+  "etape": "Découverte (scène de l'article)",
+  "interlocuteur": "Responsable logistique",
+  "situation": "C'est exactement ce qu'il nous faut. Je vous recontacte la semaine prochaine.",
+  "bonne_reponse": "Merci. Que direz-vous à votre directeur pour le convaincre ? Préparons-le ensemble jeudi.",
+  "lettre": "D",
+  "dossier": "a-publier/2026-12-15-reel-qcm-je-vous-recontacte",
+  "article": "relance-commerciale-pipeline"
  }
 ]
