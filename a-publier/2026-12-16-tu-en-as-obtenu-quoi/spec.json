@@ -1,0 +1,116 @@
+{
+ "format": "portrait",
+ "kicker": "ENTRETIEN DE VENTE · 7 ÉTAPES",
+ "slides": [
+  {
+   "layout": "cover",
+   "title": "Ton entretien s'est bien passé. Tu en as *obtenu* quoi ?",
+   "subtitle": "Les 7 étapes de la vente, et la preuve à obtenir avant de passer à la suivante."
+  },
+  {
+   "layout": "table",
+   "title": "Sept étapes, sept *preuves*",
+   "head": [
+    "Étape",
+    "La preuve à obtenir"
+   ],
+   "rows": [
+    [
+     "Préparation",
+     "Un objectif écrit, trois hypothèses"
+    ],
+    [
+     "Prise de contact",
+     "L'accord du client sur l'objectif"
+    ],
+    [
+     "Découverte",
+     "Le problème chiffré, le nom du signataire"
+    ],
+    [
+     "Reformulation",
+     "Un « oui, c'est ça », ou une correction"
+    ],
+    [
+     "Argumentation",
+     "Un critère de choix auquel tu réponds"
+    ],
+    [
+     "Objections",
+     "Les réserves listées, traitées une à une"
+    ],
+    [
+     "Conclusion",
+     "Un rendez-vous daté, confirmé par écrit"
+    ]
+   ],
+   "highlight": 1
+  },
+  {
+   "layout": "quote",
+   "kicker": "LA PRISE DE CONTACT",
+   "title": "« 45 minutes, et on *décide* à la fin si on va plus loin. »",
+   "subtitle": "Annonce la durée, le déroulé et la décision de fin. Puis demande au client s'il veut ajouter un point."
+  },
+  {
+   "layout": "quote",
+   "kicker": "LA REFORMULATION",
+   "title": "« Si je résume : 45 heures perdues par *semaine*. C'est juste ? »",
+   "subtitle": "Exemple fictif de l'article. Le client corrige : c'est le directeur financier qui a demandé un plan, pas le directeur général. Sans cette correction, tu visais le mauvais décideur."
+  },
+  {
+   "layout": "compare",
+   "title": "« C'est combien ? » : donne une *fourchette*",
+   "a": {
+    "tag": "Prix ferme",
+    "title": "Trop tôt",
+    "items": [
+     "Calculé sans connaître le besoin",
+     "Tu t'enfermes dans un chiffre",
+     "La découverte s'arrête là"
+    ]
+   },
+   "b": {
+    "tag": "Fourchette",
+    "title": "Au bon moment",
+    "items": [
+     "Reliée à ce qui la fait varier",
+     "Le client sait s'il est dans son budget",
+     "Tu gardes la découverte"
+    ]
+   }
+  },
+  {
+   "layout": "list",
+   "title": "Cinq erreurs qui font *échouer* l'entretien",
+   "items": [
+    {
+     "title": "Argumenter avant de découvrir",
+     "text": "La présentation commence à la cinquième minute."
+    },
+    {
+     "title": "Oublier la reformulation",
+     "text": "Tu réponds au besoin que tu as imaginé."
+    },
+    {
+     "title": "Répondre à l'objection telle quelle",
+     "text": "« C'est trop cher » cache souvent un doute sur le résultat."
+    },
+    {
+     "title": "Partir sans prochaine étape",
+     "text": "Une date dans les deux agendas, pas un PDF envoyé."
+    },
+    {
+     "title": "Ne jamais demander qui décide",
+     "text": "Un entretien parfait avec quelqu'un qui ne signe pas."
+    }
+   ]
+  },
+  {
+   "layout": "cta",
+   "title": "Une étape, une *preuve*. Puis la suivante.",
+   "subtitle": "L'article complet : daily-business-review.com/blog/7-etapes-de-la-vente-argumentation",
+   "button": "Essayer DBR Sales"
+  }
+ ]
+}
