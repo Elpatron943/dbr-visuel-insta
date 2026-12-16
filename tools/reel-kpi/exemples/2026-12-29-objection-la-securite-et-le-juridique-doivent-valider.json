@@ -1,0 +1,113 @@
+{
+  "slug": "la-securite-et-le-juridique-doivent-valider",
+  "kicker": "LES RÉPONSES QUI FONT BASCULER",
+  "episode": "Épisode 13",
+  "voice": "fr-FR-Soleil:MAI-Voice-2-Flash",
+  "voices": {
+    "commercial": "fr-FR-Soleil:MAI-Voice-2-Flash",
+    "client": "fr-FR-HenriNeural"
+  },
+  "rate": "+4%",
+  "scenes": [
+    {
+      "type": "open",
+      "title": "Tu réponds encore :",
+      "card": "« C'est normal. Que doivent-ils vérifier exactement ? »",
+      "card_size": 66,
+      "punch": "quand ton client te dit « La sécurité et le juridique doivent valider » ?",
+      "next": "Les plus avancés répondent autrement.",
+      "punch_seg": 1,
+      "next_seg": 2,
+      "say": [
+        "Tu réponds encore :",
+        {
+          "who": "commercial",
+          "text": "C'est normal. Que doivent-ils vérifier exactement ?"
+        },
+        "Les plus avancés répondent autrement."
+      ]
+    },
+    {
+      "type": "level",
+      "gauge": true,
+      "stars": 1,
+      "label": "Impact faible",
+      "answer": "« C'est normal. Que doivent-ils vérifier exactement ? »",
+      "why": "Tu fais préciser, mais tu laisses la validation se faire sans toi.",
+      "answer_start": 0.2,
+      "say": [
+        "Impact faible.",
+        "Tu fais préciser, mais tu laisses la validation se faire sans toi."
+      ]
+    },
+    {
+      "type": "level",
+      "gauge": true,
+      "stars": 2,
+      "label": "Sa décision commence à bouger",
+      "answer": "« Un fournisseur est-il déjà passé par cette validation ? Combien de temps cela a-t-il pris ? »",
+      "why": "Tu apprends le vrai délai avant qu'il ne te surprenne.",
+      "plus": "Tu sais combien de temps prévoir dans ton calendrier.",
+      "minus": "Tu n'agis toujours pas sur cette validation.",
+      "say": [
+        "Celle-ci change déjà sa trajectoire.",
+        {
+          "who": "commercial",
+          "text": "Un fournisseur est-il déjà passé par cette validation ? Combien de temps cela a-t-il pris ?"
+        },
+        "Ce qu'elle t'apporte : tu sais combien de temps prévoir dans ton calendrier.",
+        "Ce qu'il lui manque : tu n'agis toujours pas sur cette validation."
+      ]
+    },
+    {
+      "type": "ladder",
+      "gauge": true,
+      "title": "De plus en plus d'impact",
+      "hidden": "Les 3 réponses des plus avancés : sous le lien",
+      "rows": [
+        [
+          1,
+          "Que doivent-ils vérifier exactement ?",
+          true
+        ],
+        [
+          2,
+          "Un fournisseur est déjà passé par là ?",
+          true
+        ],
+        [
+          3,
+          "Je vous remets aujourd'hui nos documents de ",
+          false
+        ],
+        [
+          4,
+          "Qui examine le dossier ? Peut-on les rencont",
+          false
+        ],
+        [
+          5,
+          "Quel a été leur dernier motif de refus sur u",
+          false
+        ]
+      ],
+      "say": [
+        "Les trois qui font basculer sa décision,",
+        "celles des plus avancés, sont sous ce lien."
+      ]
+    },
+    {
+      "type": "close",
+      "line": "Et toi, ta réponse change-t-elle sa décision ?",
+      "sub": "Dis-le en commentaire",
+      "sub_seg": 1,
+      "site_seg": 1,
+      "site": "daily-business-review.com",
+      "cta": "Lien en bio",
+      "say": [
+        "Et toi, ta réponse change-t-elle sa décision ?",
+        "Dis-le en commentaire."
+      ]
+    }
+  ]
+}

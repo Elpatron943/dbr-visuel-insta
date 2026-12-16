@@ -1,0 +1,20 @@
+{
+ "punch": "Le juridique ? Ton meilleur allié.",
+ "punch_say": "Le juridique accélère ton deal si tu le rencontres avant l'examen.",
+ "why1": "Tu fais préciser, mais tu laisses la validation se faire sans toi.",
+ "why2": "Tu apprends le vrai délai avant qu'il ne te surprenne.",
+ "short": [
+  "Que doivent-ils vérifier exactement ?",
+  "Un fournisseur est déjà passé par là ?"
+ ],
+ "structure": "contre-intuitif",
+ "score": 20,
+ "variantes_ecartees": [
+  "Ils valident ? Ou ils enterrent ? (question de doute, 19)",
+  "Juridique ? Le vrai décideur. (vérité cachée, 19)",
+  "Tu attends ? Deal gelé trois mois. (conséquence, 18)",
+  "Juridique oublié ? Deal perdu. (erreur coûteuse, 18, même structure que le 27/12)"
+ ],
+ "plus2": "Tu sais combien de temps prévoir dans ton calendrier.",
+ "manque2": "Tu n'agis toujours pas sur cette validation."
+}
