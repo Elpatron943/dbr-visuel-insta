@@ -1,0 +1,118 @@
+{
+ "kicker": "LA QUESTION DU DEAL",
+ "stake": "30 000 €",
+ "seed": 1616,
+ "music": false,
+ "voices": {
+  "sarah": {
+   "name": "fr-FR-Soleil:MAI-Voice-2-Flash",
+   "rate": "+10%",
+   "tempo": 1.0
+  },
+  "client": {
+   "name": "fr-FR-HenriNeural",
+   "rate": "+4%",
+   "tempo": 1.08
+  }
+ },
+ "question": "Que doit répondre Sarah ?",
+ "answers": [
+  "« 18 000 €, avec un geste. »",
+  "« Je préfère en parler à la fin du rendez-vous. »",
+  "« 15 000 à 40 000 € selon vos sites. Vous en avez combien ? »",
+  "« Le prix compte peu, regardez d'abord la valeur. »"
+ ],
+ "correct": 2,
+ "scenes": [
+  {
+   "type": "title",
+   "lines": [
+    "Donne ton prix,",
+    "perds le deal."
+   ],
+   "sub": "",
+   "duration": 1.0,
+   "size": 100,
+   "say": "Donne ton prix, perds le deal."
+  },
+  {
+   "type": "line",
+   "offset": 0.1,
+   "tail": 0.25,
+   "speaker": {
+    "initial": "C",
+    "name": "Le client",
+    "role": "Directeur général",
+    "voice": "client",
+    "side": "buyer"
+   },
+   "text": "Avant d'aller plus loin, c'est combien ?"
+  },
+  {
+   "type": "qcm",
+   "appear": 1.4,
+   "step": 0.25,
+   "timer": 5,
+   "lock": 0.5,
+   "reveal": 0.8,
+   "locked": 1,
+   "prompt": "Ta réponse en commentaire"
+  },
+  {
+   "type": "line",
+   "board": true,
+   "top": 1050,
+   "offset": 0.15,
+   "tail": 0.3,
+   "speaker": {
+    "initial": "S",
+    "name": "Sarah",
+    "role": "",
+    "voice": "sarah",
+    "side": "seller"
+   },
+   "text": "Entre quinze et quarante mille euros, selon le nombre de sites. Vous en avez combien ?"
+  },
+  {
+   "type": "text",
+   "duration": 2.4,
+   "y": 600,
+   "items": [
+    {
+     "text": "Il veut savoir s'il peut payer.",
+     "size": 60
+    },
+    {
+     "text": "Donne une fourchette, pas un prix.",
+     "size": 52,
+     "color": "gold",
+     "gap": 40
+    },
+    {
+     "text": "Et garde la main sur la découverte.",
+     "size": 44,
+     "heavy": false,
+     "color": "grey"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "duration": 4.0,
+   "text": "Entraîne-toi sur ces situations",
+   "blocks": [
+    {
+     "title": "DBR Training",
+     "free": "GRATUIT",
+     "sub": "Sur iPhone et Android",
+     "badges": true
+    },
+    {
+     "title": "Tes propres deals",
+     "sub": "Teste-les sur daily-business-review.com"
+    }
+   ]
+  }
+ ],
+ "characters": true
+}

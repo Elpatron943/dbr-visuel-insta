@@ -189,5 +189,26 @@
   "bonne_reponse": "Que direz-vous à votre directeur pour le convaincre ? Préparons-le ensemble jeudi.",
   "variante": "QCM (scène de l'article)",
   "dossier": "a-publier/2026-12-15-reel-qcm-je-vous-recontacte (branche claude/project-thread-rhijjt)"
+ },
+ {
+  "date": "2026-12-16",
+  "format": "carrousel",
+  "theme": "Argumentation et objections",
+  "sujet": "Les 7 étapes de la vente et la preuve à obtenir à chacune",
+  "slug": "7-etapes-de-la-vente-argumentation",
+  "accroche": "Ton entretien s'est bien passé. Tu en as obtenu quoi ?",
+  "dossier": "a-publier/2026-12-16-tu-en-as-obtenu-quoi (branche claude/project-thread-ut7eie)"
+ },
+ {
+  "date": "2026-12-16",
+  "format": "réel",
+  "theme": "Argumentation et objections",
+  "sujet": "Les 7 étapes de la vente : faut-il donner son prix dès le premier rendez-vous ?",
+  "slug": "7-etapes-de-la-vente-argumentation",
+  "accroche": "Donne ton prix, perds le deal.",
+  "situation": "Le directeur général, en pleine découverte au premier rendez-vous : « Avant d'aller plus loin, c'est combien ? »",
+  "bonne_reponse": "Entre quinze et quarante mille euros, selon le nombre de sites. Vous en avez combien ?",
+  "variante": "QCM (scène de l'article)",
+  "dossier": "a-publier/2026-12-16-reel-qcm-c-est-combien (branche claude/project-thread-rhijjt)"
  }
 ]

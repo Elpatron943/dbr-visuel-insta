@@ -131,5 +131,15 @@
   "lettre": "D",
   "dossier": "a-publier/2026-12-15-reel-qcm-je-vous-recontacte",
   "article": "relance-commerciale-pipeline"
+ },
+ {
+  "date": "2026-12-16",
+  "etape": "Décideurs (scène de l'article)",
+  "interlocuteur": "Directeur général",
+  "situation": "Avant d'aller plus loin, c'est combien ?",
+  "bonne_reponse": "Entre quinze et quarante mille euros, selon le nombre de sites. Vous en avez combien ?",
+  "lettre": "C",
+  "dossier": "a-publier/2026-12-16-reel-qcm-c-est-combien",
+  "article": "7-etapes-de-la-vente-argumentation"
  }
 ]
