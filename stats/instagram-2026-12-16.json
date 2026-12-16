@@ -1,16 +1,16 @@
 {
- "at": "2026-12-16T01:14:11.956Z",
+ "at": "2026-12-16T15:59:29.536Z",
  "account": {
   "username": "aryanadbr",
-  "followers": 549,
+  "followers": 547,
   "following": 1062,
   "media_count": 39
  },
  "last_7_days": {
-  "reach": 114,
-  "views": 236,
-  "accounts_engaged": 3,
-  "total_interactions": 4,
+  "reach": 99,
+  "views": 246,
+  "accounts_engaged": 2,
+  "total_interactions": 2,
   "follows_and_unfollows": null
  },
  "media": [
@@ -21,13 +21,13 @@
    "first_line": "Le client dit « Je vous recontacte la semaine prochaine ». Tu réponds quoi ?",
    "likes": 0,
    "comments": 0,
-   "reach": 9,
-   "views": 8,
+   "reach": 22,
+   "views": 25,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 1831,
-   "ig_reels_video_view_total_time": 16486
+   "ig_reels_avg_watch_time": 1886,
+   "ig_reels_video_view_total_time": 43391
   },
   {
    "permalink": "https://www.instagram.com/reel/Dg8DQRwImLr/",
@@ -111,13 +111,13 @@
    "first_line": "Tu réponds encore « Je comprends, je suis pris aussi. Quand auriez-vous deux minutes ? » quand ton client te dit « Je n'",
    "likes": 1,
    "comments": 0,
-   "reach": 38,
-   "views": 46,
+   "reach": 39,
+   "views": 48,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 3240,
-   "ig_reels_video_view_total_time": 129624
+   "ig_reels_avg_watch_time": 3136,
+   "ig_reels_video_view_total_time": 131731
   },
   {
    "permalink": "https://www.instagram.com/reel/Dgo_sf_Mxn5/",
