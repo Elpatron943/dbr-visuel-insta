@@ -1,0 +1,130 @@
+{
+ "format": "portrait",
+ "kicker": "PILOTAGE · PERFORMANCE COMMERCIALE",
+ "slides": [
+  {
+   "layout": "cover",
+   "title": "Ton chiffre baisse. Lequel des quatre facteurs a *bougé* ?",
+   "subtitle": "Performance commerciale : la formule, les 5 leviers, et un exemple chiffré."
+  },
+  {
+   "layout": "quote",
+   "kicker": "LA FORMULE",
+   "title": "CA signé = opportunités × *taux* × montant moyen.",
+   "subtitle": "Divise par la durée du cycle en jours : tu obtiens la vitesse du pipeline, ce que ton pipeline produit chaque jour."
+  },
+  {
+   "layout": "table",
+   "title": "Quatre facteurs, quatre *signaux*",
+   "head": [
+    "Facteur",
+    "Quand il recule"
+   ],
+   "rows": [
+    [
+     "Opportunités qualifiées",
+     "Peu de prospection, deals ouverts tôt"
+    ],
+    [
+     "Taux de transformation",
+     "Qualification faible, décideur absent"
+    ],
+    [
+     "Montant moyen",
+     "Remises trop tôt, offre vendue en partie"
+    ],
+    [
+     "Durée du cycle",
+     "Pas d'étape datée, achats tardifs"
+    ]
+   ],
+   "highlight": 1
+  },
+  {
+   "layout": "list",
+   "title": "Cinq leviers, un par *frein*",
+   "items": [
+    {
+     "title": "Moins de deals, mieux qualifiés",
+     "text": "Pas d'opportunité sans besoin, échéance et interlocuteur."
+    },
+    {
+     "title": "Le décideur avant la proposition",
+     "text": "Qui valide le budget ? Obtiens le rendez-vous."
+    },
+    {
+     "title": "Protéger le montant",
+     "text": "Chiffre le coût du problème avant de donner le prix."
+    },
+    {
+     "title": "Une prochaine étape datée",
+     "text": "À la fin de chaque rendez-vous, acceptée par le client."
+    },
+    {
+     "title": "Du temps de vente rendu",
+     "text": "Moins de rapports, une revue deal par deal."
+    }
+   ]
+  },
+  {
+   "layout": "table",
+   "title": "Exemple fictif : +10 % sur chaque *facteur*",
+   "head": [
+    "Facteur amélioré",
+    "CA trimestriel",
+    "Par jour"
+   ],
+   "rows": [
+    [
+     "Aucun (départ)",
+     "450 000 €",
+     "5 000 €"
+    ],
+    [
+     "Opportunités",
+     "495 000 €",
+     "5 500 €"
+    ],
+    [
+     "Taux",
+     "495 000 €",
+     "5 500 €"
+    ],
+    [
+     "Montant moyen",
+     "495 000 €",
+     "5 500 €"
+    ],
+    [
+     "Durée du cycle",
+     "450 000 €",
+     "5 556 €"
+    ],
+    [
+     "Les quatre",
+     "598 950 €",
+     "7 394 €"
+    ]
+   ],
+   "highlight": 1
+  },
+  {
+   "layout": "quote",
+   "kicker": "COMMERCIAL PAR COMMERCIAL",
+   "title": "Il ouvre deux fois plus de deals. Il en transforme *12 %*.",
+   "subtitle": "Même exemple fictif : les quatre autres transforment 28 à 32 %. Son levier n'est pas la prospection, c'est le décideur rencontré avant tout chiffrage au-delà de 20 000 euros."
+  },
+  {
+   "layout": "stat",
+   "value": "1,33",
+   "title": "trois gains de 10 % se *multiplient*",
+   "subtitle": "1,1 × 1,1 × 1,1 : 33 % de chiffre en plus, sans recruter ni doubler la prospection. Le calcul de l'article."
+  },
+  {
+   "layout": "cta",
+   "title": "Un facteur, une consigne, un *trimestre*.",
+   "subtitle": "L'article complet : daily-business-review.com/blog/performance-commerciale-leviers-indicateurs",
+   "button": "Essayer DBR Sales"
+  }
+ ]
+}
