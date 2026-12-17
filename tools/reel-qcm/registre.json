@@ -141,5 +141,15 @@
   "lettre": "C",
   "dossier": "a-publier/2026-12-16-reel-qcm-c-est-combien",
   "article": "7-etapes-de-la-vente-argumentation"
+ },
+ {
+  "date": "2026-12-17",
+  "etape": "Proposition (scène de l'article, situation prévue au calendrier)",
+  "interlocuteur": "DSI",
+  "situation": "On aime bien. Faites-nous un pilote gratuit de trois mois, sans engagement.",
+  "bonne_reponse": "Volontiers. Quel résultat, mesuré comment, vous fera signer la commande ?",
+  "lettre": "A",
+  "dossier": "a-publier/2026-12-17-reel-qcm-pilote-gratuit",
+  "article": "performance-commerciale-leviers-indicateurs"
  }
 ]

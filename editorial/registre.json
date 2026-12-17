@@ -210,5 +210,26 @@
   "bonne_reponse": "Entre quinze et quarante mille euros, selon le nombre de sites. Vous en avez combien ?",
   "variante": "QCM (scène de l'article)",
   "dossier": "a-publier/2026-12-16-reel-qcm-c-est-combien (branche claude/project-thread-rhijjt)"
+ },
+ {
+  "date": "2026-12-17",
+  "format": "carrousel",
+  "theme": "Tableau de bord et KPI",
+  "sujet": "Performance commerciale : la formule en quatre facteurs et les 5 leviers",
+  "slug": "performance-commerciale-leviers-indicateurs",
+  "accroche": "Ton chiffre baisse. Lequel des quatre facteurs a bougé ?",
+  "dossier": "a-publier/2026-12-17-quatre-facteurs (branche claude/project-thread-ut7eie)"
+ },
+ {
+  "date": "2026-12-17",
+  "format": "réel",
+  "theme": "Tableau de bord et KPI",
+  "sujet": "Performance commerciale : protéger le montant et raccourcir le cycle (le pilote gratuit)",
+  "slug": "performance-commerciale-leviers-indicateurs",
+  "accroche": "Ce pilote gratuit tue ton deal.",
+  "situation": "Le DSI, en fin de démo : « On aime bien. Faites-nous un pilote gratuit de trois mois, sans engagement. »",
+  "bonne_reponse": "Volontiers. Quel résultat, mesuré comment, vous fera signer la commande ?",
+  "variante": "QCM (scène reliée à l'article, situation prévue au calendrier ; variante Devinez le chiffre prévue écartée : le chiffre de l'article est sur le carrousel, le chiffre Salesforce a servi le 10/12)",
+  "dossier": "a-publier/2026-12-17-reel-qcm-pilote-gratuit (branche claude/project-thread-rhijjt)"
  }
 ]
