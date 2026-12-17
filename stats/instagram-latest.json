@@ -1,14 +1,14 @@
 {
- "at": "2026-12-16T15:59:29.536Z",
+ "at": "2026-12-17T11:42:02.386Z",
  "account": {
   "username": "aryanadbr",
-  "followers": 547,
-  "following": 1062,
+  "followers": 546,
+  "following": 1061,
   "media_count": 39
  },
  "last_7_days": {
-  "reach": 99,
-  "views": 246,
+  "reach": 92,
+  "views": 244,
   "accounts_engaged": 2,
   "total_interactions": 2,
   "follows_and_unfollows": null
@@ -21,13 +21,13 @@
    "first_line": "Le client dit « Je vous recontacte la semaine prochaine ». Tu réponds quoi ?",
    "likes": 0,
    "comments": 0,
-   "reach": 22,
-   "views": 25,
+   "reach": 26,
+   "views": 28,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 1886,
-   "ig_reels_video_view_total_time": 43391
+   "ig_reels_avg_watch_time": 1834,
+   "ig_reels_video_view_total_time": 47695
   },
   {
    "permalink": "https://www.instagram.com/reel/Dg8DQRwImLr/",
@@ -37,12 +37,12 @@
    "likes": 0,
    "comments": 0,
    "reach": 46,
-   "views": 48,
+   "views": 49,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 1891,
-   "ig_reels_video_view_total_time": 87014
+   "ig_reels_avg_watch_time": 2349,
+   "ig_reels_video_view_total_time": 110434
   },
   {
    "permalink": "https://www.instagram.com/reel/Dg2E2keo0w1/",
