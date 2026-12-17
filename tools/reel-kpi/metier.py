@@ -18,7 +18,8 @@ Usage (depuis la racine du dépôt) :
    "question": "« Combien de jours mon projet vous fait-il gagner ? »",
    "question_say": "La question à lui poser : combien de jours mon projet vous fait-il gagner ?",
    "reveal": [6, 1],                       deux autres tuiles dévoilées dans le tableau
-   "reveal_say": ["Le délai de clôture de ses comptes.", "Le cash qu'il génère après investissements."]}
+   "reveal_say": ["Le délai de clôture de ses comptes.", "Le cash qu'il génère après investissements."],
+   "tile_short": {"Fiabilité de la paie": "98,4 %"}}   optionnel : valeur affichée dans la grille si elle déborde
 Les autres tuiles restent floutées (« Les N autres sont sous le lien »). Musique : tools/reel-kpi/signature.mp3 si présent.
 """
 import json
@@ -57,7 +58,8 @@ def main():
     grid = []
     for rank, i in enumerate(order):
         v, u = (tiles[i][1].split("|") + [""])[:2]
-        grid.append([w.get("kpi_name") if i == w["kpi"] and w.get("kpi_name") else tiles[i][0], f"{v} {u}".strip(), rank + 1 if rank < 3 else 0])
+        shown = w.get("tile_short", {}).get(tiles[i][0], f"{v} {u}".strip())   # valeur raccourcie si elle déborde de la tuile
+        grid.append([w.get("kpi_name") if i == w["kpi"] and w.get("kpi_name") else tiles[i][0], shown, rank + 1 if rank < 3 else 0])
     rest = len(tiles) - 3
     scenes = [
         {"type": "hook", "title": f"Tu veux signer avec un {w['metier']} ?", "card": "Ta solution", "punch": "Il s'en fout.",

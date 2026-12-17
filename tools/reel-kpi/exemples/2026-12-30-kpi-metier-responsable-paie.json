@@ -1,0 +1,91 @@
+{
+  "slug": "kpi-responsable-paie",
+  "kicker": "UN KPI, UN MÉTIER",
+  "episode": "Métier 12/72",
+  "voice": "fr-FR-Soleil:MAI-Voice-2-Flash",
+  "rate": "+12%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Tu veux signer avec un responsable paie ?",
+      "card": "Ta solution",
+      "punch": "Il s'en fout.",
+      "next": "Voici ce qui l'intéresse",
+      "say": [
+        "Tu veux signer avec un responsable paie ?",
+        "Il se fout de ta solution.",
+        "Voici ce qui l'intéresse."
+      ]
+    },
+    {
+      "type": "kpi",
+      "name": "Conformité sociale",
+      "what": "Déclarations sans pénalité",
+      "value": 96.0,
+      "decimals": 0,
+      "unit": "% à temps",
+      "target": "Objectif 100 %",
+      "alert": "Alerte sous 95 %",
+      "fill": 0.96,
+      "status": "À surveiller",
+      "say": "Ses déclarations sociales à temps : quatre-vingt-seize pour cent, pour un objectif de cent."
+    },
+    {
+      "type": "ask",
+      "title": "La question à lui poser",
+      "question": "« Qui doit valider, et quelles exigences avez-vous posées à votre prestataire actuel ? »",
+      "say": "La question à lui poser : qui doit valider, et quelles exigences avez-vous posées à votre prestataire actuel ?"
+    },
+    {
+      "type": "grid",
+      "title": "Ses 6 KPI",
+      "tiles": [
+        [
+          "Conformité sociale",
+          "96 % à temps",
+          1
+        ],
+        [
+          "Fiabilité de la paie",
+          "98,4 %",
+          2
+        ],
+        [
+          "Coût par bulletin",
+          "21 €",
+          3
+        ],
+        [
+          "Calendrier de paie",
+          "100 %",
+          0
+        ],
+        [
+          "Bulletins par gestionnaire",
+          "450 par mois",
+          0
+        ],
+        [
+          "Entrées et sorties",
+          "9 jours",
+          0
+        ]
+      ],
+      "hidden": "Les 3 autres sont sous le lien",
+      "say": [
+        "Il en suit cinq autres.",
+        "Ses bulletins sans erreur.",
+        "Ce que lui coûte chaque bulletin."
+      ]
+    },
+    {
+      "type": "end",
+      "warn": "Ta solution ne touche aucun de ses KPI ?",
+      "warn2": "Aucune sensibilité.",
+      "line": "Ses priorités 2027 et ses KPI",
+      "site": "daily-business-review.com",
+      "cta": "Lien en bio",
+      "say": "Si ta solution ne touche aucun de ses indicateurs, il n'aura aucune sensibilité. Ses priorités 2027 sont sous ce lien."
+    }
+  ]
+}

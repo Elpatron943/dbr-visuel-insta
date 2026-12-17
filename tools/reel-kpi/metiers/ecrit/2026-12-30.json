@@ -1,0 +1,18 @@
+{
+ "metier": "responsable paie",
+ "metier_say": "un responsable paie",
+ "kpi_say": "Ses déclarations sociales à temps : quatre-vingt-seize pour cent, pour un objectif de cent.",
+ "question": "« Qui doit valider, et quelles exigences avez-vous posées à votre prestataire actuel ? »",
+ "question_say": "La question à lui poser : qui doit valider, et quelles exigences avez-vous posées à votre prestataire actuel ?",
+ "reveal": [
+  "Fiabilité de la paie",
+  "Coût par bulletin"
+ ],
+ "reveal_say": [
+  "Ses bulletins sans erreur.",
+  "Ce que lui coûte chaque bulletin."
+ ],
+ "tile_short": {
+  "Fiabilité de la paie": "98,4 %"
+ }
+}
