@@ -1,0 +1,20 @@
+{
+ "punch": "Installé ? Pas satisfait.",
+ "punch_say": "Un prestataire en place est installé, pas forcément satisfait de lui.",
+ "why1": "Tu ouvres la conversation, mais tu fais l'éloge de ton concurrent.",
+ "why2": "Tu fais apparaître l'écart entre ce qu'il a et ce qu'il voudrait.",
+ "short": [
+  "Qu'est-ce qui marche le mieux avec eux ?",
+  "Qu'aimeriez-vous qu'il fasse mieux ?"
+ ],
+ "structure": "vérité cachée",
+ "score": 22,
+ "variantes_ecartees": [
+  "Tu raccroches ? Contrat raté. (erreur coûteuse, 20)",
+  "Un prestataire ? Ta porte d'entrée. (contre-intuitif, 20, même structure que le 29/12)",
+  "Tu le félicites ? Tu sors. (conséquence, 19)",
+  "Satisfait, vraiment ? Ou habitué ? (question de doute, 19)"
+ ],
+ "plus2": "Tu trouves enfin une faille dans l'existant.",
+ "manque2": "Tu ne sais pas encore quand il pourra changer."
+}

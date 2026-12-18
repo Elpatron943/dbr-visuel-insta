@@ -1,0 +1,113 @@
+{
+  "slug": "on-a-deja-un-prestataire",
+  "kicker": "LES RÉPONSES QUI FONT BASCULER",
+  "episode": "Épisode 14",
+  "voice": "fr-FR-Soleil:MAI-Voice-2-Flash",
+  "voices": {
+    "commercial": "fr-FR-Soleil:MAI-Voice-2-Flash",
+    "client": "fr-FR-HenriNeural"
+  },
+  "rate": "+4%",
+  "scenes": [
+    {
+      "type": "open",
+      "title": "Tu réponds encore :",
+      "card": "« Très bien, c'est bon signe. Qu'est-ce qui marche le mieux avec eux ? »",
+      "card_size": 66,
+      "punch": "quand ton client te dit « On a déjà un prestataire » ?",
+      "next": "Les plus avancés répondent autrement.",
+      "punch_seg": 1,
+      "next_seg": 2,
+      "say": [
+        "Tu réponds encore :",
+        {
+          "who": "commercial",
+          "text": "Très bien, c'est bon signe. Qu'est-ce qui marche le mieux avec eux ?"
+        },
+        "Les plus avancés répondent autrement."
+      ]
+    },
+    {
+      "type": "level",
+      "gauge": true,
+      "stars": 1,
+      "label": "Impact faible",
+      "answer": "« Très bien, c'est bon signe. Qu'est-ce qui marche le mieux avec eux ? »",
+      "why": "Tu ouvres la conversation, mais tu fais l'éloge de ton concurrent.",
+      "answer_start": 0.2,
+      "say": [
+        "Impact faible.",
+        "Tu ouvres la conversation, mais tu fais l'éloge de ton concurrent."
+      ]
+    },
+    {
+      "type": "level",
+      "gauge": true,
+      "stars": 2,
+      "label": "Sa décision commence à bouger",
+      "answer": "« Il fait le travail. Qu'aimeriez-vous qu'il fasse mieux ? »",
+      "why": "Tu fais apparaître l'écart entre ce qu'il a et ce qu'il voudrait.",
+      "plus": "Tu trouves enfin une faille dans l'existant.",
+      "minus": "Tu ne sais pas encore quand il pourra changer.",
+      "say": [
+        "Celle-ci change déjà sa trajectoire.",
+        {
+          "who": "commercial",
+          "text": "Il fait le travail. Qu'aimeriez-vous qu'il fasse mieux ?"
+        },
+        "Ce qu'elle t'apporte : tu trouves enfin une faille dans l'existant.",
+        "Ce qu'il lui manque : tu ne sais pas encore quand il pourra changer."
+      ]
+    },
+    {
+      "type": "ladder",
+      "gauge": true,
+      "title": "De plus en plus d'impact",
+      "hidden": "Les 3 réponses des plus avancés : sous le lien",
+      "rows": [
+        [
+          1,
+          "Qu'est-ce qui marche le mieux avec eux ?",
+          true
+        ],
+        [
+          2,
+          "Qu'aimeriez-vous qu'il fasse mieux ?",
+          true
+        ],
+        [
+          3,
+          "Quelle note lui donnez-vous sur 10, et que l",
+          false
+        ],
+        [
+          4,
+          "Quand son contrat se renégocie-t-il, et qui ",
+          false
+        ],
+        [
+          5,
+          "Un fournisseur en place, c'est de la satisfa",
+          false
+        ]
+      ],
+      "say": [
+        "Les trois qui font basculer sa décision,",
+        "celles des plus avancés, sont sous ce lien."
+      ]
+    },
+    {
+      "type": "close",
+      "line": "Et toi, ta réponse change-t-elle sa décision ?",
+      "sub": "Dis-le en commentaire",
+      "sub_seg": 1,
+      "site_seg": 1,
+      "site": "daily-business-review.com",
+      "cta": "Lien en bio",
+      "say": [
+        "Et toi, ta réponse change-t-elle sa décision ?",
+        "Dis-le en commentaire."
+      ]
+    }
+  ]
+}
