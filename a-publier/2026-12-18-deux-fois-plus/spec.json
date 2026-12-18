@@ -1,0 +1,186 @@
+{
+ "format": "portrait",
+ "kicker": "PROCESSUS · ENTONNOIR DE VENTE",
+ "slides": [
+  {
+   "layout": "cover",
+   "title": "Objectif : deux fois plus de signatures. Pas deux fois plus de *leads*.",
+   "subtitle": "Entonnoir de vente : les 6 étapes, la différence avec le pipeline, et un exemple chiffré."
+  },
+  {
+   "layout": "compare",
+   "title": "Deux outils, deux *questions*",
+   "a": {
+    "tag": "Entonnoir",
+    "title": "Où perds-tu tes prospects ?",
+    "items": [
+     "Des contacts et des taux de passage",
+     "Une cohorte passée",
+     "Sert à corriger une étape"
+    ]
+   },
+   "b": {
+    "tag": "Pipeline",
+    "title": "Combien vas-tu signer ?",
+    "items": [
+     "Des deals, des euros, des dates",
+     "Aujourd'hui et la période en cours",
+     "Sert à piloter chaque deal"
+    ]
+   }
+  },
+  {
+   "layout": "table",
+   "title": "Six étapes, un critère confirmé par le *client*",
+   "head": [
+    "Étape",
+    "Elle est franchie quand"
+   ],
+   "rows": [
+    [
+     "Contact entrant",
+     "Tu sais qui il est, et pour quelle société"
+    ],
+    [
+     "Lead qualifié",
+     "Secteur, taille et fonction dans ta cible"
+    ],
+    [
+     "Découverte",
+     "Il a décrit un problème et son coût"
+    ],
+    [
+     "Opportunité",
+     "Décideur, processus et échéance connus"
+    ],
+    [
+     "Proposition",
+     "Le décideur l'a lue, étapes datées"
+    ],
+    [
+     "Signature",
+     "Contrat ou bon de commande signé"
+    ]
+   ],
+   "highlight": 1
+  },
+  {
+   "layout": "list",
+   "title": "Construire ton entonnoir en cinq *étapes*",
+   "items": [
+    {
+     "title": "Écris le critère de passage",
+     "text": "Un fait confirmé par le client, pas « il est chaud »."
+    },
+    {
+     "title": "Prends une cohorte fermée",
+     "text": "Tous les leads d'un trimestre passé, suivis jusqu'au bout."
+    },
+    {
+     "title": "Compte chaque étape atteinte",
+     "text": "Même s'il en saute une, il compte dans chaque étape franchie."
+    },
+    {
+     "title": "Calcule les taux de passage",
+     "text": "D'une étape à la suivante, pas du début à la fin."
+    },
+    {
+     "title": "Nomme la cause de la plus forte chute",
+     "text": "Relis les deals perdus, note les mots du client."
+    }
+   ]
+  },
+  {
+   "layout": "table",
+   "title": "Exemple fictif : 400 leads, 5 *signatures*",
+   "head": [
+    "Étape",
+    "Atteinte",
+    "Passage"
+   ],
+   "rows": [
+    [
+     "Contact entrant",
+     "400",
+     "départ"
+    ],
+    [
+     "Lead qualifié",
+     "120",
+     "30 %"
+    ],
+    [
+     "Découverte",
+     "60",
+     "50 %"
+    ],
+    [
+     "Opportunité",
+     "30",
+     "50 %"
+    ],
+    [
+     "Proposition",
+     "15",
+     "50 %"
+    ],
+    [
+     "Signature",
+     "5",
+     "33 %"
+    ]
+   ],
+   "highlight": 2
+  },
+  {
+   "layout": "compare",
+   "title": "Pour passer de 5 à 10 *signatures*",
+   "a": {
+    "tag": "Voie 1",
+    "title": "Doubler les leads",
+    "items": [
+     "800 contacts au lieu de 400",
+     "120 découvertes au lieu de 60",
+     "Avec les mêmes trois commerciaux"
+    ]
+   },
+   "b": {
+    "tag": "Voie 2",
+    "title": "Réparer la dernière étape",
+    "items": [
+     "7 pertes sur 10 : même phrase",
+     "Le décideur jamais rencontré",
+     "De 33 à 50 % : 7 ou 8 signatures"
+    ]
+   }
+  },
+  {
+   "layout": "list",
+   "title": "Chaque fuite a sa *phrase*",
+   "items": [
+    {
+     "title": "« Envoyez-moi une documentation. »",
+     "text": "Avant le rendez-vous : pas de problème urgent."
+    },
+    {
+     "title": "« Je dois en parler à mon équipe. »",
+     "text": "Avant l'opportunité : ton contact ne décide pas seul."
+    },
+    {
+     "title": "Le silence après la démo",
+     "text": "Il a aimé la présentation, il ne répond plus."
+    },
+    {
+     "title": "« C'est trop cher. »",
+     "text": "À la proposition : une référence de prix cachée."
+    }
+   ]
+  },
+  {
+   "layout": "cta",
+   "title": "Avant d'acheter des leads, répare l'étape qui *fuit*.",
+   "subtitle": "L'article complet : daily-business-review.com/blog/entonnoir-de-vente-pipeline",
+   "button": "Essayer DBR Sales"
+  }
+ ]
+}
