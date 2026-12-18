@@ -231,5 +231,26 @@
   "bonne_reponse": "Volontiers. Quel résultat, mesuré comment, vous fera signer la commande ?",
   "variante": "QCM (scène reliée à l'article, situation prévue au calendrier ; variante Devinez le chiffre prévue écartée : le chiffre de l'article est sur le carrousel, le chiffre Salesforce a servi le 10/12)",
   "dossier": "a-publier/2026-12-17-reel-qcm-pilote-gratuit (branche claude/project-thread-rhijjt)"
+ },
+ {
+  "date": "2026-12-18",
+  "format": "carrousel",
+  "theme": "Processus de vente",
+  "sujet": "Entonnoir de vente : les 6 étapes, la différence avec le pipeline, doubler les leads ou réparer une étape",
+  "slug": "entonnoir-de-vente-pipeline",
+  "accroche": "Objectif : deux fois plus de signatures. Pas deux fois plus de leads.",
+  "dossier": "a-publier/2026-12-18-deux-fois-plus (branche claude/project-thread-ut7eie)"
+ },
+ {
+  "date": "2026-12-18",
+  "format": "réel",
+  "theme": "Processus de vente",
+  "sujet": "Entonnoir de vente : l'objection prix au stade de la proposition cache une référence implicite",
+  "slug": "entonnoir-de-vente-pipeline",
+  "accroche": "Tu baisses ton prix ? Mauvaise idée.",
+  "situation": "Le directeur industriel, devant la proposition : « Vingt-quatre mille euros ? C'est trop cher. »",
+  "bonne_reponse": "Trop cher par rapport à quoi ? Un autre devis, votre budget, ou le gain attendu ?",
+  "variante": "QCM (scène de l'article ; calendrier : article réel différent de l'entrée prévue « Coaching commercial »)",
+  "dossier": "a-publier/2026-12-18-reel-qcm-c-est-trop-cher (branche claude/project-thread-rhijjt)"
  }
 ]

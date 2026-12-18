@@ -151,5 +151,15 @@
   "lettre": "A",
   "dossier": "a-publier/2026-12-17-reel-qcm-pilote-gratuit",
   "article": "performance-commerciale-leviers-indicateurs"
+ },
+ {
+  "date": "2026-12-18",
+  "etape": "Négociation (scène de l'article)",
+  "interlocuteur": "Directeur industriel",
+  "situation": "Vingt-quatre mille euros ? C'est trop cher.",
+  "bonne_reponse": "Trop cher par rapport à quoi ? Un autre devis, votre budget, ou le gain attendu ?",
+  "lettre": "B",
+  "dossier": "a-publier/2026-12-18-reel-qcm-c-est-trop-cher",
+  "article": "entonnoir-de-vente-pipeline"
  }
 ]
