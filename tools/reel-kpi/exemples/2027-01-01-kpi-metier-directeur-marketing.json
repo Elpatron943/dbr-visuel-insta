@@ -1,0 +1,86 @@
+{
+  "slug": "kpi-directeur-marketing",
+  "kicker": "UN KPI, UN MÉTIER",
+  "episode": "Métier 13/72",
+  "voice": "fr-FR-Soleil:MAI-Voice-2-Flash",
+  "rate": "+12%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Tu veux signer avec un directeur marketing ?",
+      "card": "Ta solution",
+      "punch": "Il s'en fout.",
+      "next": "Voici ce qui l'intéresse",
+      "say": [
+        "Tu veux signer avec un directeur marketing ?",
+        "Il se fout de ta solution.",
+        "Voici ce qui l'intéresse."
+      ]
+    },
+    {
+      "type": "kpi",
+      "name": "Contribution au pipeline",
+      "what": "Part du pipeline sourcée",
+      "value": 34.0,
+      "decimals": 0,
+      "unit": "%",
+      "target": "Objectif 45 %",
+      "alert": "Alerte sous 30 %",
+      "fill": 0.76,
+      "status": "À surveiller",
+      "say": "Sa contribution au pipeline : trente-quatre pour cent, pour un objectif de quarante-cinq."
+    },
+    {
+      "type": "ask",
+      "title": "La question à lui poser",
+      "question": "« Quelle part du pipeline le comité attend-il de vous, et quel chiffre vous manque ? »",
+      "say": "La question à lui poser : quelle part du pipeline le comité attend-il de vous, et quel chiffre vous manque ?"
+    },
+    {
+      "type": "grid",
+      "title": "Ses 5 KPI",
+      "tiles": [
+        [
+          "Contribution au pipeline",
+          "34 %",
+          1
+        ],
+        [
+          "Coût d'acquisition",
+          "14 500 €",
+          2
+        ],
+        [
+          "ROI marketing",
+          "4,1 x",
+          3
+        ],
+        [
+          "Notoriété et préférence",
+          "18 % des cibles",
+          0
+        ],
+        [
+          "Croissance des MQL",
+          "6 % sur un an",
+          0
+        ]
+      ],
+      "hidden": "Les 2 autres sont sous le lien",
+      "say": [
+        "Il en suit quatre autres.",
+        "Ce que lui coûte chaque nouveau client.",
+        "Ce que lui rapporte chaque euro investi."
+      ]
+    },
+    {
+      "type": "end",
+      "warn": "Ta solution ne touche aucun de ses KPI ?",
+      "warn2": "Aucune sensibilité.",
+      "line": "Ses priorités 2027 et ses KPI",
+      "site": "daily-business-review.com",
+      "cta": "Lien en bio",
+      "say": "Si ta solution ne touche aucun de ses indicateurs, il n'aura aucune sensibilité. Ses priorités 2027 sont sous ce lien."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+ "metier": "directeur marketing",
+ "metier_say": "un directeur marketing",
+ "kpi_say": "Sa contribution au pipeline : trente-quatre pour cent, pour un objectif de quarante-cinq.",
+ "question": "« Quelle part du pipeline le comité attend-il de vous, et quel chiffre vous manque ? »",
+ "question_say": "La question à lui poser : quelle part du pipeline le comité attend-il de vous, et quel chiffre vous manque ?",
+ "reveal": [
+  "Coût d'acquisition",
+  "ROI marketing"
+ ],
+ "reveal_say": [
+  "Ce que lui coûte chaque nouveau client.",
+  "Ce que lui rapporte chaque euro investi."
+ ],
+ "tile_short": {
+  "Coût d'acquisition": "14 500 €"
+ }
+}
