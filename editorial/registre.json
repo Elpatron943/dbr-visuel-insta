@@ -252,5 +252,26 @@
   "bonne_reponse": "Trop cher par rapport à quoi ? Un autre devis, votre budget, ou le gain attendu ?",
   "variante": "QCM (scène de l'article ; calendrier : article réel différent de l'entrée prévue « Coaching commercial »)",
   "dossier": "a-publier/2026-12-18-reel-qcm-c-est-trop-cher (branche claude/project-thread-rhijjt)"
+ },
+ {
+  "date": "2026-12-19",
+  "format": "carrousel",
+  "theme": "Négociation et prix",
+  "sujet": "Remise commerciale : remise, rabais, ristourne, escompte, et quand accorder une remise",
+  "slug": "remise-commerciale-objection-prix",
+  "accroche": "Ta remise promise à l'oral n'existe pas.",
+  "dossier": "a-publier/2026-12-19-remise-a-l-oral (branche claude/project-thread-ut7eie)"
+ },
+ {
+  "date": "2026-12-19",
+  "format": "réel",
+  "theme": "Négociation et prix",
+  "sujet": "Remise commerciale : qui demande la remise, et que se passe-t-il si le prix reste le même",
+  "slug": "remise-commerciale-objection-prix",
+  "accroche": "Il signe ? Ta marge fond.",
+  "situation": "Le responsable des achats, la veille de la signature : « Tout est validé. Il me manque juste dix pour cent de remise pour signer. »",
+  "bonne_reponse": "Que se passe-t-il si le prix reste le même ?",
+  "variante": "QCM (scène de l'article ; calendrier : article réel différent de l'entrée prévue « Challenger sale »)",
+  "dossier": "a-publier/2026-12-19-reel-qcm-dix-pour-cent-pour-signer (branche claude/project-thread-rhijjt)"
  }
 ]

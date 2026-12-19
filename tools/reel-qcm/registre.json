@@ -161,5 +161,15 @@
   "lettre": "B",
   "dossier": "a-publier/2026-12-18-reel-qcm-c-est-trop-cher",
   "article": "entonnoir-de-vente-pipeline"
+ },
+ {
+  "date": "2026-12-19",
+  "etape": "Closing (scène de l'article)",
+  "interlocuteur": "Responsable des achats",
+  "situation": "Tout est validé. Il me manque juste dix pour cent de remise pour signer.",
+  "bonne_reponse": "Que se passe-t-il si le prix reste le même ?",
+  "lettre": "D",
+  "dossier": "a-publier/2026-12-19-reel-qcm-dix-pour-cent-pour-signer",
+  "article": "remise-commerciale-objection-prix"
  }
 ]
