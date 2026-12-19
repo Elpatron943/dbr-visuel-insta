@@ -1,0 +1,144 @@
+{
+ "format": "portrait",
+ "kicker": "NÉGOCIATION · REMISE COMMERCIALE",
+ "slides": [
+  {
+   "layout": "cover",
+   "title": "Ta remise promise à l'oral n'existe *pas*.",
+   "subtitle": "Remise, rabais, ristourne, escompte : la différence, les quatre questions à te poser, et un exemple chiffré."
+  },
+  {
+   "layout": "table",
+   "title": "Quatre réductions, quatre *situations*",
+   "head": [
+    "Réduction",
+    "Pourquoi",
+    "Quand"
+   ],
+   "rows": [
+    [
+     "Remise",
+     "Volume, fidélité, négociation",
+     "À la commande"
+    ],
+    [
+     "Rabais",
+     "Défaut, retard",
+     "Après livraison"
+    ],
+    [
+     "Ristourne",
+     "Volume annuel atteint",
+     "En fin de période"
+    ],
+    [
+     "Escompte",
+     "Paiement anticipé",
+     "Au règlement"
+    ]
+   ],
+   "highlight": 2
+  },
+  {
+   "layout": "quote",
+   "kicker": "CE QUE DIT LA FACTURE",
+   "title": "Écrite avec sa condition, ou elle n'existe *pas*.",
+   "subtitle": "Entreprendre Service Public range toute remise acquise à la date de la vente parmi les mentions obligatoires de la facture. Absente du devis ou du contrat, elle n'existe pas pour la comptabilité."
+  },
+  {
+   "layout": "list",
+   "title": "Avant de dire oui, quatre questions dans l'*ordre*",
+   "items": [
+    {
+     "title": "Le client a-t-il dit oui à la solution ?",
+     "text": "Sinon, reviens au gain chiffré qu'il attend."
+    },
+    {
+     "title": "Qui demande la remise ?",
+     "text": "Un acheteur par principe, ou un décideur sans budget."
+    },
+    {
+     "title": "Quelle contrepartie obtiens-tu ?",
+     "text": "Durée, volume, date de signature, paiement d'avance."
+    },
+    {
+     "title": "Est-elle écrite avec sa condition ?",
+     "text": "Sur le devis et la facture, avec la durée et le motif."
+    }
+   ]
+  },
+  {
+   "layout": "compare",
+   "title": "Une concession se *nomme*",
+   "a": {
+    "tag": "À éviter",
+    "title": "« Je vais voir ce que je peux faire. »",
+    "items": [
+     "Ton prix affiché n'était pas le vrai",
+     "L'acheteur redemandera à la signature",
+     "Puis au renouvellement"
+    ]
+   },
+   "b": {
+    "tag": "À dire",
+    "title": "« 5 % si vous signez pour trois ans. »",
+    "items": [
+     "Une concession, donnée une fois",
+     "Contre une chose précise",
+     "Écrite sur le devis"
+    ]
+   }
+  },
+  {
+   "layout": "table",
+   "title": "Exemple fictif : 15 % demandés en fin de *cycle*",
+   "head": [
+    "Option",
+    "Prix HT par an",
+    "Marge brute"
+   ],
+   "rows": [
+    [
+     "Prix initial",
+     "48 000 €",
+     "19 200 €"
+    ],
+    [
+     "Remise de 15 %",
+     "40 800 €",
+     "12 000 €"
+    ],
+    [
+     "5 % contre 3 ans",
+     "45 600 €",
+     "16 800 €"
+    ]
+   ],
+   "highlight": 2
+  },
+  {
+   "layout": "list",
+   "title": "Avant le rendez-vous, fixe trois *chiffres*",
+   "items": [
+    {
+     "title": "Ton prix de départ",
+     "text": "Celui que tu défends tant que la valeur n'est pas validée."
+    },
+    {
+     "title": "La remise maximale autorisée",
+     "text": "Celle que ta marge supporte, calculée avant d'entrer."
+    },
+    {
+     "title": "La contrepartie de chaque palier",
+     "text": "Par exemple : 5 % contre trois ans d'engagement."
+    }
+   ]
+  },
+  {
+   "layout": "cta",
+   "title": "Pas de contrepartie écrite, pas de *remise*.",
+   "subtitle": "L'article complet : daily-business-review.com/blog/remise-commerciale-objection-prix",
+   "button": "Essayer DBR Sales"
+  }
+ ]
+}
