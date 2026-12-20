@@ -273,5 +273,26 @@
   "bonne_reponse": "Que se passe-t-il si le prix reste le même ?",
   "variante": "QCM (scène de l'article ; calendrier : article réel différent de l'entrée prévue « Challenger sale »)",
   "dossier": "a-publier/2026-12-19-reel-qcm-dix-pour-cent-pour-signer (branche claude/project-thread-rhijjt)"
+ },
+ {
+  "date": "2026-12-20",
+  "format": "carrousel",
+  "theme": "Prospection",
+  "sujet": "Qualification de leads : les six critères avant le rendez-vous, puis MEDDIC sur le deal",
+  "slug": "qualification-de-leads-criteres",
+  "accroche": "120 leads. 14 méritent un rendez-vous.",
+  "dossier": "a-publier/2026-12-20-cent-vingt-leads (branche claude/project-thread-ut7eie)"
+ },
+ {
+  "date": "2026-12-20",
+  "format": "réel",
+  "theme": "Prospection",
+  "sujet": "Qualification de leads : un téléchargement n'est pas un projet, chercher le besoin et le déclencheur avant le pipeline",
+  "slug": "qualification-de-leads-criteres",
+  "accroche": "Ce lead chaud est un piège.",
+  "situation": "Le commercial, à sa manager : « Il a téléchargé nos trois livres blancs. Il est chaud, je le mets dans le pipeline. »",
+  "bonne_reponse": "Quel problème t'a-t-il décrit, et pourquoi maintenant ?",
+  "variante": "QCM (scène de l'article, étape Pilotage ; calendrier : situation prévue « forecast à 140 % » remplacée, article réel différent de l'entrée prévue « Les 7 étapes de la vente »)",
+  "dossier": "a-publier/2026-12-20-reel-qcm-lead-chaud (branche claude/project-thread-rhijjt)"
  }
 ]

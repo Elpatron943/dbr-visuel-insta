@@ -171,5 +171,15 @@
   "lettre": "D",
   "dossier": "a-publier/2026-12-19-reel-qcm-dix-pour-cent-pour-signer",
   "article": "remise-commerciale-objection-prix"
+ },
+ {
+  "date": "2026-12-20",
+  "etape": "Pilotage (scène de l'article)",
+  "interlocuteur": "Commercial de l'équipe",
+  "situation": "Il a téléchargé nos trois livres blancs. Il est chaud, je le mets dans le pipeline.",
+  "bonne_reponse": "Quel problème t'a-t-il décrit, et pourquoi maintenant ?",
+  "lettre": "C",
+  "dossier": "a-publier/2026-12-20-reel-qcm-lead-chaud",
+  "article": "qualification-de-leads-criteres"
  }
 ]
