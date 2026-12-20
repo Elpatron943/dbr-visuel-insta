@@ -28,7 +28,7 @@ Si ta solution ne touche aucun de ses KPI, il n'aura aucune sensibilité. Ses 7 
 https://daily-business-review.com/blog/kpi-acheteur-famille-ou-categorie
 
 ## X
-Tu veux signer avec un acheteur catégorie ? Il se fout de ta solution. Lui, il regarde son mise en concurrence. Ses 7 KPI : https://daily-business-review.com/blog/kpi-acheteur-famille-ou-categorie
+Tu veux signer avec un acheteur catégorie ? Il se fout de ta solution. Lui, il regarde sa mise en concurrence. Ses 7 KPI : https://daily-business-review.com/blog/kpi-acheteur-famille-ou-categorie
 
 ## YouTube Shorts
 Titre : Tu veux signer avec un acheteur catégorie ? Voici ce qui l'intéresse #shorts
