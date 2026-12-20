@@ -1,0 +1,20 @@
+{
+ "punch": "Tu promets l'intégration ? Perdu.",
+ "punch_say": "Si tu promets l'intégration trop vite, tu rates le vrai frein.",
+ "why1": "Tu fais lister, mais tu restes sur la technique.",
+ "why2": "Tu sépares l'indispensable du confortable.",
+ "short": [
+  "Avec quels outils doit-il se connecter ?",
+  "Que doit-elle permettre, au minimum ?"
+ ],
+ "structure": "erreur coûteuse",
+ "score": 23,
+ "variantes_ecartees": [
+  "L'intégration ? Un prétexte, souvent. (vérité qui dérange, 20)",
+  "Bloqué par la technique ? Vraiment ? (question de doute, 19)",
+  "Tu rassures ? Deal enlisé. (conséquence, 19)",
+  "Le frein ? Rarement technique. (vérité cachée, 20, même structure que le 31/12)"
+ ],
+ "plus2": "Tu réduis le chantier à l'essentiel.",
+ "manque2": "Tu ignores encore si c'est le vrai blocage."
+}

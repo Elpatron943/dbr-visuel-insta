@@ -1,0 +1,113 @@
+{
+  "slug": "ca-ne-s-integrera-jamais-avec-notre-existant",
+  "kicker": "LES RÉPONSES QUI FONT BASCULER",
+  "episode": "Épisode 15",
+  "voice": "fr-FR-Soleil:MAI-Voice-2-Flash",
+  "voices": {
+    "commercial": "fr-FR-Soleil:MAI-Voice-2-Flash",
+    "client": "fr-FR-HenriNeural"
+  },
+  "rate": "+4%",
+  "scenes": [
+    {
+      "type": "open",
+      "title": "Tu réponds encore :",
+      "card": "« Bonne question. Avec quels outils devrait-il se connecter ? »",
+      "card_size": 66,
+      "punch": "quand ton client te dit « Ça ne s'intégrera jamais à notre existant » ?",
+      "next": "Les plus avancés répondent autrement.",
+      "punch_seg": 1,
+      "next_seg": 2,
+      "say": [
+        "Tu réponds encore :",
+        {
+          "who": "commercial",
+          "text": "Bonne question. Avec quels outils devrait-il se connecter ?"
+        },
+        "Les plus avancés répondent autrement."
+      ]
+    },
+    {
+      "type": "level",
+      "gauge": true,
+      "stars": 1,
+      "label": "Impact faible",
+      "answer": "« Bonne question. Avec quels outils devrait-il se connecter ? »",
+      "why": "Tu fais lister, mais tu restes sur la technique.",
+      "answer_start": 0.2,
+      "say": [
+        "Impact faible.",
+        "Tu fais lister, mais tu restes sur la technique."
+      ]
+    },
+    {
+      "type": "level",
+      "gauge": true,
+      "stars": 2,
+      "label": "Sa décision commence à bouger",
+      "answer": "« Qu'est-ce que l'intégration doit permettre, au minimum, pour que le projet ait du sens ? »",
+      "why": "Tu sépares l'indispensable du confortable.",
+      "plus": "Tu réduis le chantier à l'essentiel.",
+      "minus": "Tu ignores encore si c'est le vrai blocage.",
+      "say": [
+        "Celle-ci change déjà sa trajectoire.",
+        {
+          "who": "commercial",
+          "text": "Qu'est-ce que l'intégration doit permettre, au minimum, pour que le projet ait du sens ?"
+        },
+        "Ce qu'elle t'apporte : tu réduis le chantier à l'essentiel.",
+        "Ce qu'il lui manque : tu ignores encore si c'est le vrai blocage."
+      ]
+    },
+    {
+      "type": "ladder",
+      "gauge": true,
+      "title": "De plus en plus d'impact",
+      "hidden": "Les 3 réponses des plus avancés : sous le lien",
+      "rows": [
+        [
+          1,
+          "Avec quels outils doit-il se connecter ?",
+          true
+        ],
+        [
+          2,
+          "Que doit-elle permettre, au minimum ?",
+          true
+        ],
+        [
+          3,
+          "Si l'intégration était réglée, resterait-il ",
+          false
+        ],
+        [
+          4,
+          "Qui valide ce type de connexion côté informa",
+          false
+        ],
+        [
+          5,
+          "L'intégration est-elle le vrai blocage, ou l",
+          false
+        ]
+      ],
+      "say": [
+        "Les trois qui font basculer sa décision,",
+        "celles des plus avancés, sont sous ce lien."
+      ]
+    },
+    {
+      "type": "close",
+      "line": "Et toi, ta réponse change-t-elle sa décision ?",
+      "sub": "Dis-le en commentaire",
+      "sub_seg": 1,
+      "site_seg": 1,
+      "site": "daily-business-review.com",
+      "cta": "Lien en bio",
+      "say": [
+        "Et toi, ta réponse change-t-elle sa décision ?",
+        "Dis-le en commentaire."
+      ]
+    }
+  ]
+}

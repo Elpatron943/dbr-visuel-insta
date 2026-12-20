@@ -96,5 +96,12 @@
   "accroche": "Tu réponds encore « Très bien, c'est bon signe. Qu'est-ce qui marche le mieux avec eux ? » quand ton client te dit « On a déjà un prestataire » ?",
   "structure": "question qui pique",
   "dossier": "a-publier/2026-12-31-objection-on-a-deja-un-prestataire"
+ },
+ {
+  "date": "2027-01-02",
+  "slug": "ca-ne-s-integrera-jamais-avec-notre-existant",
+  "accroche": "Tu réponds encore « Bonne question. Avec quels outils devrait-il se connecter ? » quand ton client te dit « Ça ne s'intégrera jamais à notre existant » ?",
+  "structure": "question qui pique",
+  "dossier": "a-publier/2027-01-02-objection-ca-ne-s-integrera-jamais-avec-notre-existant"
  }
 ]
