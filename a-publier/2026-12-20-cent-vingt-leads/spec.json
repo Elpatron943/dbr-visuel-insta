@@ -1,0 +1,156 @@
+{
+ "format": "portrait",
+ "kicker": "PROSPECTION · QUALIFICATION DE LEADS",
+ "slides": [
+  {
+   "layout": "cover",
+   "title": "120 leads. 14 méritent un *rendez-vous*.",
+   "subtitle": "Exemple fictif de l'article. Les six critères pour trier tes leads B2B, et le moment de passer à MEDDIC."
+  },
+  {
+   "layout": "table",
+   "title": "Du lead à l'opportunité : quatre *stades*",
+   "head": [
+    "Stade",
+    "Ce que tu sais",
+    "Il passe au suivant quand"
+   ],
+   "rows": [
+    [
+     "Lead brut",
+     "Un nom, une action",
+     "La société est dans ta cible"
+    ],
+    [
+     "Lead marketing",
+     "Bonne cible, intérêt répété",
+     "Il accepte un premier échange"
+    ],
+    [
+     "Lead commercial",
+     "Besoin, déclencheur, rôle",
+     "Une découverte est datée"
+    ],
+    [
+     "Opportunité",
+     "Projet, montant, date",
+     "Tu le qualifies avec MEDDIC"
+    ]
+   ],
+   "highlight": 2
+  },
+  {
+   "layout": "grid",
+   "title": "Six critères, dans cet *ordre*",
+   "cells": [
+    {
+     "title": "La cible",
+     "text": "La société ressemble à tes meilleurs clients."
+    },
+    {
+     "title": "Le besoin",
+     "text": "Un problème décrit avec ses mots."
+    },
+    {
+     "title": "Le déclencheur",
+     "text": "Quelque chose vient de changer."
+    },
+    {
+     "title": "Le délai",
+     "text": "Réglé quand, à un trimestre près."
+    },
+    {
+     "title": "Le rôle",
+     "text": "Sa place dans la décision."
+    },
+    {
+     "title": "L'engagement",
+     "text": "Il accepte un prochain pas daté."
+    }
+   ]
+  },
+  {
+   "layout": "quote",
+   "kicker": "ET LE BUDGET ?",
+   "title": "Au stade du lead, le budget n'est pas un *critère*.",
+   "subtitle": "Peu d'acheteurs ont un budget voté. Cherche un ordre de grandeur compatible : un projet à 3 000 euros ne se traite pas comme un projet à 300 000 euros."
+  },
+  {
+   "layout": "stat",
+   "value": "61 %",
+   "title": "des acheteurs B2B préfèrent acheter sans *commercial*",
+   "subtitle": "Un téléchargement montre de la curiosité, pas un projet. Garde le score de clics pour prioriser tes appels, puis qualifie au téléphone.",
+   "source": "Gartner, 632 acheteurs B2B, juin 2025"
+  },
+  {
+   "layout": "table",
+   "title": "Au premier appel, il dit. Tu *demandes*.",
+   "head": [
+    "Il dit",
+    "Ta question suivante"
+   ],
+   "rows": [
+    [
+     "« Je me renseigne, c'est pour l'an prochain. »",
+     "« Qu'est-ce qui doit se passer d'ici là ? »"
+    ],
+    [
+     "« Mon directeur m'a demandé de regarder. »",
+     "« Qu'attend-il de votre recherche, et pour quand ? »"
+    ],
+    [
+     "« On a un outil, mais il ne sert à rien. »",
+     "« À quoi voyez-vous qu'il ne sert à rien ? »"
+    ],
+    [
+     "« Je gère seul ce dossier. »",
+     "« Qui d'autre devra valider le choix ? »"
+    ]
+   ],
+   "highlight": 1
+  },
+  {
+   "layout": "table",
+   "title": "Exemple fictif : 120 leads passés au *crible*",
+   "head": [
+    "Critère appliqué",
+    "Leads restants"
+   ],
+   "rows": [
+    [
+     "Leads reçus",
+     "120"
+    ],
+    [
+     "Cible",
+     "66"
+    ],
+    [
+     "Besoin exprimé",
+     "31"
+    ],
+    [
+     "Déclencheur et délai",
+     "18"
+    ],
+    [
+     "Rôle et prochain pas daté",
+     "14"
+    ]
+   ],
+   "highlight": 1
+  },
+  {
+   "layout": "stat",
+   "value": "29 %",
+   "title": "de transformation au lieu de *10 %*",
+   "subtitle": "Si l'équipe signe toujours 4 deals : 4 sur 14 rendez-vous au lieu de 4 sur 40, et 26 rendez-vous libérés chaque mois pour les deals en cours."
+  },
+  {
+   "layout": "cta",
+   "title": "Qualifie le lead avant de remplir ton *agenda*.",
+   "subtitle": "L'article complet : daily-business-review.com/blog/qualification-de-leads-criteres",
+   "button": "Essayer DBR Sales"
+  }
+ ]
+}
