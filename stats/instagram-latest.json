@@ -1,16 +1,16 @@
 {
- "at": "2026-12-21T13:00:48.840Z",
+ "at": "2026-12-22T12:43:37.882Z",
  "account": {
   "username": "aryanadbr",
-  "followers": 542,
-  "following": 1057,
+  "followers": 541,
+  "following": 1058,
   "media_count": 40
  },
  "last_7_days": {
-  "reach": 150,
-  "views": 212,
-  "accounts_engaged": 2,
-  "total_interactions": 2,
+  "reach": 127,
+  "views": 159,
+  "accounts_engaged": 0,
+  "total_interactions": 0,
   "follows_and_unfollows": null
  },
  "media": [
@@ -21,13 +21,13 @@
    "first_line": "Le client dit « Il me manque juste dix pour cent pour signer ». Tu réponds quoi ?",
    "likes": 0,
    "comments": 0,
-   "reach": 113,
-   "views": 123,
+   "reach": 114,
+   "views": 124,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 5572,
-   "ig_reels_video_view_total_time": 624158
+   "ig_reels_avg_watch_time": 5567,
+   "ig_reels_video_view_total_time": 629152
   },
   {
    "permalink": "https://www.instagram.com/reel/Dg-qCfOI_0K/",
@@ -36,7 +36,7 @@
    "first_line": "Le client dit « Je vous recontacte la semaine prochaine ». Tu réponds quoi ?",
    "likes": 0,
    "comments": 0,
-   "reach": 27,
+   "reach": 28,
    "views": 30,
    "saved": 0,
    "shares": 0,
@@ -67,12 +67,12 @@
    "likes": 0,
    "comments": 0,
    "reach": 51,
-   "views": 51,
+   "views": 52,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 1924,
-   "ig_reels_video_view_total_time": 98152
+   "ig_reels_avg_watch_time": 1975,
+   "ig_reels_video_view_total_time": 102707
   },
   {
    "permalink": "https://www.instagram.com/reel/Dgwn5YAIA2j/",
@@ -111,13 +111,13 @@
    "first_line": "Tu veux signer avec un directeur de la stratégie ? Il se fout de ta solution. Voici ce qui l'intéresse.",
    "likes": 1,
    "comments": 0,
-   "reach": 14,
-   "views": 18,
+   "reach": 15,
+   "views": 19,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 3907,
-   "ig_reels_video_view_total_time": 54708
+   "ig_reels_avg_watch_time": 3650,
+   "ig_reels_video_view_total_time": 54752
   },
   {
    "permalink": "https://www.instagram.com/reel/DgqEHAcMV9f/",
@@ -156,7 +156,7 @@
    "first_line": "Tu crois faire partie du top 1 % des commerciaux ? Prouve-le.",
    "likes": 2,
    "comments": 0,
-   "reach": 13,
+   "reach": 14,
    "views": 16,
    "saved": 0,
    "shares": 0,
