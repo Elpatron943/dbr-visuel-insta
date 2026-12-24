@@ -1,6 +1,11 @@
 {
- "at": "2026-12-23T14:46:23.207Z",
+ "at": "2026-12-24T14:12:29.957Z",
  "dry_run": false,
- "contenus_suivis": 1,
- "dm": "ok"
+ "contenus_suivis": 0,
+ "dm": "ok",
+ "droits": {
+  "commentaires": "ok",
+  "messages": "ok"
+ },
+ "note": "aucun contenu avec mot-clé : vérification des droits seulement"
 }
