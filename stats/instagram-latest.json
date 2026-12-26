@@ -1,14 +1,14 @@
 {
- "at": "2026-12-25T12:15:53.100Z",
+ "at": "2026-12-26T11:42:22.565Z",
  "account": {
   "username": "aryanadbr",
-  "followers": 540,
+  "followers": 541,
   "following": 1058,
   "media_count": 40
  },
  "last_7_days": {
-  "reach": 115,
-  "views": 133,
+  "reach": 4,
+  "views": 13,
   "accounts_engaged": 0,
   "total_interactions": 0,
   "follows_and_unfollows": null
